@@ -145,9 +145,11 @@ PLANNING = {
     # 27/11 : Pierre sur le FH 32 Feed-In le lundi 30/11 (reporte du
     # vendredi 27/11), puis sur le 662190 (rue Jean Vercheval, Herstal) le
     # mardi 01/12.
-    ("PM", 0): [X("FH 32 Feed-In", url=FH32, caw="FIFTHNET")],
-    ("PM", 1): [J("662190", "RZ FTTH DIST Herstal — Rue Jean Vercheval 39, Bloc A",
-                  caw="PANDA+")],
+    # 29/11 : le FH 32 est RETIRE du lundi — il se retrouve sans date — et
+    # le 662190 prend le lundi ET le mardi.
+    **{("PM", i): [J("662190",
+                     "RZ FTTH DIST Herstal — Rue Jean Vercheval 39, Bloc A",
+                     caw="PANDA+")] for i in (0, 1)},
 
     # 27/11 : Johan sur le 679615 le lundi 30/11, en jointage, le meme
     # chantier que l Equipe 2 ce jour-la.

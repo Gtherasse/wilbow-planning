@@ -1948,6 +1948,22 @@ anciens `688836`, `690640` et `FH 32 Feed-In`, annulés ou supprimés pour d'aut
   proposition du 12/11 (inscrire la ligne du passage précédent dans le relevé avant de
   re-dater) **attend toujours ta validation**.
 
+**29/11/2026 — Pierre : le `662190` prend le lundi, le `FH 32 Feed-In` est retiré.**
+
+- **Lundi 30/11 — Pierre sur le `662190`** (RZ FTTH DIST Herstal — Rue Jean Vercheval 39,
+  Bloc A), C@W **PANDA+**, **à la place du `FH 32 Feed-In`**. Le chantier couvre donc
+  **lundi 30/11 et mardi 01/12**, le mardi étant conservé tel quel.
+- ⚠️ **Le `FH 32 Feed-In` se retrouve SANS DATE.** Il avait déjà été déplacé du jeudi 26
+  au vendredi 27, puis du vendredi au lundi 30 — **troisième déplacement en quatre
+  jours**, et cette fois sans nouvelle date. Dis-moi quand le replacer.
+- **Monday.com — rien modifié.**
+  - `FH 32 FEED-IN` (item `2986868036`) : son Jointage **garde Mattiuz Pierre au 30/11**.
+    Je n'efface pas la date tant qu'aucune nouvelle n'est décidée — c'est la règle suivie
+    pour les chantiers annulés.
+  - ⚠️ `662190` (item `3332057368`) : **toujours bloqué.** Jointage **Hanikenne + Panait
+    au 20/11**, passage réel, relevé d'heures vide. Les deux jours de Pierre n'y sont
+    donc pas encodés.
+
 **27/11/2026 (bis) — allègement du vendredi et remplissage de la S49.**
 
 **Semaine 48**
