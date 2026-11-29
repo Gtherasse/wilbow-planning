@@ -1948,6 +1948,26 @@ anciens `688836`, `690640` et `FH 32 Feed-In`, annulés ou supprimés pour d'aut
   proposition du 12/11 (inscrire la ligne du passage précédent dans le relevé avant de
   re-dater) **attend toujours ta validation**.
 
+**29/11/2026 (bis) — Geoffrey et Fabrice sur les deux Burg-Reuland, lundi à mercredi.**
+
+- **Lundi 30/11, mardi 01/12 et mercredi 02/12 — Avenia Geoffrey quitte le dépôt** et
+  fait le **`653023`** (Burg-Reuland FH01 cluster 19) et le **`644532`** (cluster 2)
+  **avec Fabrice Gaspard**. Les deux JMS sont affichés ensemble dans chaque case, sans
+  quart.
+- **Giuseppe Caruso n'est avec eux que le LUNDI** : la pastille du lundi porte
+  « + G. Caruso · F. Gaspard », celles du mardi et du mercredi « + F. Gaspard » seule.
+- **C@W : BTO** (`1Y102TG6Z4BDZ`), confirmé par Geoffrey. **Ce sont donc de vrais
+  chantiers BTO et RIEN n'est encodé sur Monday** — exception absolue.
+  ⚠️ À noter : ils appartiennent pourtant à la **même série Burg-Reuland FH01 que le
+  `645656` (cluster 16), qui est en GO FIBER**. La série est donc **mixte** : le code se
+  demande dossier par dossier, le nom du chantier ne suffit pas à le déduire.
+- ⚠️ **Doublon sur Monday à signaler** : le `653023` existe **deux fois** sur le board
+  Chantiers — item `3298749043` (statut *BTO*) et item `3381984534` (statut *À
+  analyser*), tous deux dans le groupe BTO et portant le même nom « 653023 Burg-Reuland
+  FH01 cluster 19 ». Le lien du planning pointe vers le **premier** (`3298749043`).
+  Dis-moi lequel garder et je corrige le lien ; en l'état, un relevé d'heures risque
+  d'être inscrit sur le mauvais item.
+
 **29/11/2026 — Pierre : le `662190` prend le lundi, le `FH 32 Feed-In` est retiré.**
 
 - **Lundi 30/11 — Pierre sur le `662190`** (RZ FTTH DIST Herstal — Rue Jean Vercheval 39,

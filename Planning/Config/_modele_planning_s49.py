@@ -60,6 +60,8 @@ LIENS = {
     "679615": "https://wilbow.monday.com/boards/5089236279/pulses/3361311624",
     "680552": "https://wilbow.monday.com/boards/5089236279/pulses/3308918299",
     "662190": "https://wilbow.monday.com/boards/5089236279/pulses/3332057368",
+    "653023": "https://wilbow.monday.com/boards/5089236279/pulses/3298749043",
+    "644532": "https://wilbow.monday.com/boards/5089236279/pulses/3298788684",
     "690640": "https://wilbow.monday.com/boards/5089236279/pulses/3263534972",
     "688836": "https://wilbow.monday.com/boards/5089236279/pulses/3211258684",
 }
@@ -164,6 +166,23 @@ PLANNING = {
                   "+ M. Wilvers · G. Caruso", "commun", caw="PANDA+")],
     ("JM", 2): [J("688836", "FQ ROP endommagé 85AMAC/311",
                   "+ M. Wilvers · G. Caruso", "commun", caw="PANDA+")],
+
+    # 29/11 : Geoffrey Avenia quitte le depot du lundi au mercredi et fait
+    # les deux Burg-Reuland (cluster 19 et cluster 2) avec Fabrice Gaspard.
+    # Giuseppe Caruso n est avec eux que le LUNDI. Ce sont des chantiers
+    # BTO (C@W BTO confirme) : RIEN n est encode sur Monday pour eux.
+    ("GA", 0): [
+        J("653023", "Burg-Reuland FH01 cluster 19",
+          "+ G. Caruso · F. Gaspard", "commun", caw="BTO"),
+        J("644532", "Burg-Reuland FH01 cluster 2",
+          "+ G. Caruso · F. Gaspard", "commun", caw="BTO"),
+    ],
+    **{("GA", i): [
+        J("653023", "Burg-Reuland FH01 cluster 19",
+          "+ F. Gaspard", "commun", caw="BTO"),
+        J("644532", "Burg-Reuland FH01 cluster 2",
+          "+ F. Gaspard", "commun", caw="BTO"),
+    ] for i in (1, 2)},
 
     # Dan, Florian et Andrei : BTO les cinq jours, reconduction habituelle.
     # 27/11 : Dan est ABSENT toute la semaine.
