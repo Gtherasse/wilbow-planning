@@ -1948,6 +1948,23 @@ anciens `688836`, `690640` et `FH 32 Feed-In`, annulés ou supprimés pour d'aut
   proposition du 12/11 (inscrire la ligne du passage précédent dans le relevé avant de
   re-dater) **attend toujours ta validation**.
 
+**30/11/2026 (bis) — Pierre sur les deux ROP d'Ohey le mardi 01/12.**
+
+- **Mardi 01/12 — Pierre sur le `656346`** (FMROP C/312 — Rue Trou du Loup 254, Ohey)
+  **et le `656374`** (FMROP C/304 — Rue Bois d'Ohey 295, Ohey), en jointage.
+  C@W **PANDA+** pour les deux.
+- **Le `662190`** (rue Jean Vercheval, Herstal) **ne garde que le lundi 30/11** :
+  remplacé par les deux ROP le mardi, confirmé.
+- **Monday.com — deux écritures, les deux sans aucun risque.**
+  - `656346` (item `3012484645`) : Jointage **vide → Mattiuz Pierre au 01/12**.
+  - `656374` (item `2987817331`) : Jointage **vide → Mattiuz Pierre au 01/12**.
+  - Les deux colonnes Jointage étaient **entièrement libres** : aucun conflit, aucune
+    trace effacée. Leur soufflage est terminé (relevés d'heures complets, 12 et 13/10,
+    21/10, plus le 23/10 pour le 656374) et leurs statuts « A Planifier Jointage »,
+    plus avancés que *Planifié*, ne sont pas rétrogradés.
+  - ✅ **C'est le jointage de ces deux dossiers qui manquait** — question posée le
+    25/11 en répondant à « quel jour avons-nous fait le 656374 ? ». Elle est réglée.
+
 **30/11/2026 — Johan absent ce lundi, l'Équipe 2 part sur le Bull 2.**
 
 - **Lundi 30/11 — Meurisse Johan ABSENT.** ⚠️ **Durée inconnue** : seul le lundi est

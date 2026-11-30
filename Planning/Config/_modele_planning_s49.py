@@ -63,6 +63,8 @@ LIENS = {
     "653023": "https://wilbow.monday.com/boards/5089236279/pulses/3298749043",
     "644532": "https://wilbow.monday.com/boards/5089236279/pulses/3298788684",
     "667920": "https://wilbow.monday.com/boards/5089236279/pulses/3051265437",
+    "656346": "https://wilbow.monday.com/boards/5089236279/pulses/3012484645",
+    "656374": "https://wilbow.monday.com/boards/5089236279/pulses/2987817331",
     "690640": "https://wilbow.monday.com/boards/5089236279/pulses/3263534972",
     "688836": "https://wilbow.monday.com/boards/5089236279/pulses/3211258684",
 }
@@ -156,9 +158,15 @@ PLANNING = {
     # mardi 01/12.
     # 29/11 : le FH 32 est RETIRE du lundi — il se retrouve sans date — et
     # le 662190 prend le lundi ET le mardi.
-    **{("PM", i): [J("662190",
-                     "RZ FTTH DIST Herstal — Rue Jean Vercheval 39, Bloc A",
-                     caw="PANDA+")] for i in (0, 1)},
+    # 30/11 : le 662190 ne garde que le LUNDI ; le mardi 01/12 Pierre fait
+    # les deux FMROP d Ohey (656346 et 656374), C@W PANDA+.
+    ("PM", 0): [J("662190",
+                  "RZ FTTH DIST Herstal — Rue Jean Vercheval 39, Bloc A",
+                  caw="PANDA+")],
+    ("PM", 1): [
+        J("656346", "FMROP C/312 — Rue Trou du Loup 254, Ohey", caw="PANDA+"),
+        J("656374", "FMROP C/304 — Rue Bois d'Ohey 295, Ohey", caw="PANDA+"),
+    ],
 
     # 27/11 : Johan sur le 679615 le lundi 30/11, en jointage, le meme
     # chantier que l Equipe 2 ce jour-la.
