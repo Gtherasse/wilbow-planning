@@ -132,8 +132,9 @@ PLANNING = {
     # Chantier BTO (C@W BTO confirme) : RIEN n est encode sur Monday.
     ("E2", 0): [J("667920", "FOX FEED OUT BUL 1 - BUL 2 — backhauling",
                   caw="BTO")],
-    ("E2", 1): [J("679615", "Feed out EUPEN FH01 — RAEREN FH07",
-                  caw="GO FIBER")],
+    # 30/11 : le mardi 01/12 l Equipe 2 passe en BTO — construction aerien.
+    # Le 679615 est donc ANNULE pour elle ; il ne lui restait que ce jour.
+    ("E2", 1): [X("BTO — construction aérien", caw="BTO")],
 
     # Mercredi 02/12 : les deux chantiers Neolegia de Liege, enregistres le
     # 06/11. C@W PANDA+ confirme par Geoffrey le 09/11. Ils etaient au lundi
@@ -192,8 +193,8 @@ PLANNING = {
     ("JM", 1): [J("679615", "Feed out EUPEN FH01 — RAEREN FH07", caw="GO FIBER")],
     ("JM", 3): [J("690640", "RRROP C/123 — Rue Sabaré, Visé",
                   "+ M. Wilvers · G. Caruso", "commun", caw="PANDA+")],
-    ("JM", 2): [J("688836", "FQ ROP endommagé 85AMAC/311",
-                  "+ M. Wilvers · G. Caruso", "commun", caw="PANDA+")],
+    # 30/11 : le 688836 est RETIRE du mercredi de Johan — sa case reste
+    # VIDE (grisee), aucun remplacant. Le chantier est donc sans date.
 
     # 29/11 : Geoffrey Avenia quitte le depot du lundi au mercredi et fait
     # les deux Burg-Reuland (cluster 19 et cluster 2) avec Fabrice Gaspard.
@@ -215,8 +216,14 @@ PLANNING = {
     # Dan, Florian et Andrei : BTO les cinq jours, reconduction habituelle.
     # 27/11 : Dan est ABSENT toute la semaine.
     **{("DP", i): ABS("ABSENT") for i in range(5)},
-    **{("FH", i): [X("BTO", caw="BTO")] for i in range(5)},
-    **{("AN", i): [X("BTO", caw="BTO")] for i in range(5)},
+    **{("FH", i): [X("BTO", caw="BTO")] for i in (0, 2, 3, 4)},
+    # 30/11 : mardi 01/12, Florian est en BTO avec Geoffrey Therasse, pour
+    # des mesures. G. Therasse n a pas de ligne RESSOURCES : pastille.
+    ("FH", 1): [X("BTO", "+ G. Therasse (mesures)", "commun", caw="BTO")],
+    **{("AN", i): [X("BTO", caw="BTO")] for i in (0, 2, 3, 4)},
+    # 30/11 : mardi 01/12, Andrei rejoint l Equipe 2 sur le BTO
+    # construction aerien.
+    ("AN", 1): [X("BTO — construction aérien", caw="BTO")],
 
     # Tout le reste de la semaine est a confirmer : cases grisees.
 }

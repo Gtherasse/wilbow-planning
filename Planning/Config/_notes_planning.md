@@ -1948,6 +1948,32 @@ anciens `688836`, `690640` et `FH 32 Feed-In`, annulés ou supprimés pour d'aut
   proposition du 12/11 (inscrire la ligne du passage précédent dans le relevé avant de
   re-dater) **attend toujours ta validation**.
 
+**30/11/2026 (quater) — le ROP du mercredi saute, et le mardi passe en BTO pour trois
+lignes.**
+
+- **Mercredi 02/12 — le `688836`** (FQ ROP endommagé 85AMAC/311) **est RETIRÉ de la case
+  de Johan, qui reste VIDE** (grisée), sans remplaçant.
+  ⚠️ **Le chantier se retrouve donc sans date**, pour la deuxième fois : il avait déjà
+  été annulé le 25/11 par la maladie de Johan, puis replanifié au 02/12. Il était prévu
+  **avec Mike Wilvers et Giuseppe Caruso** — eux aussi perdent leur journée. Dis-moi
+  quand le replacer.
+- **Mardi 01/12 — l'Équipe 2 et Andreï en « BTO — construction aérien ».**
+  Le `679615` est donc **ANNULÉ pour l'Équipe 2**, qui n'avait plus que ce jour-là.
+  **Johan le garde**, lui, le mardi, et l'Équipe 1 l'avait déjà perdu ce matin : le
+  dossier **passe de trois lignes à une seule** sur la journée.
+- **Mardi 01/12 — Florian en BTO avec Geoffrey Therasse, pour des mesures.**
+  Pastille **« + G. Therasse (mesures) »** sous son BTO, comme pour Mike Wilvers et
+  Giuseppe Caruso. ⚠️ **Première apparition de Geoffrey Therasse dans la grille** : il
+  n'a pas de ligne RESSOURCES, il est donc affiché en pastille. Dis-moi si tu veux une
+  ligne à ton nom pour la suite.
+- **Monday.com — rien modifié.**
+  - `688836` (item `3211258684`) : son Jointage **garde Meurisse Johan au 02/12**. Je
+    n'efface pas la date tant qu'aucune nouvelle n'est décidée, comme pour tout chantier
+    annulé.
+  - Les trois BTO ne s'encodent pas — exception absolue.
+  - `679615` : son Soufflage reste bloqué au 23/11 ; l'annulation du mardi pour
+    l'Équipe 2 n'y change rien, il n'y avait de toute façon pas été encodé.
+
 **30/11/2026 (ter) — l'Équipe 1 rejoint les ROP d'Ohey le mardi, et le FH 32 retrouve
 une date.**
 
