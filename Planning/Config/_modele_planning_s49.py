@@ -63,6 +63,7 @@ LIENS = {
     "653023": "https://wilbow.monday.com/boards/5089236279/pulses/3298749043",
     "644532": "https://wilbow.monday.com/boards/5089236279/pulses/3298788684",
     "667920": "https://wilbow.monday.com/boards/5089236279/pulses/3051265437",
+    "672151": "https://wilbow.monday.com/boards/5089236279/pulses/3376417998",
     "656346": "https://wilbow.monday.com/boards/5089236279/pulses/3012484645",
     "656374": "https://wilbow.monday.com/boards/5089236279/pulses/2987817331",
     "690640": "https://wilbow.monday.com/boards/5089236279/pulses/3263534972",
@@ -168,6 +169,14 @@ PLANNING = {
           q=MATIN, caw="PANDA+"),
         X("FH 32 Feed-In", url=FH32, q=AM, caw="FIFTHNET"),
     ],
+
+    # 30/11 : l Equipe 1 sur le 672151 (IZ FTTH 3 BU, rue du Progres
+    # 12A-12C, Landenne, zoning MECALYS) le mercredi 02/12, C@W PANDA+,
+    # puis sur le 679615 (Feed out Eupen FH01 - Raeren FH07) le jeudi 03/12.
+    ("E1", 2): [J("672151",
+                  "IZ FTTH 3 BU — Rue du Progrès 12A-12C, Landenne (Zoning MECALYS)",
+                  caw="PANDA+")],
+    ("E1", 3): [J("679615", "Feed out EUPEN FH01 — RAEREN FH07", caw="GO FIBER")],
 
     # 27/11 : Pierre sur le FH 32 Feed-In le lundi 30/11 (reporte du
     # vendredi 27/11), puis sur le 662190 (rue Jean Vercheval, Herstal) le

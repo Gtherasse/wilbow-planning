@@ -1948,6 +1948,23 @@ anciens `688836`, `690640` et `FH 32 Feed-In`, annulés ou supprimés pour d'aut
   proposition du 12/11 (inscrire la ligne du passage précédent dans le relevé avant de
   re-dater) **attend toujours ta validation**.
 
+**30/11/2026 (septies) — l'Équipe 1 complète sa fin de semaine.**
+
+- **Mercredi 02/12 — Équipe 1 sur le `672151`** (IZ FTTH 3 BU — Rue du Progrès 12A-12C,
+  Landenne, Zoning MECALYS — Global Process Automation). **Nouveau dossier au planning.**
+  C@W **PANDA+**, demandé et confirmé par Geoffrey.
+- **Jeudi 03/12 — Équipe 1 sur le `679615`** (Feed out Eupen FH01 — Raeren FH07),
+  C@W **GO FIBER**. Le dossier occupe désormais **quatre lignes sur la semaine** : Johan
+  et l'Équipe 2 le mercredi, l'Équipe 1 le jeudi, après avoir disparu du mardi.
+- **Monday.com — une écriture, une abstention.**
+  - `672151` (item `3376417998`) : Soufflage **vide → Bolmain + Petit au 02/12**, et
+    statut **« A Visiter » → « Planifié »**. Les colonnes étaient entièrement libres.
+    ⚠️ Le dossier était **« A Visiter »** : si la visite préalable n'a pas été faite,
+    dis-le-moi et je remets le statut d'origine. Même cas que le `HT 1673 A` ce matin.
+  - ⚠️ `679615` (item `3361311624`) : **Soufflage toujours bloqué** (Bolmain + Petit +
+    Feller au 23/11, passage réel, relevé d'heures vide). Ni le mercredi de l'Équipe 2,
+    ni le jeudi de l'Équipe 1 n'y sont encodés.
+
 **30/11/2026 (sexies) — l'Équipe 2 : les Néolégia glissent au jeudi, le Raeren prend le
 mercredi.**
 
