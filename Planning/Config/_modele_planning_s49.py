@@ -190,7 +190,11 @@ PLANNING = {
     # mercredi 02/12 — Vise en premier. Avec Mike Wilvers ET Giuseppe
     # Caruso, qui n ont ni l un ni l autre de ligne RESSOURCES : ils
     # apparaissent en pastille.
-    ("JM", 1): [J("679615", "Feed out EUPEN FH01 — RAEREN FH07", caw="GO FIBER")],
+    # 30/11 : Johan remplace Geoffrey Therasse sur les mesures BTO du mardi
+    # 01/12, avec Florian. Son 679615 part au MERCREDI 02/12, dans la case
+    # laissee libre par le 688836 retire.
+    ("JM", 1): [X("BTO — mesures", "+ F. Hanikenne", "commun", caw="BTO")],
+    ("JM", 2): [J("679615", "Feed out EUPEN FH01 — RAEREN FH07", caw="GO FIBER")],
     ("JM", 3): [J("690640", "RRROP C/123 — Rue Sabaré, Visé",
                   "+ M. Wilvers · G. Caruso", "commun", caw="PANDA+")],
     # 30/11 : le 688836 est RETIRE du mercredi de Johan — sa case reste
@@ -217,9 +221,9 @@ PLANNING = {
     # 27/11 : Dan est ABSENT toute la semaine.
     **{("DP", i): ABS("ABSENT") for i in range(5)},
     **{("FH", i): [X("BTO", caw="BTO")] for i in (0, 2, 3, 4)},
-    # 30/11 : mardi 01/12, Florian est en BTO avec Geoffrey Therasse, pour
-    # des mesures. G. Therasse n a pas de ligne RESSOURCES : pastille.
-    ("FH", 1): [X("BTO", "+ G. Therasse (mesures)", "commun", caw="BTO")],
+    # 30/11 : mardi 01/12, Florian est en BTO pour des mesures. Geoffrey
+    # Therasse devait l accompagner ; c est finalement JOHAN qui y va.
+    ("FH", 1): [X("BTO — mesures", "+ J. Meurisse", "commun", caw="BTO")],
     **{("AN", i): [X("BTO", caw="BTO")] for i in (0, 2, 3, 4)},
     # 30/11 : mardi 01/12, Andrei rejoint l Equipe 2 sur le BTO
     # construction aerien.

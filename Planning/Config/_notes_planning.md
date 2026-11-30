@@ -1948,6 +1948,24 @@ anciens `688836`, `690640` et `FH 32 Feed-In`, annulés ou supprimés pour d'aut
   proposition du 12/11 (inscrire la ligne du passage précédent dans le relevé avant de
   re-dater) **attend toujours ta validation**.
 
+**30/11/2026 (quinquies) — Johan prend les mesures BTO du mardi, à la place de
+Geoffrey Therasse.**
+
+- **Mardi 01/12 — Johan en « BTO — mesures » avec Florian.** Il **remplace Geoffrey
+  Therasse**, noté il y a une heure à peine. Chaque case porte la pastille de l'autre :
+  « + F. Hanikenne » chez Johan, « + J. Meurisse » chez Florian.
+  **Geoffrey Therasse disparaît donc de la grille** — sa première apparition aura duré
+  le temps d'une version.
+- **Le `679615` de Johan passe du mardi au MERCREDI 02/12**, dans la case laissée libre
+  par le `688836` retiré ce matin. C@W **GO FIBER**.
+  ⚠️ **Plus personne n'est sur le `679615` le mardi** : l'Équipe 1 l'a perdu, puis
+  l'Équipe 2, et maintenant Johan. Le dossier **quitte complètement la journée de
+  mardi**.
+- **Monday.com — une écriture.**
+  - `679615` (item `3361311624`) : Jointage **daté du 01 au 02/12**, Johan conservé.
+    Le 01/12 n'a pas encore eu lieu : rien n'est effacé.
+  - Les BTO ne s'encodent pas — exception absolue.
+
 **30/11/2026 (quater) — le ROP du mercredi saute, et le mardi passe en BTO pour trois
 lignes.**
 
