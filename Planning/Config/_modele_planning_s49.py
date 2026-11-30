@@ -62,6 +62,7 @@ LIENS = {
     "662190": "https://wilbow.monday.com/boards/5089236279/pulses/3332057368",
     "653023": "https://wilbow.monday.com/boards/5089236279/pulses/3298749043",
     "644532": "https://wilbow.monday.com/boards/5089236279/pulses/3298788684",
+    "667920": "https://wilbow.monday.com/boards/5089236279/pulses/3051265437",
     "690640": "https://wilbow.monday.com/boards/5089236279/pulses/3263534972",
     "688836": "https://wilbow.monday.com/boards/5089236279/pulses/3211258684",
 }
@@ -123,8 +124,14 @@ NOMS_OVERRIDE = {}
 PLANNING = {
     # Lundi 30/11 et mardi 01/12 : l Equipe 2 sur le 679615 (Feed out Eupen
     # FH01 - Raeren FH07), C@W GO FIBER. Ajout du 25/11.
-    **{("E2", i): [J("679615", "Feed out EUPEN FH01 — RAEREN FH07",
-                     caw="GO FIBER")] for i in (0, 1)},
+    # 30/11 : l Equipe 2 part sur le 667920 (FOX FEED OUT BUL 1 - BUL 2,
+    # « Bull 2 backhauling ») ce lundi — Miguel ET Sam. Le 679615 est donc
+    # ANNULE pour elle le lundi ; il lui reste le mardi.
+    # Chantier BTO (C@W BTO confirme) : RIEN n est encode sur Monday.
+    ("E2", 0): [J("667920", "FOX FEED OUT BUL 1 - BUL 2 — backhauling",
+                  caw="BTO")],
+    ("E2", 1): [J("679615", "Feed out EUPEN FH01 — RAEREN FH07",
+                  caw="GO FIBER")],
 
     # Mercredi 02/12 : les deux chantiers Neolegia de Liege, enregistres le
     # 06/11. C@W PANDA+ confirme par Geoffrey le 09/11. Ils etaient au lundi
@@ -155,14 +162,17 @@ PLANNING = {
 
     # 27/11 : Johan sur le 679615 le lundi 30/11, en jointage, le meme
     # chantier que l Equipe 2 ce jour-la.
-    ("JM", 0): [J("679615", "Feed out EUPEN FH01 — RAEREN FH07", caw="GO FIBER")],
+    # 30/11 : Johan est ABSENT ce lundi. Son 679615 est DEPLACE au mardi
+    # 01/12, et le 690640 qui y etait part au jeudi 03/12.
+    ("JM", 0): ABS("ABSENT"),
 
     # 25/11 : les deux ROP de Johan, annules en S48 pour cause de maladie,
     # sont replanifies : le 690640 (Vise) le mardi 01/12, le 688836 le
     # mercredi 02/12 — Vise en premier. Avec Mike Wilvers ET Giuseppe
     # Caruso, qui n ont ni l un ni l autre de ligne RESSOURCES : ils
     # apparaissent en pastille.
-    ("JM", 1): [J("690640", "RRROP C/123 — Rue Sabaré, Visé",
+    ("JM", 1): [J("679615", "Feed out EUPEN FH01 — RAEREN FH07", caw="GO FIBER")],
+    ("JM", 3): [J("690640", "RRROP C/123 — Rue Sabaré, Visé",
                   "+ M. Wilvers · G. Caruso", "commun", caw="PANDA+")],
     ("JM", 2): [J("688836", "FQ ROP endommagé 85AMAC/311",
                   "+ M. Wilvers · G. Caruso", "commun", caw="PANDA+")],

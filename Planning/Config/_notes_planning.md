@@ -1948,6 +1948,29 @@ anciens `688836`, `690640` et `FH 32 Feed-In`, annulés ou supprimés pour d'aut
   proposition du 12/11 (inscrire la ligne du passage précédent dans le relevé avant de
   re-dater) **attend toujours ta validation**.
 
+**30/11/2026 — Johan absent ce lundi, l'Équipe 2 part sur le Bull 2.**
+
+- **Lundi 30/11 — Meurisse Johan ABSENT.** ⚠️ **Durée inconnue** : seul le lundi est
+  traité. Il sort de maladie (toute la S48) — motif de cette absence non précisé.
+- **Son `679615`** (Feed out Eupen FH01 — Raeren FH07) **passe du lundi au mardi 01/12**,
+  en jointage. L'Équipe 1 et l'Équipe 2 y sont aussi le mardi : **trois lignes sur le
+  même chantier ce jour-là**.
+- **Le `690640`** (RRROP C/123 — Rue Sabaré, Visé) **passe du mardi au JEUDI 03/12**,
+  toujours **avec Mike Wilvers et Giuseppe Caruso**. C@W **PANDA+**.
+- **Lundi 30/11 — l'Équipe 2 (Miguel ET Sam) sur le `667920`** (FOX FEED OUT BUL 1 -
+  BUL 2 — « Bull 2 backhauling »). **Le `679615` est donc ANNULÉ pour elle ce lundi** ;
+  il lui reste le mardi.
+  **C@W BTO** confirmé : **rien n'est encodé sur Monday** — exception absolue.
+  ⚠️ Ce `667920` avait déjà été posé puis retiré deux fois de la S48 (le 13/11, puis le
+  27/11). **Troisième apparition.**
+- **Monday.com — deux écritures.**
+  - `690640` (item `3263534972`) : Jointage **daté du 01 au 03/12**, Johan conservé.
+  - `679615` (item `3361311624`) : Jointage **daté du 30/11 au 01/12**, Johan conservé.
+    Le 30/11 n'a pas eu lieu (il est absent) : rien n'est effacé.
+    ⚠️ Son **Soufflage reste bloqué** (Bolmain + Petit + Feller au 23/11, passage réel,
+    relevé d'heures vide).
+  - `667920` : **rien**, chantier BTO.
+
 **29/11/2026 (bis) — Geoffrey et Fabrice sur les deux Burg-Reuland, lundi à mercredi.**
 
 - **Lundi 30/11, mardi 01/12 et mercredi 02/12 — Avenia Geoffrey quitte le dépôt** et
