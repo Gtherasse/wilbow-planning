@@ -1948,6 +1948,32 @@ anciens `688836`, `690640` et `FH 32 Feed-In`, annulés ou supprimés pour d'aut
   proposition du 12/11 (inscrire la ligne du passage précédent dans le relevé avant de
   re-dater) **attend toujours ta validation**.
 
+**30/11/2026 (ter) — l'Équipe 1 rejoint les ROP d'Ohey le mardi, et le FH 32 retrouve
+une date.**
+
+- **Mardi 01/12 — le `679615` est ANNULÉ pour l'Équipe 1.**
+- **Mardi matin — Équipe 1 sur le `656346` et le `656374`**, les deux FMROP d'Ohey,
+  C@W **PANDA+**. **Les mêmes dossiers que Pierre le même jour, mais ils ne travaillent
+  PAS ensemble** : aucune pastille « + » n'est affichée, les deux lignes restent
+  indépendantes.
+- **Mardi après-midi — Équipe 1 sur le `FH 32 Feed-In`**, C@W **FIFTHNET**.
+  ✅ **Le FH 32 retrouve enfin une date** : il était sans date depuis hier, après trois
+  déplacements en quatre jours (jeudi 26 → vendredi 27 → lundi 30 → plus rien).
+- **Monday.com — deux écritures, une abstention.**
+  - `656346` (item `3012484645`) : Soufflage **Dominguez + Feller au 21/10 → Bolmain +
+    Petit au 01/12**.
+  - `656374` (item `2987817331`) : Soufflage **Dominguez + Feller + Avenia + Gaspard au
+    23/10 → Bolmain + Petit au 01/12**.
+  - ✅ **Aucun risque sur ces deux-là** : leurs relevés d'heures sont **complets** (12,
+    13 et 21/10 pour les deux, plus le 23/10 pour le `656374`). Tous les passages
+    précédents restent tracés. **C'est encore la démonstration que la proposition du
+    12/11 lève le blocage** — ces deux dossiers sont les seuls du board dont le relevé
+    est tenu jour par jour.
+  - ⚠️ `FH 32 FEED-IN` (item `2986868036`) : **rien modifié.** Son Soufflage porte
+    **Bolmain + Petit au 26/11**, la journée réellement faite jeudi dernier, et son
+    **relevé d'heures s'arrête au 05/11** : le re-dater au 01/12 effacerait le 26/11.
+    Son Jointage reste par ailleurs au 30/11 au nom de Pierre, qui ne le fait plus.
+
 **30/11/2026 (bis) — Pierre sur les deux ROP d'Ohey le mardi 01/12.**
 
 - **Mardi 01/12 — Pierre sur le `656346`** (FMROP C/312 — Rue Trou du Loup 254, Ohey)

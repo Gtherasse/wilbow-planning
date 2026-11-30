@@ -151,7 +151,17 @@ PLANNING = {
     # — l Equipe 2 y est aussi ces deux jours.
     ("E1", 0): [J("680552", "FQ — BB Neuron K12836, Huy (3-81CH90950)",
                   caw="PANDA+")],
-    ("E1", 1): [J("679615", "Feed out EUPEN FH01 — RAEREN FH07", caw="GO FIBER")],
+    # 30/11 : le 679615 du mardi est ANNULE pour l Equipe 1. Elle fait les
+    # deux FMROP d Ohey le MATIN — les memes que Pierre, mais chacun de son
+    # cote, ils ne travaillent pas ensemble — puis le FH 32 Feed-In l
+    # APRES-MIDI.
+    ("E1", 1): [
+        J("656346", "FMROP C/312 — Rue Trou du Loup 254, Ohey",
+          q=MATIN, caw="PANDA+"),
+        J("656374", "FMROP C/304 — Rue Bois d'Ohey 295, Ohey",
+          q=MATIN, caw="PANDA+"),
+        X("FH 32 Feed-In", url=FH32, q=AM, caw="FIFTHNET"),
+    ],
 
     # 27/11 : Pierre sur le FH 32 Feed-In le lundi 30/11 (reporte du
     # vendredi 27/11), puis sur le 662190 (rue Jean Vercheval, Herstal) le
