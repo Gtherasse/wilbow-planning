@@ -140,7 +140,12 @@ PLANNING = {
     # 06/11. C@W PANDA+ confirme par Geoffrey le 09/11. Ils etaient au lundi
     # 30/11 ; le 25/11 ils sont DECALES au mercredi, le Raeren prenant les
     # deux premiers jours.
-    ("E2", 2): [
+    # 30/11 : les deux Neolegia passent du MERCREDI au JEUDI 03/12 ; le
+    # mercredi 02/12 l Equipe 2 fait le 679615 (Feed out Eupen FH01 -
+    # Raeren FH07), le meme chantier que Johan ce jour-la.
+    ("E2", 2): [J("679615", "Feed out EUPEN FH01 — RAEREN FH07",
+                  caw="GO FIBER")],
+    ("E2", 3): [
         J("679364", "RZ 10SDU — Chemin des Confluences A2.2, Neolegia Liège",
           caw="PANDA+"),
         J("679363", "RZ 15SDU — Voie de l'Univers A1.2, Neolegia Liège",

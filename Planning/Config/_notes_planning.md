@@ -1948,6 +1948,26 @@ anciens `688836`, `690640` et `FH 32 Feed-In`, annulés ou supprimés pour d'aut
   proposition du 12/11 (inscrire la ligne du passage précédent dans le relevé avant de
   re-dater) **attend toujours ta validation**.
 
+**30/11/2026 (sexies) — l'Équipe 2 : les Néolégia glissent au jeudi, le Raeren prend le
+mercredi.**
+
+- **Jeudi 03/12 — les deux Néolégia** (`679364` RZ 10SDU Chemin des Confluences A2.2 et
+  `679363` RZ 15SDU Voie de l'Univers A1.2, Liège) **passent du mercredi au jeudi**.
+  C@W **PANDA+**.
+  ⚠️ **Deuxième déplacement** : ils étaient au lundi 30/11, décalés au mercredi le
+  25/11, et maintenant au jeudi.
+- **Mercredi 02/12 — l'Équipe 2 sur le `679615`** (Feed out Eupen FH01 — Raeren FH07),
+  C@W **GO FIBER**, **le même chantier que Johan ce jour-là**.
+  Le dossier retrouve ainsi deux lignes le mercredi, après avoir perdu toute la journée
+  de mardi.
+- **Monday.com — deux écritures.**
+  - `679364` (item `3326307329`) et `679363` (item `3157275187`) : Soufflage **daté du
+    02 au 03/12**, Dominguez + Feller conservés. Le 02/12 n'a pas encore eu lieu :
+    rien n'est effacé.
+  - ⚠️ `679615` (item `3361311624`) : son **Soufflage reste bloqué** (Bolmain + Petit +
+    Feller au 23/11, passage réel, relevé d'heures vide). Le mercredi de l'Équipe 2 n'y
+    est donc pas encodé. Son Jointage porte bien Johan au 02/12.
+
 **30/11/2026 (quinquies) — Johan prend les mesures BTO du mardi, à la place de
 Geoffrey Therasse.**
 
