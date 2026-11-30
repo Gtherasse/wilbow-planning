@@ -3976,6 +3976,14 @@ chantier confirmé ce jour-là, la case ne porte que cette ligne.
 
 ## Absences à venir (à reprendre dans les semaines concernées)
 
+- **Gauthier Petit et Avenia Geoffrey ABSENTS le lundi 07/12/2026** (semaine 50,
+  **script à créer**). Noté le 30/11, motif **ABSENT** confirmé. Durée au-delà de ce
+  lundi non précisée.
+  ⚠️ **Gauthier Petit est la moitié de l'Équipe 1** (avec Mickael Bolmain) : sans
+  renfort, Mickael serait seul ce jour-là. Dis-moi qui le remplace, ou si l'Équipe 1 ne
+  travaille pas ce lundi.
+  Avenia Geoffrey tient le dépôt : sa case passera en ABSENT.
+
 - **Andreï en CONGÉ le vendredi 06/11/2026** (semaine 45, **script à créer**). Noté le
   26/10. Sa ligne porte habituellement BTO : elle passera en CONGÉ ce jour-là. Durée au
   delà de ce vendredi non précisée.
