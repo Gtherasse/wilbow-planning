@@ -3745,6 +3745,17 @@ sur le board. À me dire s'il faut l'ajouter aux colonnes Soufflage.
 
 ## Rendez-vous à venir (à reprendre dans les semaines concernées)
 
+- **Mardi 15/12/2026 — Meurisse Johan sur le `HT 1673 A`** (semaine 51, **script à
+  créer**). Noté le 30/11. Chantier **sans numéro JMS** : son intitulé sera cliquable,
+  item Monday `3399593718`
+  (https://wilbow.monday.com/boards/5089236279/pulses/3399593718).
+  **C@W PANDA+**, confirmé par Geoffrey — le même que le `HT 1517C`.
+  **Monday.com** : Jointage **vide → Meurisse Johan au 15/12**, et statut **« À
+  analyser » → « Planifié »**, ce qui le sort du groupe « Nouveau Dispatch ». Les
+  colonnes étaient entièrement libres : aucun conflit.
+  ⚠️ Le dossier était **« À analyser » dans « Nouveau Dispatch »** : si l'analyse n'est
+  pas faite, dis-le-moi et je remets le statut d'origine.
+
 | Date | Semaine | Chantier | Qui | C@W | Monday |
 |------|---------|----------|-----|-----|--------|
 | ~~Jeu 29/10/2026~~ | S44 | ~~Liège Expo~~ | — | — | **ANNULÉ le 20/10 — congé** |
