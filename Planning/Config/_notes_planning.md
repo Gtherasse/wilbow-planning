@@ -1948,6 +1948,22 @@ anciens `688836`, `690640` et `FH 32 Feed-In`, annulés ou supprimés pour d'aut
   proposition du 12/11 (inscrire la ligne du passage précédent dans le relevé avant de
   re-dater) **attend toujours ta validation**.
 
+**01/12/2026 — Avenia Geoffrey absent : Giuseppe et Fabrice maintiennent le chantier.**
+
+- **Mardi 01/12 — Avenia Geoffrey ABSENT.** ⚠️ **Durée inconnue** : seul le mardi est
+  traité ; il reprend normalement le mercredi sur les mêmes chantiers.
+- **Les deux Burg-Reuland (`653023` et `644532`) SONT MAINTENUS** : **Giuseppe Caruso et
+  Fabrice Gaspard y vont sans lui**. La pastille du mardi repasse donc à
+  « + G. Caruso · F. Gaspard » — Giuseppe, qui n'était prévu que le lundi, revient ce
+  mardi.
+- Son absence est portée en **ligne nominative « G. Avenia — ABSENT »** sous les deux
+  chantiers, le procédé habituel : la case n'est pas barrée puisque le travail a lieu.
+- ⚠️ **Densité : réduction de 5 % sur la S49**, la ligne nominative ayant fait déborder
+  la page. Première réduction de la semaine.
+- **Monday.com — rien à faire.** Les deux Burg-Reuland sont des chantiers **BTO**
+  (C@W BTO confirmé le 29/11) : exception absolue, rien n'y est jamais encodé. Giuseppe
+  Caruso n'a de toute façon pas de compte Monday.
+
 **30/11/2026 (septies) — l'Équipe 1 complète sa fin de semaine.**
 
 - **Mercredi 02/12 — Équipe 1 sur le `672151`** (IZ FTTH 3 BU — Rue du Progrès 12A-12C,
