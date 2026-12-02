@@ -1948,6 +1948,29 @@ anciens `688836`, `690640` et `FH 32 Feed-In`, annulés ou supprimés pour d'aut
   proposition du 12/11 (inscrire la ligne du passage précédent dans le relevé avant de
   re-dater) **attend toujours ta validation**.
 
+**02/12/2026 — nouveau code C@W relevé sur site : RUE DU PROGRÈS.**
+
+- **Mercredi 02/12 — le `672151`** (IZ FTTH 3 BU — Rue du Progrès 12A-12C, Landenne,
+  Zoning MECALYS) **n'est PAS en PANDA+** : il a **son propre code Check in @ Work**,
+  relevé sur la déclaration de travaux affichée sur site (photo transmise par Geoffrey).
+  - Code affiché : **1Y1-02X7EX8-E4-Z** → enregistré **`1Y102X7EX8E4Z`**.
+  - Adresse de la déclaration : **Rue du Progrès 0, 5300 Andenne**.
+  - Maître d'ouvrage : **GLOBAL PROCESS AUTOMATION** (BE 0825.431.297, Ath).
+  - Déclarant : **WILLY NAESSENS INDUSTRIEBOUW** (BE 0418.972.989, Wortegem-Petegem).
+  - Travaux du 08/09/2025 au 30/05/2026, destination « bâtiment pour industrie ».
+  - **Nom retenu dans la table `CODES` : `RUE DU PROGRÈS`** (choix de Geoffrey, plutôt
+    que le maître d'ouvrage ou le déclarant).
+- ⚠️ **Contradiction signalée et tranchée.** Geoffrey a écrit « pour l'équipe 2 », mais
+  la photo correspond au chantier de l'**ÉQUIPE 1** (le `672151`, rue du Progrès, Global
+  Process Automation) ; l'Équipe 2 est sur le `679615` (Raeren) ce mercredi. **Geoffrey
+  a confirmé : c'est bien l'Équipe 1 qu'il fallait corriger.** L'Équipe 2 garde
+  **GO FIBER**.
+- ⚠️ **Le code PANDA+ avait été confirmé pour ce dossier le 30/11**, par la question
+  habituelle. La déclaration sur site le contredit : pour un chantier chez un client
+  final avec sa propre déclaration de travaux, **le code affiché sur place fait foi**.
+  Même cas que le BEA d'Ougrée le 09/11.
+- **Monday.com — rien à faire** : le code C@W n'est pas une donnée du board.
+
 **01/12/2026 — Avenia Geoffrey absent : Giuseppe et Fabrice maintiennent le chantier.**
 
 - **Mardi 01/12 — Avenia Geoffrey ABSENT.** ⚠️ **Durée inconnue** : seul le mardi est

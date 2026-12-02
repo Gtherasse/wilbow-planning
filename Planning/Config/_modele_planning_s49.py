@@ -111,6 +111,11 @@ CODES = {
     # 09/11) : Bureau d Electronique Appliquee, rue Louis Plescia, Ougree.
     # Code confirme par Geoffrey le 09/11.
     "BEA OUGRÉE":         "1Y102UW3PMQCZ",
+    # Releve sur la declaration de travaux affichee sur site (photo du
+    # 02/12) : 1Y1-02X7EX8-E4-Z, rue du Progres 0, 5300 Andenne.
+    # Maitre d ouvrage GLOBAL PROCESS AUTOMATION, declarant WILLY NAESSENS
+    # INDUSTRIEBOUW. Nom retenu par Geoffrey : RUE DU PROGRES.
+    "RUE DU PROGRÈS":     "1Y102X7EX8E4Z",
     # Prestation sans code Check in @ Work : le secretariat ne doit rien
     # encoder. Rendue explicitement plutot que laissee vide.
     "PAS DE CODE C@W":    "",
@@ -173,9 +178,11 @@ PLANNING = {
     # 30/11 : l Equipe 1 sur le 672151 (IZ FTTH 3 BU, rue du Progres
     # 12A-12C, Landenne, zoning MECALYS) le mercredi 02/12, C@W PANDA+,
     # puis sur le 679615 (Feed out Eupen FH01 - Raeren FH07) le jeudi 03/12.
+    # 02/12 : le C@W du 672151 n est PAS PANDA+ mais le code propre au
+    # chantier, releve sur l affiche presente sur site (photo).
     ("E1", 2): [J("672151",
                   "IZ FTTH 3 BU — Rue du Progrès 12A-12C, Landenne (Zoning MECALYS)",
-                  caw="PANDA+")],
+                  caw="RUE DU PROGRÈS")],
     ("E1", 3): [J("679615", "Feed out EUPEN FH01 — RAEREN FH07", caw="GO FIBER")],
 
     # 27/11 : Pierre sur le FH 32 Feed-In le lundi 30/11 (reporte du
