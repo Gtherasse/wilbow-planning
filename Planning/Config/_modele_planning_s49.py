@@ -151,6 +151,11 @@ PLANNING = {
     # Raeren FH07), le meme chantier que Johan ce jour-la.
     ("E2", 2): [J("679615", "Feed out EUPEN FH01 — RAEREN FH07",
                   caw="GO FIBER")],
+    # 02/12 : l Equipe 2 retourne sur le 667920 (FOX FEED OUT BUL 1 -
+    # BUL 2, l « interco de Bull 1 - Bull 2 ») le vendredi 04/12, comme le
+    # lundi 30/11. Chantier BTO : rien n est encode sur Monday.
+    ("E2", 4): [J("667920", "FOX FEED OUT BUL 1 - BUL 2 — interco",
+                  caw="BTO")],
     ("E2", 3): [
         J("679364", "RZ 10SDU — Chemin des Confluences A2.2, Neolegia Liège",
           caw="PANDA+"),

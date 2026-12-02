@@ -1948,6 +1948,21 @@ anciens `688836`, `690640` et `FH 32 Feed-In`, annulés ou supprimés pour d'aut
   proposition du 12/11 (inscrire la ligne du passage précédent dans le relevé avant de
   re-dater) **attend toujours ta validation**.
 
+**02/12/2026 (quinquies) — l'Équipe 2 retourne sur le `667920` le vendredi.**
+
+- **Vendredi 04/12 — l'Équipe 2 (Miguel ET Sam) sur le `667920`** (FOX FEED OUT BUL 1 -
+  BUL 2), intitulé « **— interco** » cette fois. Elle y était déjà le lundi 30/11, où
+  Geoffrey l'avait appelé « Bull 2 backhauling ».
+  **C@W BTO** : rien n'est encodé sur Monday — exception absolue.
+- ⚠️ **Le `667920` en est à sa QUATRIÈME apparition au planning** : posé puis retiré de
+  la S48 le 13/11, reposé puis retiré le 27/11, fait le lundi 30/11, et de nouveau ce
+  vendredi. **Trois intitulés différents** lui ont été donnés : « FOX FEED OUT BUL 1 -
+  BUL 2 », « backhauling » et « interco ».
+  💡 Si ce sont en réalité **des prestations distinctes sur le même item Monday**, il
+  vaudrait mieux des items séparés — dis-moi ce qu'il en est et je ne garderai qu'un
+  intitulé stable.
+- **Monday.com — rien à faire**, chantier BTO.
+
 **02/12/2026 (quater) — les deux équipes ensemble sur les Néolégia jeudi, et Geoffrey
 prolonge d'un jour.**
 
