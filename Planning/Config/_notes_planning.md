@@ -1948,6 +1948,26 @@ anciens `688836`, `690640` et `FH 32 Feed-In`, annulés ou supprimés pour d'aut
   proposition du 12/11 (inscrire la ligne du passage précédent dans le relevé avant de
   re-dater) **attend toujours ta validation**.
 
+**02/12/2026 (quater) — les deux équipes ensemble sur les Néolégia jeudi, et Geoffrey
+prolonge d'un jour.**
+
+- **Jeudi 03/12 — l'Équipe 1 rejoint l'Équipe 2 sur les deux Néolégia** (`679364` RZ
+  10SDU Chemin des Confluences A2.2 et `679363` RZ 15SDU Voie de l'Univers A1.2, Liège),
+  C@W **PANDA+**. **Les deux équipes sur les mêmes chantiers le même jour.**
+- **Vendredi 04/12 — le `679615`** (Feed out Eupen FH01 — Raeren FH07) **passe du jeudi
+  au vendredi** pour l'Équipe 1. C@W **GO FIBER**.
+- **Jeudi 03/12 — Geoffrey Avenia et Fabrice Gaspard poursuivent les deux Burg-Reuland**
+  (`653023` et `644532`), **quatrième jour d'affilée** (lundi → jeudi). Pastille
+  « + F. Gaspard ». C@W **BTO**.
+- **Monday.com — deux écritures, une abstention.**
+  - `679364` (item `3326307329`) et `679363` (item `3157275187`) : Soufflage —
+    **Bolmain et Petit sont AJOUTÉS** à Dominguez + Feller, la date du 03/12 étant
+    conservée. Rien n'est remplacé, et le 03/12 n'a pas encore eu lieu.
+  - ⚠️ `679615` (item `3361311624`) : **Soufflage toujours bloqué** (Bolmain + Petit +
+    Feller au 23/11, passage réel, relevé d'heures vide). Le vendredi de l'Équipe 1 n'y
+    est pas encodé — comme aucun de ses passages depuis le 23/11.
+  - Les deux Burg-Reuland : **rien**, chantiers BTO.
+
 **02/12/2026 (ter) — Pierre sur le `FH 32 Feed-In` le jeudi 03/12.**
 
 - **Jeudi 03/12 — Pierre sur le `FH 32 Feed-In`**, C@W **FIFTHNET**. Sa case du jeudi

@@ -183,7 +183,16 @@ PLANNING = {
     ("E1", 2): [J("672151",
                   "IZ FTTH 3 BU — Rue du Progrès 12A-12C, Landenne (Zoning MECALYS)",
                   caw="RUE DU PROGRÈS")],
-    ("E1", 3): [J("679615", "Feed out EUPEN FH01 — RAEREN FH07", caw="GO FIBER")],
+    # 02/12 : le 679615 de l Equipe 1 passe du JEUDI au VENDREDI 04/12 ;
+    # son jeudi recoit les deux Neolegia, les memes chantiers que l
+    # Equipe 2 ce jour-la. C@W PANDA+.
+    ("E1", 3): [
+        J("679364", "RZ 10SDU — Chemin des Confluences A2.2, Neolegia Liège",
+          caw="PANDA+"),
+        J("679363", "RZ 15SDU — Voie de l'Univers A1.2, Neolegia Liège",
+          caw="PANDA+"),
+    ],
+    ("E1", 4): [J("679615", "Feed out EUPEN FH01 — RAEREN FH07", caw="GO FIBER")],
 
     # 27/11 : Pierre sur le FH 32 Feed-In le lundi 30/11 (reporte du
     # vendredi 27/11), puis sur le 662190 (rue Jean Vercheval, Herstal) le
@@ -235,12 +244,14 @@ PLANNING = {
         J("644532", "Burg-Reuland FH01 cluster 2",
           "+ G. Caruso · F. Gaspard", "commun", caw="BTO"),
     ],
-    ("GA", 2): [
+    # 02/12 : Geoffrey et Fabrice poursuivent les deux Burg-Reuland le
+    # jeudi 03/12 aussi. Quatrieme jour d affilee.
+    **{("GA", i): [
         J("653023", "Burg-Reuland FH01 cluster 19",
           "+ F. Gaspard", "commun", caw="BTO"),
         J("644532", "Burg-Reuland FH01 cluster 2",
           "+ F. Gaspard", "commun", caw="BTO"),
-    ],
+    ] for i in (2, 3)},
     # 01/12 : Avenia Geoffrey est ABSENT ce mardi. Les deux Burg-Reuland
     # SONT MAINTENUS : Giuseppe Caruso et Fabrice Gaspard y vont sans lui.
     # Son absence est portee en ligne nominative sous les chantiers.
