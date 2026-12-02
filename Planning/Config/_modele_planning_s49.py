@@ -200,6 +200,9 @@ PLANNING = {
         J("656346", "FMROP C/312 — Rue Trou du Loup 254, Ohey", caw="PANDA+"),
         J("656374", "FMROP C/304 — Rue Bois d'Ohey 295, Ohey", caw="PANDA+"),
     ] for i in (1, 2)},
+    # 02/12 : Pierre sur le FH 32 Feed-In le jeudi 03/12. Sa case etait
+    # grise. C@W FIFTHNET.
+    ("PM", 3): [X("FH 32 Feed-In", url=FH32, caw="FIFTHNET")],
 
     # 27/11 : Johan sur le 679615 le lundi 30/11, en jointage, le meme
     # chantier que l Equipe 2 ce jour-la.

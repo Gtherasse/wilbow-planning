@@ -1948,6 +1948,20 @@ anciens `688836`, `690640` et `FH 32 Feed-In`, annulés ou supprimés pour d'aut
   proposition du 12/11 (inscrire la ligne du passage précédent dans le relevé avant de
   re-dater) **attend toujours ta validation**.
 
+**02/12/2026 (ter) — Pierre sur le `FH 32 Feed-In` le jeudi 03/12.**
+
+- **Jeudi 03/12 — Pierre sur le `FH 32 Feed-In`**, C@W **FIFTHNET**. Sa case du jeudi
+  était grise.
+- ⚠️ **Le FH 32 en est à son quatrième déplacement** : jeudi 26/11 → vendredi 27/11 →
+  lundi 30/11 → retiré (sans date le 29/11) → et maintenant jeudi 03/12.
+- **Monday.com — une écriture.**
+  - `FH 32 FEED-IN` (item `2986868036`) : Jointage **daté du 30/11 au 03/12**, Pierre
+    conservé. Le 30/11 **n'a pas eu lieu** (Pierre était sur le `662190` ce lundi) :
+    rien n'est effacé.
+  - ⚠️ Son **Soufflage reste bloqué** : il porte **Bolmain + Petit au 26/11**, la
+    journée réellement faite ce jeudi-là, avec un **relevé d'heures qui s'arrête au
+    05/11**. L'après-midi du mardi 01/12 de l'Équipe 1 n'y est donc pas encodée.
+
 **02/12/2026 (bis) — Pierre poursuit les deux FMROP d'Ohey le mercredi.**
 
 - **Mercredi 02/12 — Pierre reste sur le `656346`** (FMROP C/312 — Rue Trou du Loup 254)
