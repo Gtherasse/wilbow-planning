@@ -195,10 +195,11 @@ PLANNING = {
     ("PM", 0): [J("662190",
                   "RZ FTTH DIST Herstal — Rue Jean Vercheval 39, Bloc A",
                   caw="PANDA+")],
-    ("PM", 1): [
+    # 02/12 : Pierre poursuit les deux FMROP d Ohey le mercredi.
+    **{("PM", i): [
         J("656346", "FMROP C/312 — Rue Trou du Loup 254, Ohey", caw="PANDA+"),
         J("656374", "FMROP C/304 — Rue Bois d'Ohey 295, Ohey", caw="PANDA+"),
-    ],
+    ] for i in (1, 2)},
 
     # 27/11 : Johan sur le 679615 le lundi 30/11, en jointage, le meme
     # chantier que l Equipe 2 ce jour-la.

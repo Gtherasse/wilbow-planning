@@ -1948,6 +1948,19 @@ anciens `688836`, `690640` et `FH 32 Feed-In`, annulés ou supprimés pour d'aut
   proposition du 12/11 (inscrire la ligne du passage précédent dans le relevé avant de
   re-dater) **attend toujours ta validation**.
 
+**02/12/2026 (bis) — Pierre poursuit les deux FMROP d'Ohey le mercredi.**
+
+- **Mercredi 02/12 — Pierre reste sur le `656346`** (FMROP C/312 — Rue Trou du Loup 254)
+  **et le `656374`** (FMROP C/304 — Rue Bois d'Ohey 295), ses chantiers de la veille.
+  C@W **PANDA+**. Sa case du mercredi était grise.
+- Le jointage de ces deux dossiers se fait donc sur **deux jours**, mardi et mercredi.
+- **Monday.com — rien à faire.** Leurs colonnes Jointage portent déjà **Mattiuz Pierre
+  au 01/12**, première date de la série : la convention multi-jours est respectée, il
+  n'y a rien à changer.
+  💡 Ces deux dossiers sont les seuls dont le **relevé d'heures est tenu jour par jour**.
+  Si les heures des 01 et 02/12 y sont inscrites comme d'habitude, l'historique restera
+  complet — contrairement à la quinzaine d'autres chantiers bloqués pour cette raison.
+
 **02/12/2026 — nouveau code C@W relevé sur site : RUE DU PROGRÈS.**
 
 - **Mercredi 02/12 — le `672151`** (IZ FTTH 3 BU — Rue du Progrès 12A-12C, Landenne,
