@@ -1718,6 +1718,34 @@ confirmation.
 
 ---
 
+## Semaine 50 (07/12 au 11/12/2026) — créée le 03/12/2026
+
+Script `Planning/Config/_modele_planning_s50.py`, copié de la S49. PDF
+`Planning/Planning WILBOW - S50 - 07-11 dec 2026.pdf`, 2 pages.
+Les polices repartent de la taille de référence : les réductions successives de la S49
+(−5 %) ne sont **pas** reportées, chaque semaine recommençant avec de la marge.
+
+- **Lundi 07/12 — Meurisse Johan sur le `694012`** (OL — Electrabel, Quai du Halage 31,
+  Flémalle ; item Monday `3408514476`, statut déjà *Planifié*, toutes colonnes vides).
+  C@W **PANDA+**, demandé et confirmé par Geoffrey.
+  **Monday.com** : Jointage **vide → Meurisse Johan au 07/12**. Aucun conflit.
+- **Lundi 07/12 — Gauthier Petit et Avenia Geoffrey ABSENTS**, absence notée le 30/11 et
+  reprise automatiquement ici.
+  - **Mickael Bolmain travaille SEUL** ce lundi (confirmé le 03/12) : l'entête de
+    l'Équipe 1 ne porte que son nom via `NOMS_OVERRIDE`, et l'absence de Gauthier est
+    rappelée en **ligne nominative « G. Petit — ABSENT »**.
+  - La case d'Avenia Geoffrey passe en **ABSENT** au lieu de « Dépôt ».
+  - ⚠️ **Durée non précisée** pour l'un comme pour l'autre : seul le lundi est traité.
+- **Dan, Florian et Andreï : BTO les cinq jours**, reconduction habituelle.
+  ⚠️ **Dan revient de deux semaines d'absence** (24/11 → 04/12) : son retour le lundi
+  07/12 est une hypothèse de reconduction, pas une confirmation. Dis-moi s'il est encore
+  absent.
+- **Tout le reste de la semaine est gris** : les deux équipes, Pierre les cinq jours,
+  Johan hors ce lundi.
+- **Rendez-vous déjà enregistré pour plus tard** : le `HT 1673 A` de Johan le **mardi
+  15/12** (semaine 51), noté le 30/11.
+---
+
 ## Semaine 49 (30/11 au 04/12/2026) — créée le 09/11/2026
 
 Script `Planning/Config/_modele_planning_s49.py`, copié de la S48. PDF
@@ -4143,8 +4171,8 @@ chantier confirmé ce jour-là, la case ne porte que cette ligne.
 
 ## Absences à venir (à reprendre dans les semaines concernées)
 
-- **Gauthier Petit et Avenia Geoffrey ABSENTS le lundi 07/12/2026** (semaine 50,
-  **script à créer**). Noté le 30/11, motif **ABSENT** confirmé. Durée au-delà de ce
+- **Gauthier Petit et Avenia Geoffrey ABSENTS le lundi 07/12/2026** (semaine 50) —
+  ✅ **INTÉGRÉ au script S50 le 03/12.** Noté le 30/11, motif **ABSENT** confirmé. Durée au-delà de ce
   lundi non précisée.
   ⚠️ **Gauthier Petit est la moitié de l'Équipe 1** (avec Mickael Bolmain) : sans
   renfort, Mickael serait seul ce jour-là. Dis-moi qui le remplace, ou si l'Équipe 1 ne
