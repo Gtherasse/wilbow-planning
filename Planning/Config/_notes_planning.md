@@ -1976,6 +1976,19 @@ anciens `688836`, `690640` et `FH 32 Feed-In`, annulés ou supprimés pour d'aut
   proposition du 12/11 (inscrire la ligne du passage précédent dans le relevé avant de
   re-dater) **attend toujours ta validation**.
 
+**03/12/2026 — Johan sur le `680552` le vendredi 04/12.**
+
+- **Vendredi 04/12 — Johan sur le `680552`** (FQ — BB Neuron K12836, Huy, 3-81CH90950),
+  en **jointage**. C@W **PANDA+**. Sa case du vendredi était grise.
+- Le soufflage du dossier a été fait les 26 et 27/11 par l'Équipe 2 puis l'Équipe 1 ;
+  le jointage suit donc une semaine plus tard.
+- **Monday.com — une écriture, sans aucun risque.**
+  - `680552` (item `3308918299`) : Jointage **vide → Meurisse Johan au 04/12**. La
+    colonne était **entièrement libre** : aucun conflit, aucune trace effacée.
+  - Son statut reste **« A Planifier Jointage »**, plus avancé que *Planifié* : pas de
+    rétrogradation. Le dossier y est précisément parce que son jointage restait à
+    placer — c'est maintenant fait.
+
 **02/12/2026 (quinquies) — l'Équipe 2 retourne sur le `667920` le vendredi.**
 
 - **Vendredi 04/12 — l'Équipe 2 (Miguel ET Sam) sur le `667920`** (FOX FEED OUT BUL 1 -

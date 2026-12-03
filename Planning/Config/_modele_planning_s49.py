@@ -236,6 +236,10 @@ PLANNING = {
     ("JM", 2): [J("679615", "Feed out EUPEN FH01 — RAEREN FH07", caw="GO FIBER")],
     ("JM", 3): [J("690640", "RRROP C/123 — Rue Sabaré, Visé",
                   "+ M. Wilvers · G. Caruso", "commun", caw="PANDA+")],
+    # 03/12 : Johan sur le 680552 (BB Neuron K12836, Huy) le vendredi
+    # 04/12, en jointage. Sa case etait grise. C@W PANDA+.
+    ("JM", 4): [J("680552", "FQ — BB Neuron K12836, Huy (3-81CH90950)",
+                  caw="PANDA+")],
     # 30/11 : le 688836 est RETIRE du mercredi de Johan — sa case reste
     # VIDE (grisee), aucun remplacant. Le chantier est donc sans date.
 
