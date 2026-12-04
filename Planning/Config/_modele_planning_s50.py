@@ -56,6 +56,8 @@ AM    = "Après-midi"
 # Liens monday.com : n JMS -> URL de l item (https://wilbow.monday.com/boards/<board>/pulses/<item>)
 LIENS = {
     "694012": "https://wilbow.monday.com/boards/5089236279/pulses/3408514476",
+    "688836": "https://wilbow.monday.com/boards/5089236279/pulses/3211258684",
+    "667920": "https://wilbow.monday.com/boards/5089236279/pulses/3051265437",
 }
 # Liens des chantiers sans numero JMS
 CAT   = "https://wilbow.monday.com/boards/5089236279/pulses/3012698475"  # Fibre connexion Caterpillar Gensets
@@ -123,8 +125,19 @@ NOMS_OVERRIDE = {
 PLANNING = {
     # 03/12 : Johan sur le 694012 (OL - Electrabel, Quai du Halage 31,
     # Flemalle) le lundi 07/12. C@W PANDA+ confirme par Geoffrey.
-    ("JM", 0): [J("694012", "OL — Electrabel, Quai du Halage 31, Flémalle",
+    # 04/12 : le 694012 passe de JOHAN a PIERRE le lundi 07/12.
+    ("PM", 0): [J("694012", "OL — Electrabel, Quai du Halage 31, Flémalle",
                   caw="PANDA+")],
+
+    # 04/12 : Johan prend le 688836 (FQ ROP endommage 85AMAC/311, Amay),
+    # le ROP reste sans date depuis le 30/11, avec Mike Wilvers et
+    # Giuseppe Caruso. Ni l un ni l autre n a de ligne RESSOURCES.
+    ("JM", 0): [J("688836", "FQ ROP endommagé 85AMAC/311 — Amay",
+                  "+ M. Wilvers · G. Caruso", "commun", caw="PANDA+")],
+
+    # 04/12 : l Equipe 2 sur le 667920 (FOX FEED OUT BUL 1 - BUL 2) le
+    # lundi 07/12. Chantier BTO : rien n est encode sur Monday.
+    ("E2", 0): [J("667920", "FOX FEED OUT BUL 1 - BUL 2", caw="BTO")],
 
     # Absence notee le 30/11 : Gauthier Petit et Avenia Geoffrey sont
     # ABSENTS le lundi 07/12. Mickael Bolmain travaille SEUL ce jour-la
@@ -134,7 +147,9 @@ PLANNING = {
     ("GA", 0): ABS("ABSENT"),
 
     # Dan, Florian et Andrei : BTO les cinq jours, reconduction habituelle.
-    **{("DP", i): [X("BTO", caw="BTO")] for i in range(5)},
+    # 04/12 : Panait Dan est ABSENT toute la semaine 50 — il l etait deja
+    # du 24/11 au 04/12, ce qui porte l absence a trois semaines.
+    **{("DP", i): ABS("ABSENT") for i in range(5)},
     **{("FH", i): [X("BTO", caw="BTO")] for i in range(5)},
     **{("AN", i): [X("BTO", caw="BTO")] for i in range(5)},
 

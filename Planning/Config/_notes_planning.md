@@ -1725,6 +1725,28 @@ Script `Planning/Config/_modele_planning_s50.py`, copié de la S49. PDF
 Les polices repartent de la taille de référence : les réductions successives de la S49
 (−5 %) ne sont **pas** reportées, chaque semaine recommençant avec de la marge.
 
+**04/12/2026 — semaine 50 : le lundi se remplit, Dan absent toute la semaine.**
+
+- **Panait Dan ABSENT les cinq jours de la S50.** Son BTO disparaît.
+  ⚠️ Avec les 24/11 → 04/12 déjà couverts, cela fait **trois semaines d'absence
+  consécutives** (14 jours ouvrables). Motif toujours non précisé.
+- **Lundi 07/12 — le `694012`** (OL — Electrabel, Quai du Halage 31, Flémalle)
+  **passe de Johan à PIERRE**. C@W **PANDA+**.
+- **Lundi 07/12 — Johan reprend le `688836`** (FQ ROP endommagé **85AMAC/311 — Amay**),
+  **avec Mike Wilvers et Giuseppe Caruso**. C@W **PANDA+**.
+  ✅ **C'est le dernier chantier perdu qui retrouve une date** : annulé le 25/11 par la
+  maladie de Johan, replanifié au 02/12, retiré le 30/11, il était sans date depuis.
+  Il ne reste plus que le **`677406`** (Feed Out — Saint-Vith FH04) en suspens.
+- **Lundi 07/12 — l'Équipe 2 (Miguel ET Sam) sur le `667920`** (FOX FEED OUT BUL 1 -
+  BUL 2). **C@W BTO** : rien n'est encodé sur Monday.
+  ⚠️ **Cinquième apparition** de ce dossier au planning.
+- **Monday.com — deux écritures.**
+  - `694012` (item `3408514476`) : Jointage **Meurisse Johan → Mattiuz Pierre**, date du
+    07/12 conservée. Le 07/12 n'a pas encore eu lieu.
+  - `688836` (item `3211258684`) : Jointage **daté du 02 au 07/12**, Johan conservé.
+    Le 02/12 n'a pas eu lieu (le chantier avait été retiré) : rien n'est effacé.
+  - `667920` : **rien**, chantier BTO.
+
 - **Lundi 07/12 — Meurisse Johan sur le `694012`** (OL — Electrabel, Quai du Halage 31,
   Flémalle ; item Monday `3408514476`, statut déjà *Planifié*, toutes colonnes vides).
   C@W **PANDA+**, demandé et confirmé par Geoffrey.
