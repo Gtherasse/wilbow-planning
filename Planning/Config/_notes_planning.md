@@ -1976,6 +1976,13 @@ anciens `688836`, `690640` et `FH 32 Feed-In`, annulés ou supprimés pour d'aut
   proposition du 12/11 (inscrire la ligne du passage précédent dans le relevé avant de
   re-dater) **attend toujours ta validation**.
 
+**04/12/2026 — Pierre en BTO ce vendredi.**
+
+- **Vendredi 04/12 — Mattiuz Pierre en BTO.** Sa case était grise. C@W **BTO**.
+- **Monday.com — rien à faire**, chantier BTO : exception absolue.
+- La semaine 49 est désormais **complète** : plus aucune case grise, hors celles de
+  Johan et des équipes déjà traitées.
+
 **03/12/2026 — Johan sur le `680552` le vendredi 04/12.**
 
 - **Vendredi 04/12 — Johan sur le `680552`** (FQ — BB Neuron K12836, Huy, 3-81CH90950),
