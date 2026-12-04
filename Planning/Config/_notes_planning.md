@@ -1725,6 +1725,28 @@ Script `Planning/Config/_modele_planning_s50.py`, copié de la S49. PDF
 Les polices repartent de la taille de référence : les réductions successives de la S49
 (−5 %) ne sont **pas** reportées, chaque semaine recommençant avec de la marge.
 
+**04/12/2026 (ter) — le `680254` de Blégny pour Florian, Sam et Pierre le lundi.**
+
+- **Lundi 07/12 — Hanikenne Florian sur le `680254`** (RZ FTTH E2E — Rue de la
+  Bellefleur 7/9, Blégny), **avec Sam Feller**. C@W **PANDA+**, confirmé.
+  **Son BTO du lundi disparaît** (confirmé) ; il le garde les quatre autres jours.
+- **Pierre les rejoint l'APRÈS-MIDI**, après son `694012` du matin. Sa case porte donc
+  le 694012 puis le 680254 marqué **APRÈS-MIDI**, avec la pastille
+  « + F. Hanikenne · S. Feller ».
+  La case de Florian porte en retour « + S. Feller · P. Mattiuz (après-midi) ».
+- ✅ **Sam Feller retrouve une affectation** ce lundi : la question posée il y a une
+  heure est réglée.
+- **Monday.com — une écriture.**
+  - `680254` (item `3303320449`) : Jointage **vide → Hanikenne Florian + Feller Sam +
+    Mattiuz Pierre au 07/12**, et statut **« A préparer » → « Planifié »**. Toutes les
+    colonnes étaient libres.
+  - ⚠️ **Sam Feller est encodé en JOINTAGE pour la première fois** — il n'apparaît
+    d'habitude qu'en Soufflage, avec l'Équipe 2. C'est pourtant bien lui qui est sur
+    place. Dis-moi si je dois l'en retirer pour ne pas fausser la
+    Rentabilité_Chantiers.
+    ⚠️ Le dossier était **« A préparer »** : si la préparation n'est pas faite, dis-le
+    et je remets le statut d'origine. Même cas que le `HT 1673 A` et le `672151`.
+
 **04/12/2026 (bis) — lundi 07/12 : Bolmain rejoint Miguel, Sam sort de l'entête.**
 
 - **Lundi 07/12 — Mickael Bolmain part en Équipe 2 avec Miguel Dominguez** sur le
