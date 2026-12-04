@@ -117,7 +117,10 @@ CODES = {
 # RESSOURCES.
 NOMS_OVERRIDE = {
     # 03/12 : Gauthier Petit absent le lundi 07/12, Mickael travaille seul.
+    # 04/12 : Mickael rejoint Miguel en Equipe 2 ; Sam Feller est retire
+    # de l entete du lundi (« pour le moment »).
     ("E1", 0): ["Bolmain Mickael"],
+    ("E2", 0): ["Dominguez Miguel", "Bolmain Mickael"],
 }
 
 
@@ -143,7 +146,10 @@ PLANNING = {
     # ABSENTS le lundi 07/12. Mickael Bolmain travaille SEUL ce jour-la
     # (confirme le 03/12) : l entete du lundi ne porte que son nom et l
     # absence de Gauthier est rappelee en ligne nominative.
-    ("E1", 0): [A("ABSENT", q="G. Petit")],
+    ("E1", 0): [
+        A("ABSENT", q="G. Petit"),
+        A("→ ÉQUIPE 2", q="M. Bolmain"),
+    ],
     ("GA", 0): ABS("ABSENT"),
 
     # Dan, Florian et Andrei : BTO les cinq jours, reconduction habituelle.

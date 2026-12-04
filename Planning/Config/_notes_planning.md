@@ -1725,6 +1725,18 @@ Script `Planning/Config/_modele_planning_s50.py`, copié de la S49. PDF
 Les polices repartent de la taille de référence : les réductions successives de la S49
 (−5 %) ne sont **pas** reportées, chaque semaine recommençant avec de la marge.
 
+**04/12/2026 (bis) — lundi 07/12 : Bolmain rejoint Miguel, Sam sort de l'entête.**
+
+- **Lundi 07/12 — Mickael Bolmain part en Équipe 2 avec Miguel Dominguez** sur le
+  `667920`. L'entête de l'Équipe 2 affiche « **Dominguez Miguel / Bolmain Mickael** ».
+- **Sam Feller est RETIRÉ de l'entête du lundi**, « pour le moment ».
+  ⚠️ **Sam n'apparaît donc plus nulle part ce lundi** : il n'a ni chantier, ni absence.
+  Dis-moi ce qu'il fait et je complète — sinon il reste invisible sur la feuille.
+- **La case de l'Équipe 1 porte les deux informations** : « G. Petit — ABSENT » et
+  « M. Bolmain — → ÉQUIPE 2 », en lignes nominatives. L'Équipe 1 n'a donc personne au
+  travail ce lundi.
+- **Monday.com — rien à faire** : le `667920` est un chantier **BTO**.
+
 **04/12/2026 — semaine 50 : le lundi se remplit, Dan absent toute la semaine.**
 
 - **Panait Dan ABSENT les cinq jours de la S50.** Son BTO disparaît.
