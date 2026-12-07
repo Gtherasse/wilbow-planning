@@ -62,6 +62,7 @@ LIENS = {
     "679615": "https://wilbow.monday.com/boards/5089236279/pulses/3361311624",
     "653023": "https://wilbow.monday.com/boards/5089236279/pulses/3298749043",
     "644532": "https://wilbow.monday.com/boards/5089236279/pulses/3298788684",
+    "535674": "https://wilbow.monday.com/boards/5089236279/pulses/3416435511",
 }
 # Liens des chantiers sans numero JMS
 CAT   = "https://wilbow.monday.com/boards/5089236279/pulses/3012698475"  # Fibre connexion Caterpillar Gensets
@@ -185,8 +186,16 @@ PLANNING = {
     # 07/12 : Johan sur le LG 2202 A le mardi 08/12 et sur le BW 4583 A le
     # mercredi 09/12. Deux chantiers SANS numero JMS : l intitule est
     # cliquable. C@W PANDA+ pour les deux, confirme par Geoffrey.
-    ("JM", 1): [X("LG 2202 A", url=LG2202, caw="PANDA+")],
-    ("JM", 2): [X("BW 4583 A", url=BW4583, caw="PANDA+")],
+    # 07/12 : le 535674 (FTTH BF Liege - Feed-out FOx FH46) s ajoute a l
+    # APRES-MIDI du mardi ET du mercredi. C@W PANDA+.
+    ("JM", 1): [
+        X("LG 2202 A", url=LG2202, caw="PANDA+"),
+        J("535674", "FTTH BF Liège — Feed-out FOx FH46", q=AM, caw="PANDA+"),
+    ],
+    ("JM", 2): [
+        X("BW 4583 A", url=BW4583, caw="PANDA+"),
+        J("535674", "FTTH BF Liège — Feed-out FOx FH46", q=AM, caw="PANDA+"),
+    ],
 
     # Dan, Florian et Andrei : BTO les cinq jours, reconduction habituelle.
     # 04/12 : Panait Dan est ABSENT toute la semaine 50 — il l etait deja

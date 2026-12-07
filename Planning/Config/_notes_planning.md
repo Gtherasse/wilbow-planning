@@ -1725,6 +1725,19 @@ Script `Planning/Config/_modele_planning_s50.py`, copié de la S49. PDF
 Les polices repartent de la taille de référence : les réductions successives de la S49
 (−5 %) ne sont **pas** reportées, chaque semaine recommençant avec de la marge.
 
+**07/12/2026 (ter) — le `535674` l'après-midi du mardi et du mercredi pour Johan.**
+
+- **Mardi 08 et mercredi 09/12, APRÈS-MIDI — Johan sur le `535674`** (FTTH BF Liège —
+  Feed-out FOx FH46). C@W **PANDA+**, confirmé — le même que le `535147`, son voisin de
+  série (FH44/FH45).
+- Ses matinées gardent le `LG 2202 A` (mardi) et le `BW 4583 A` (mercredi).
+- **Monday.com — une écriture, sans aucun risque.**
+  - `535674` (item `3416435511`) : Jointage **vide → Meurisse Johan au 08/12**, premier
+    des deux jours. Toutes les colonnes étaient libres : aucun conflit.
+  - Son statut reste **« A Planifier Jointage »**, plus avancé que *Planifié* : pas de
+    rétrogradation. Le dossier y était justement parce que son jointage restait à
+    placer.
+
 **07/12/2026 (bis) — quatre ajouts sur la semaine 50.**
 
 - **Mardi 08/12 — Avenia Geoffrey, Fabrice Gaspard et Giuseppe Caruso** sur les deux
