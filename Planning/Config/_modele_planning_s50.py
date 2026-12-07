@@ -70,6 +70,7 @@ SIGN  = "https://wilbow.monday.com/boards/5089236279/pulses/2832088996"  # Signa
 FH32  = "https://wilbow.monday.com/boards/5089236279/pulses/2986868036"  # FH 32 FEED-IN
 LG2202 = "https://wilbow.monday.com/boards/5089236279/pulses/3399608088"  # LG 2202 A
 BW4583 = "https://wilbow.monday.com/boards/5089236279/pulses/3416311822"  # BW 4583 A
+FH40  = "https://wilbow.monday.com/boards/5089236279/pulses/3288631715"  # FH 40 Feed-In
 ROP   = "https://wilbow.monday.com/boards/5089236279/pulses/2697093519"  # ROP BTV
 HERON = "https://wilbow.monday.com/boards/5089236279/pulses/3151190410"  # SWDE TEGEC Test pression Héron
 MOVE41 = "https://wilbow.monday.com/boards/5089236279/pulses/3218880657"  # Vérification Move Rop 41FEX
@@ -128,6 +129,10 @@ NOMS_OVERRIDE = {
     # de l entete du lundi (« pour le moment »).
     ("E1", 0): ["Bolmain Mickael"],
     ("E2", 0): ["Dominguez Miguel", "Bolmain Mickael"],
+    # 07/12 : mardi 08/12, les deux equipes sont recomposees — Bolmain et
+    # Miguel en Equipe 1, Gauthier et Sam en Equipe 2.
+    ("E1", 1): ["Bolmain Mickael", "Dominguez Miguel"],
+    ("E2", 1): ["Petit Gauthier", "Feller Sam"],
 }
 
 
@@ -152,8 +157,11 @@ PLANNING = {
     # 04/12 : l Equipe 2 sur le 667920 (FOX FEED OUT BUL 1 - BUL 2) le
     # lundi 07/12. Chantier BTO : rien n est encode sur Monday.
     # 07/12 : l Equipe 2 reste sur le 667920 le mardi 08/12 aussi.
-    **{("E2", i): [J("667920", "FOX FEED OUT BUL 1 - BUL 2", caw="BTO")]
-       for i in (0, 1)},
+    ("E2", 0): [J("667920", "FOX FEED OUT BUL 1 - BUL 2", caw="BTO")],
+    # 07/12 : mardi 08/12, Gauthier Petit et Sam Feller forment l Equipe 2
+    # et font le FH 40 Loop 4 — le meme item Monday que le FH 40 Feed-In.
+    # C@W FIFTHNET.
+    ("E2", 1): [X("FH 40 Loop 4", url=FH40, caw="FIFTHNET")],
 
     # Absence notee le 30/11 : Gauthier Petit et Avenia Geoffrey sont
     # ABSENTS le lundi 07/12. Mickael Bolmain travaille SEUL ce jour-la
@@ -165,7 +173,9 @@ PLANNING = {
     ],
     # 07/12 : l Equipe 1 sur le 679615 (Feed out Eupen FH01 - Raeren FH07)
     # le mardi 08/12. C@W GO FIBER.
-    ("E1", 1): [J("679615", "Feed out EUPEN FH01 — RAEREN FH07", caw="GO FIBER")],
+    # 07/12 : le 679615 du mardi est REMPLACE — Bolmain et Miguel restent
+    # sur le 667920, leur chantier du lundi. Chantier BTO.
+    ("E1", 1): [J("667920", "FOX FEED OUT BUL 1 - BUL 2", caw="BTO")],
     ("GA", 0): ABS("ABSENT"),
 
     # 07/12 : Geoffrey Avenia, Fabrice Gaspard et Giuseppe Caruso sur les
@@ -182,6 +192,8 @@ PLANNING = {
     # mercredi 09 et le jeudi 10/12, en jointage. C@W GO FIBER.
     **{("PM", i): [J("679615", "Feed out EUPEN FH01 — RAEREN FH07",
                      caw="GO FIBER")] for i in (2, 3)},
+    # 07/12 : Pierre aussi sur le FH 40 Loop 4 le mardi 08/12.
+    ("PM", 1): [X("FH 40 Loop 4", url=FH40, caw="FIFTHNET")],
 
     # 07/12 : Johan sur le LG 2202 A le mardi 08/12 et sur le BW 4583 A le
     # mercredi 09/12. Deux chantiers SANS numero JMS : l intitule est

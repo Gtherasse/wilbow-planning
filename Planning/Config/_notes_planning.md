@@ -1725,6 +1725,33 @@ Script `Planning/Config/_modele_planning_s50.py`, copié de la S49. PDF
 Les polices repartent de la taille de référence : les réductions successives de la S49
 (−5 %) ne sont **pas** reportées, chaque semaine recommençant avec de la marge.
 
+**07/12/2026 (quater) — mardi 08/12 : les deux équipes sont recomposées.**
+
+- **Équipe 1 du mardi = Bolmain Mickael + Dominguez Miguel**, sur le **`667920`**
+  (FOX FEED OUT BUL 1 - BUL 2), **leur chantier du lundi**. Le `679615` qui y était
+  (ajouté ce matin) est **REMPLACÉ** — l'Équipe 1 ne le fait donc pas.
+- **Équipe 2 du mardi = Petit Gauthier + Feller Sam**, sur le **`FH 40 Loop 4`**,
+  C@W **FIFTHNET**.
+- **Pierre aussi sur le `FH 40 Loop 4`** le mardi, en jointage. Sa case du mardi était
+  grise.
+- ⚠️ **« FH 40 Loop 4 » n'existe pas comme item Monday** : c'est le **`FH 40 Feed-In`**
+  (item `3288631715`), confirmé par Geoffrey. Le planning affiche « FH 40 Loop 4 » mais
+  le lien pointe vers cet item.
+  💡 Si Loop 4 est une prestation distincte, un item séparé éviterait de mélanger les
+  relevés d'heures — dis-moi ce qu'il en est.
+- ⚠️ **Les deux équipes changent entièrement de composition pour un seul jour** : Bolmain
+  passe en Équipe 1 avec Miguel, Gauthier et Sam forment l'Équipe 2. Le mercredi, les
+  entêtes reprennent leur composition habituelle.
+- **Monday.com — une écriture, une abstention.**
+  - `FH 40 Feed-In` (item `3288631715`) : Soufflage **Bolmain + Petit + Dominguez +
+    Feller au 04/11 → Petit + Feller au 08/12**. Les passages des 04 et 06/11 sont
+    **inscrits au relevé d'heures** (`MD + SF`) : rien n'est perdu. Son statut
+    « A Encoder » n'est pas rétrogradé.
+  - ⚠️ Son **Jointage reste bloqué** : il porte **Mattiuz Pierre au 23/11**, le passage
+    réel du lundi 23, absent du relevé. La journée de Pierre du 08/12 n'y est donc pas
+    encodée.
+  - `667920` : **rien**, chantier BTO.
+
 **07/12/2026 (ter) — le `535674` l'après-midi du mardi et du mercredi pour Johan.**
 
 - **Mardi 08 et mercredi 09/12, APRÈS-MIDI — Johan sur le `535674`** (FTTH BF Liège —
