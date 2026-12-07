@@ -1725,6 +1725,19 @@ Script `Planning/Config/_modele_planning_s50.py`, copié de la S49. PDF
 Les polices repartent de la taille de référence : les réductions successives de la S49
 (−5 %) ne sont **pas** reportées, chaque semaine recommençant avec de la marge.
 
+**07/12/2026 — l'Équipe 1 sur le `679615` le mardi 08/12.**
+
+- **Mardi 08/12 — Équipe 1 (Bolmain + Petit) sur le `679615`** (Feed out Eupen FH01 —
+  Raeren FH07), C@W **GO FIBER**. Sa case du mardi était grise.
+- **Monday.com — rien modifié.** Le Soufflage du `679615` (item `3361311624`) porte
+  toujours **Bolmain + Petit + Feller au 23/11**, un passage réel dont le **relevé
+  d'heures est vide**.
+  ⚠️ Le dossier a été refait les 02, 03 et 04/12 par les deux équipes et Johan, et le
+  voici une fois de plus : **aucun de ces passages n'est encodé** et la colonne reste
+  bloquée sur le 23/11. C'est le cas le plus coûteux de la série — la proposition du
+  12/11 (inscrire le passage précédent dans le relevé avant de re-dater) **attend
+  toujours ta validation**.
+
 **04/12/2026 (ter) — le `680254` de Blégny pour Florian, Sam et Pierre le lundi.**
 
 - **Lundi 07/12 — Hanikenne Florian sur le `680254`** (RZ FTTH E2E — Rue de la

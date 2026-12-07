@@ -59,6 +59,7 @@ LIENS = {
     "688836": "https://wilbow.monday.com/boards/5089236279/pulses/3211258684",
     "667920": "https://wilbow.monday.com/boards/5089236279/pulses/3051265437",
     "680254": "https://wilbow.monday.com/boards/5089236279/pulses/3303320449",
+    "679615": "https://wilbow.monday.com/boards/5089236279/pulses/3361311624",
 }
 # Liens des chantiers sans numero JMS
 CAT   = "https://wilbow.monday.com/boards/5089236279/pulses/3012698475"  # Fibre connexion Caterpillar Gensets
@@ -155,6 +156,9 @@ PLANNING = {
         A("ABSENT", q="G. Petit"),
         A("→ ÉQUIPE 2", q="M. Bolmain"),
     ],
+    # 07/12 : l Equipe 1 sur le 679615 (Feed out Eupen FH01 - Raeren FH07)
+    # le mardi 08/12. C@W GO FIBER.
+    ("E1", 1): [J("679615", "Feed out EUPEN FH01 — RAEREN FH07", caw="GO FIBER")],
     ("GA", 0): ABS("ABSENT"),
 
     # Dan, Florian et Andrei : BTO les cinq jours, reconduction habituelle.
