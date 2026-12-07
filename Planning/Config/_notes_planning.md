@@ -1725,6 +1725,20 @@ Script `Planning/Config/_modele_planning_s50.py`, copié de la S49. PDF
 Les polices repartent de la taille de référence : les réductions successives de la S49
 (−5 %) ne sont **pas** reportées, chaque semaine recommençant avec de la marge.
 
+**07/12/2026 (quinquies) — Pierre sur le `679363` le mardi, le FH 40 lui est retiré.**
+
+- **Mardi 08/12 — Pierre sur le `679363`** (RZ 15SDU — Voie de l'Univers A1.2, Neolegia
+  Liège), en jointage. C@W **PANDA+**.
+  **Le `FH 40 Loop 4` lui est RETIRÉ** (confirmé) : il reste à l'Équipe 2, Gauthier et
+  Sam. Il n'y aura donc été posé qu'une demi-heure.
+- **Monday.com — une écriture, sans risque.**
+  - `679363` (item `3157275187`) : Jointage **vide → Mattiuz Pierre au 08/12**. La
+    colonne était libre. Statut déjà *Planifié*.
+  - ⚠️ Son **Soufflage** porte **Dominguez + Feller + Bolmain + Petit au 03/12**, le
+    passage réel de jeudi dernier, et son relevé d'heures s'arrête au **27/08** : ce
+    passage n'y est pas tracé. Rien à faire ici, mais la colonne est désormais bloquée
+    pour la suite.
+
 **07/12/2026 (quater) — mardi 08/12 : les deux équipes sont recomposées.**
 
 - **Équipe 1 du mardi = Bolmain Mickael + Dominguez Miguel**, sur le **`667920`**

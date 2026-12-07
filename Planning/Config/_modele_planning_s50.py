@@ -63,6 +63,7 @@ LIENS = {
     "653023": "https://wilbow.monday.com/boards/5089236279/pulses/3298749043",
     "644532": "https://wilbow.monday.com/boards/5089236279/pulses/3298788684",
     "535674": "https://wilbow.monday.com/boards/5089236279/pulses/3416435511",
+    "679363": "https://wilbow.monday.com/boards/5089236279/pulses/3157275187",
 }
 # Liens des chantiers sans numero JMS
 CAT   = "https://wilbow.monday.com/boards/5089236279/pulses/3012698475"  # Fibre connexion Caterpillar Gensets
@@ -192,8 +193,10 @@ PLANNING = {
     # mercredi 09 et le jeudi 10/12, en jointage. C@W GO FIBER.
     **{("PM", i): [J("679615", "Feed out EUPEN FH01 — RAEREN FH07",
                      caw="GO FIBER")] for i in (2, 3)},
-    # 07/12 : Pierre aussi sur le FH 40 Loop 4 le mardi 08/12.
-    ("PM", 1): [X("FH 40 Loop 4", url=FH40, caw="FIFTHNET")],
+    # 07/12 : Pierre devait faire le FH 40 Loop 4 le mardi ; il est
+    # REMPLACE par le 679363 (Neolegia Liege). Le FH 40 reste a l Equipe 2.
+    ("PM", 1): [J("679363", "RZ 15SDU — Voie de l'Univers A1.2, Neolegia Liège",
+                  caw="PANDA+")],
 
     # 07/12 : Johan sur le LG 2202 A le mardi 08/12 et sur le BW 4583 A le
     # mercredi 09/12. Deux chantiers SANS numero JMS : l intitule est
