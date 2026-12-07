@@ -1725,6 +1725,34 @@ Script `Planning/Config/_modele_planning_s50.py`, copié de la S49. PDF
 Les polices repartent de la taille de référence : les réductions successives de la S49
 (−5 %) ne sont **pas** reportées, chaque semaine recommençant avec de la marge.
 
+**07/12/2026 (bis) — quatre ajouts sur la semaine 50.**
+
+- **Mardi 08/12 — Avenia Geoffrey, Fabrice Gaspard et Giuseppe Caruso** sur les deux
+  Burg-Reuland (`653023` cluster 19 et `644532` cluster 2), **le même chantier que le
+  jeudi 03/12**, avec **Giuseppe en plus** cette fois. Pastille
+  « + G. Caruso · F. Gaspard ». **C@W BTO** : rien sur Monday.
+- **Mardi 08/12 — l'Équipe 2 reste sur le `667920`** (FOX FEED OUT BUL 1 - BUL 2),
+  comme le lundi. **C@W BTO**. ⚠️ **Sixième apparition** de ce dossier.
+  L'entête du mardi redevient « Dominguez Miguel / Feller Sam » : Mickael Bolmain
+  repart en Équipe 1 et Sam revient.
+- **Mercredi 09 et jeudi 10/12 — Pierre sur le `679615`** (Feed out Eupen FH01 —
+  Raeren FH07), en jointage. C@W **GO FIBER**.
+- **Mardi 08/12 — Johan sur le `LG 2202 A`** et **mercredi 09/12 sur le `BW 4583 A`**.
+  Deux chantiers **sans numéro JMS** : leur intitulé est cliquable. C@W **PANDA+** pour
+  les deux, confirmé par Geoffrey.
+- **Monday.com — deux écritures, une abstention.**
+  - `LG 2202 A` (item `3399608088`) : Jointage **vide → Meurisse Johan au 08/12**,
+    statut **« À analyser » → « Planifié »**.
+  - `BW 4583 A` (item `3416311822`) : Jointage **vide → Meurisse Johan au 09/12**,
+    statut **« À analyser » → « Planifié »**.
+    ⚠️ Les deux étaient **« À analyser » dans « Nouveau Dispatch »**, comme le
+    `HT 1673 A` le 30/11. Si l'analyse n'est pas faite, dis-le et je remets les statuts.
+  - ⚠️ `679615` (item `3361311624`) : **rien modifié.** Son **Jointage** porte
+    **Meurisse Johan au 02/12**, un passage réel au relevé vide ; son **Soufflage** est
+    bloqué au 23/11 depuis deux semaines. Les deux journées de Pierre ne peuvent donc
+    pas y être encodées.
+  - `667920` et les deux Burg-Reuland : **rien**, chantiers BTO.
+
 **07/12/2026 — l'Équipe 1 sur le `679615` le mardi 08/12.**
 
 - **Mardi 08/12 — Équipe 1 (Bolmain + Petit) sur le `679615`** (Feed out Eupen FH01 —

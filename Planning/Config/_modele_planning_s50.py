@@ -60,11 +60,15 @@ LIENS = {
     "667920": "https://wilbow.monday.com/boards/5089236279/pulses/3051265437",
     "680254": "https://wilbow.monday.com/boards/5089236279/pulses/3303320449",
     "679615": "https://wilbow.monday.com/boards/5089236279/pulses/3361311624",
+    "653023": "https://wilbow.monday.com/boards/5089236279/pulses/3298749043",
+    "644532": "https://wilbow.monday.com/boards/5089236279/pulses/3298788684",
 }
 # Liens des chantiers sans numero JMS
 CAT   = "https://wilbow.monday.com/boards/5089236279/pulses/3012698475"  # Fibre connexion Caterpillar Gensets
 SIGN  = "https://wilbow.monday.com/boards/5089236279/pulses/2832088996"  # SignaDyn - Zone D - Soufflage et Soudage reste zone D
 FH32  = "https://wilbow.monday.com/boards/5089236279/pulses/2986868036"  # FH 32 FEED-IN
+LG2202 = "https://wilbow.monday.com/boards/5089236279/pulses/3399608088"  # LG 2202 A
+BW4583 = "https://wilbow.monday.com/boards/5089236279/pulses/3416311822"  # BW 4583 A
 ROP   = "https://wilbow.monday.com/boards/5089236279/pulses/2697093519"  # ROP BTV
 HERON = "https://wilbow.monday.com/boards/5089236279/pulses/3151190410"  # SWDE TEGEC Test pression Héron
 MOVE41 = "https://wilbow.monday.com/boards/5089236279/pulses/3218880657"  # Vérification Move Rop 41FEX
@@ -146,7 +150,9 @@ PLANNING = {
 
     # 04/12 : l Equipe 2 sur le 667920 (FOX FEED OUT BUL 1 - BUL 2) le
     # lundi 07/12. Chantier BTO : rien n est encode sur Monday.
-    ("E2", 0): [J("667920", "FOX FEED OUT BUL 1 - BUL 2", caw="BTO")],
+    # 07/12 : l Equipe 2 reste sur le 667920 le mardi 08/12 aussi.
+    **{("E2", i): [J("667920", "FOX FEED OUT BUL 1 - BUL 2", caw="BTO")]
+       for i in (0, 1)},
 
     # Absence notee le 30/11 : Gauthier Petit et Avenia Geoffrey sont
     # ABSENTS le lundi 07/12. Mickael Bolmain travaille SEUL ce jour-la
@@ -160,6 +166,27 @@ PLANNING = {
     # le mardi 08/12. C@W GO FIBER.
     ("E1", 1): [J("679615", "Feed out EUPEN FH01 — RAEREN FH07", caw="GO FIBER")],
     ("GA", 0): ABS("ABSENT"),
+
+    # 07/12 : Geoffrey Avenia, Fabrice Gaspard et Giuseppe Caruso sur les
+    # deux Burg-Reuland le mardi 08/12, comme le jeudi 03/12 (S49) mais
+    # avec Giuseppe en plus. Chantiers BTO : rien sur Monday.
+    ("GA", 1): [
+        J("653023", "Burg-Reuland FH01 cluster 19",
+          "+ G. Caruso · F. Gaspard", "commun", caw="BTO"),
+        J("644532", "Burg-Reuland FH01 cluster 2",
+          "+ G. Caruso · F. Gaspard", "commun", caw="BTO"),
+    ],
+
+    # 07/12 : Pierre sur le 679615 (Feed out Eupen FH01 - Raeren FH07) le
+    # mercredi 09 et le jeudi 10/12, en jointage. C@W GO FIBER.
+    **{("PM", i): [J("679615", "Feed out EUPEN FH01 — RAEREN FH07",
+                     caw="GO FIBER")] for i in (2, 3)},
+
+    # 07/12 : Johan sur le LG 2202 A le mardi 08/12 et sur le BW 4583 A le
+    # mercredi 09/12. Deux chantiers SANS numero JMS : l intitule est
+    # cliquable. C@W PANDA+ pour les deux, confirme par Geoffrey.
+    ("JM", 1): [X("LG 2202 A", url=LG2202, caw="PANDA+")],
+    ("JM", 2): [X("BW 4583 A", url=BW4583, caw="PANDA+")],
 
     # Dan, Florian et Andrei : BTO les cinq jours, reconduction habituelle.
     # 04/12 : Panait Dan est ABSENT toute la semaine 50 — il l etait deja
