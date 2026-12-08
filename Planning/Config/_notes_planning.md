@@ -1725,6 +1725,32 @@ Script `Planning/Config/_modele_planning_s50.py`, copié de la S49. PDF
 Les polices repartent de la taille de référence : les réductions successives de la S49
 (−5 %) ne sont **pas** reportées, chaque semaine recommençant avec de la marge.
 
+**08/12/2026 — Miguel absent : Mickael, Gauthier et Sam réunis en Équipe 1.**
+
+- **Mardi 08/12 — Dominguez Miguel ABSENT.** ⚠️ **Durée inconnue** : seul le mardi est
+  traité.
+- **L'Équipe 1 du jour devient Bolmain Mickael + Petit Gauthier + Feller Sam**, sur le
+  **`679615`** (Feed out Eupen FH01 — Raeren FH07), C@W **GO FIBER**. L'absence de
+  Miguel est rappelée en **ligne nominative** sous le chantier.
+- **L'Équipe 2 n'a plus personne** : son entête ne garde que « Dominguez Miguel » et sa
+  case est **barrée**.
+- **Deux chantiers sont ANNULÉS** (confirmé) :
+  - le **`667920`** (FOX FEED OUT BUL 1 - BUL 2), qu'avaient Bolmain et Miguel ;
+  - le **`FH 40 Loop 4`**, qu'avaient Gauthier et Sam.
+  ⚠️ **Aucun des deux n'est replacé.** Le `667920` en est à sa **septième apparition**
+  au planning et n'a été réellement fait qu'une fois, le lundi 30/11. Dis-moi quand les
+  reprogrammer.
+- **Monday.com — rien écrit, deux points à signaler.**
+  - ⚠️ `FH 40 Feed-In` (item `3288631715`) : j'y avais inscrit hier **Petit + Feller au
+    08/12** en Soufflage. **Ce passage n'aura pas lieu.** Veux-tu que je restaure la
+    valeur précédente (**Bolmain + Petit + Dominguez + Feller au 04/11**, qui
+    correspondait aux passages tracés au relevé) ? Je ne le fais pas de ma propre
+    initiative.
+  - ⚠️ `679615` (item `3361311624`) : **Soufflage toujours bloqué** au 23/11. Le
+    passage de l'Équipe 1 d'aujourd'hui n'y sera pas encodé — comme tous ceux depuis
+    le 23/11.
+  - `667920` : **rien**, chantier BTO.
+
 **07/12/2026 (quinquies) — Pierre sur le `679363` le mardi, le FH 40 lui est retiré.**
 
 - **Mardi 08/12 — Pierre sur le `679363`** (RZ 15SDU — Voie de l'Univers A1.2, Neolegia

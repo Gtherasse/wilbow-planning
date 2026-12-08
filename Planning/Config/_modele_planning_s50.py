@@ -132,8 +132,11 @@ NOMS_OVERRIDE = {
     ("E2", 0): ["Dominguez Miguel", "Bolmain Mickael"],
     # 07/12 : mardi 08/12, les deux equipes sont recomposees — Bolmain et
     # Miguel en Equipe 1, Gauthier et Sam en Equipe 2.
-    ("E1", 1): ["Bolmain Mickael", "Dominguez Miguel"],
-    ("E2", 1): ["Petit Gauthier", "Feller Sam"],
+    # 08/12 : Miguel est ABSENT. L Equipe 1 du mardi devient Bolmain +
+    # Petit + Feller ; l Equipe 2 n a plus personne, son entete ne garde
+    # que Miguel et sa case est barree.
+    ("E1", 1): ["Bolmain Mickael", "Petit Gauthier", "Feller Sam"],
+    ("E2", 1): ["Dominguez Miguel"],
 }
 
 
@@ -159,10 +162,9 @@ PLANNING = {
     # lundi 07/12. Chantier BTO : rien n est encode sur Monday.
     # 07/12 : l Equipe 2 reste sur le 667920 le mardi 08/12 aussi.
     ("E2", 0): [J("667920", "FOX FEED OUT BUL 1 - BUL 2", caw="BTO")],
-    # 07/12 : mardi 08/12, Gauthier Petit et Sam Feller forment l Equipe 2
-    # et font le FH 40 Loop 4 — le meme item Monday que le FH 40 Feed-In.
-    # C@W FIFTHNET.
-    ("E2", 1): [X("FH 40 Loop 4", url=FH40, caw="FIFTHNET")],
+    # 08/12 : le FH 40 Loop 4 est ANNULE, Gauthier et Sam passant en
+    # Equipe 1. L Equipe 2 n a plus personne ce mardi.
+    ("E2", 1): ABS("ABSENT"),
 
     # Absence notee le 30/11 : Gauthier Petit et Avenia Geoffrey sont
     # ABSENTS le lundi 07/12. Mickael Bolmain travaille SEUL ce jour-la
@@ -174,9 +176,13 @@ PLANNING = {
     ],
     # 07/12 : l Equipe 1 sur le 679615 (Feed out Eupen FH01 - Raeren FH07)
     # le mardi 08/12. C@W GO FIBER.
-    # 07/12 : le 679615 du mardi est REMPLACE — Bolmain et Miguel restent
-    # sur le 667920, leur chantier du lundi. Chantier BTO.
-    ("E1", 1): [J("667920", "FOX FEED OUT BUL 1 - BUL 2", caw="BTO")],
+    # 08/12 : Miguel absent — Mickael, Gauthier et Sam forment l Equipe 1
+    # et font le 679615 (Feed out Eupen FH01 - Raeren FH07), C@W GO FIBER.
+    # Le 667920 qui y etait est ANNULE, comme le FH 40 Loop 4 de l Equipe 2.
+    ("E1", 1): [
+        J("679615", "Feed out EUPEN FH01 — RAEREN FH07", caw="GO FIBER"),
+        A("ABSENT", q="M. Dominguez"),
+    ],
     ("GA", 0): ABS("ABSENT"),
 
     # 07/12 : Geoffrey Avenia, Fabrice Gaspard et Giuseppe Caruso sur les
