@@ -135,8 +135,11 @@ NOMS_OVERRIDE = {
     # 08/12 : Miguel est ABSENT. L Equipe 1 du mardi devient Bolmain +
     # Petit + Feller ; l Equipe 2 n a plus personne, son entete ne garde
     # que Miguel et sa case est barree.
-    ("E1", 1): ["Bolmain Mickael", "Petit Gauthier", "Feller Sam"],
-    ("E2", 1): ["Dominguez Miguel"],
+    # 08/12 : Miguel absent le mardi ET le mercredi : meme composition les
+    # deux jours.
+    **{("E1", i): ["Bolmain Mickael", "Petit Gauthier", "Feller Sam"]
+       for i in (1, 2)},
+    **{("E2", i): ["Dominguez Miguel"] for i in (1, 2)},
 }
 
 
@@ -164,7 +167,7 @@ PLANNING = {
     ("E2", 0): [J("667920", "FOX FEED OUT BUL 1 - BUL 2", caw="BTO")],
     # 08/12 : le FH 40 Loop 4 est ANNULE, Gauthier et Sam passant en
     # Equipe 1. L Equipe 2 n a plus personne ce mardi.
-    ("E2", 1): ABS("ABSENT"),
+    **{("E2", i): ABS("ABSENT") for i in (1, 2)},
 
     # Absence notee le 30/11 : Gauthier Petit et Avenia Geoffrey sont
     # ABSENTS le lundi 07/12. Mickael Bolmain travaille SEUL ce jour-la
@@ -179,10 +182,12 @@ PLANNING = {
     # 08/12 : Miguel absent — Mickael, Gauthier et Sam forment l Equipe 1
     # et font le 679615 (Feed out Eupen FH01 - Raeren FH07), C@W GO FIBER.
     # Le 667920 qui y etait est ANNULE, comme le FH 40 Loop 4 de l Equipe 2.
-    ("E1", 1): [
+    # 08/12 : Miguel est aussi absent le MERCREDI 09/12 ; l Equipe 1 garde
+    # la meme composition et le meme chantier les deux jours.
+    **{("E1", i): [
         J("679615", "Feed out EUPEN FH01 — RAEREN FH07", caw="GO FIBER"),
         A("ABSENT", q="M. Dominguez"),
-    ],
+    ] for i in (1, 2)},
     ("GA", 0): ABS("ABSENT"),
 
     # 07/12 : Geoffrey Avenia, Fabrice Gaspard et Giuseppe Caruso sur les

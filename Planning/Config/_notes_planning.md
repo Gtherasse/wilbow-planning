@@ -1725,6 +1725,22 @@ Script `Planning/Config/_modele_planning_s50.py`, copié de la S49. PDF
 Les polices repartent de la taille de référence : les réductions successives de la S49
 (−5 %) ne sont **pas** reportées, chaque semaine recommençant avec de la marge.
 
+**08/12/2026 (bis) — Miguel absent mercredi aussi : même dispositif reconduit.**
+
+- **Mercredi 09/12 — Dominguez Miguel ABSENT** pour le deuxième jour.
+  ⚠️ **Durée toujours inconnue** au-delà du mercredi.
+- **L'Équipe 1 du mercredi reste Bolmain + Petit + Feller**, sur le **`679615`**
+  (Feed out Eupen FH01 — Raeren FH07), **le même dossier qu'aujourd'hui**. C@W
+  **GO FIBER**. L'absence de Miguel est rappelée en ligne nominative.
+- **L'Équipe 2 reste barrée** le mercredi, son entête ne gardant que Miguel.
+- ⚠️ **Pierre est aussi sur le `679615` le mercredi et le jeudi** (posé le 07/12) :
+  **quatre personnes sur le même dossier mercredi**, l'Équipe 1 en soufflage et Pierre
+  en jointage.
+- **Monday.com — rien écrit.** Le Soufflage du `679615` (item `3361311624`) est
+  **bloqué au 23/11** depuis plus de deux semaines, son relevé d'heures étant vide ;
+  son Jointage porte Johan au 02/12, également non tracé. **Aucun des passages de la
+  S49 ni de la S50 n'y est encodé.**
+
 **08/12/2026 — Miguel absent : Mickael, Gauthier et Sam réunis en Équipe 1.**
 
 - **Mardi 08/12 — Dominguez Miguel ABSENT.** ⚠️ **Durée inconnue** : seul le mardi est
