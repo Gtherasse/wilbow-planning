@@ -1725,6 +1725,16 @@ Script `Planning/Config/_modele_planning_s50.py`, copié de la S49. PDF
 Les polices repartent de la taille de référence : les réductions successives de la S49
 (−5 %) ne sont **pas** reportées, chaque semaine recommençant avec de la marge.
 
+**08/12/2026 (ter) — Geoffrey et Fabrice poursuivent les Burg-Reuland le mercredi.**
+
+- **Mercredi 09/12 — Avenia Geoffrey et Fabrice Gaspard** sur le **`653023`** (cluster
+  19) et le **`644532`** (cluster 2), les mêmes chantiers qu'aujourd'hui.
+  **Sans Giuseppe Caruso** : la pastille repasse à « + F. Gaspard ».
+  ⚠️ Giuseppe n'apparaît donc plus nulle part mercredi. Dis-moi s'il doit y être.
+- C'est leur **sixième jour** sur ces deux dossiers (lundi 30/11 → jeudi 03/12, puis
+  mardi 08 et mercredi 09/12).
+- **Monday.com — rien à faire**, chantiers **BTO** : exception absolue.
+
 **08/12/2026 (bis) — Miguel absent mercredi aussi : même dispositif reconduit.**
 
 - **Mercredi 09/12 — Dominguez Miguel ABSENT** pour le deuxième jour.

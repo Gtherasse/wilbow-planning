@@ -199,6 +199,14 @@ PLANNING = {
         J("644532", "Burg-Reuland FH01 cluster 2",
           "+ G. Caruso · F. Gaspard", "commun", caw="BTO"),
     ],
+    # 08/12 : Geoffrey et Fabrice poursuivent les deux Burg-Reuland le
+    # mercredi 09/12, SANS Giuseppe Caruso.
+    ("GA", 2): [
+        J("653023", "Burg-Reuland FH01 cluster 19",
+          "+ F. Gaspard", "commun", caw="BTO"),
+        J("644532", "Burg-Reuland FH01 cluster 2",
+          "+ F. Gaspard", "commun", caw="BTO"),
+    ],
 
     # 07/12 : Pierre sur le 679615 (Feed out Eupen FH01 - Raeren FH07) le
     # mercredi 09 et le jeudi 10/12, en jointage. C@W GO FIBER.
