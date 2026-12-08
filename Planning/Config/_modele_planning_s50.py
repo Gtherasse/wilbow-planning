@@ -64,6 +64,7 @@ LIENS = {
     "644532": "https://wilbow.monday.com/boards/5089236279/pulses/3298788684",
     "535674": "https://wilbow.monday.com/boards/5089236279/pulses/3416435511",
     "679363": "https://wilbow.monday.com/boards/5089236279/pulses/3157275187",
+    "631501": "https://wilbow.monday.com/boards/5089236279/pulses/3309938588",
 }
 # Liens des chantiers sans numero JMS
 CAT   = "https://wilbow.monday.com/boards/5089236279/pulses/3012698475"  # Fibre connexion Caterpillar Gensets
@@ -139,7 +140,10 @@ NOMS_OVERRIDE = {
     # deux jours.
     **{("E1", i): ["Bolmain Mickael", "Petit Gauthier", "Feller Sam"]
        for i in (1, 2)},
-    **{("E2", i): ["Dominguez Miguel"] for i in (1, 2)},
+    ("E2", 1): ["Dominguez Miguel"],
+    # 08/12 : mercredi 09/12 Miguel est PRESENT : l Equipe 2 c est lui,
+    # avec Fabrice Gaspard et Geoffrey Avenia en renfort (pastille).
+    ("E2", 2): ["Dominguez Miguel"],
 }
 
 
@@ -167,7 +171,11 @@ PLANNING = {
     ("E2", 0): [J("667920", "FOX FEED OUT BUL 1 - BUL 2", caw="BTO")],
     # 08/12 : le FH 40 Loop 4 est ANNULE, Gauthier et Sam passant en
     # Equipe 1. L Equipe 2 n a plus personne ce mardi.
-    **{("E2", i): ABS("ABSENT") for i in (1, 2)},
+    ("E2", 1): ABS("ABSENT"),
+    # 08/12 : mercredi 09/12, Miguel sur le 667920 avec Fabrice Gaspard et
+    # Geoffrey Avenia. Chantier BTO : rien n est encode sur Monday.
+    ("E2", 2): [J("667920", "FOX FEED OUT BUL 1 - BUL 2",
+                  "+ F. Gaspard · G. Avenia", "commun", caw="BTO")],
 
     # Absence notee le 30/11 : Gauthier Petit et Avenia Geoffrey sont
     # ABSENTS le lundi 07/12. Mickael Bolmain travaille SEUL ce jour-la
@@ -184,10 +192,14 @@ PLANNING = {
     # Le 667920 qui y etait est ANNULE, comme le FH 40 Loop 4 de l Equipe 2.
     # 08/12 : Miguel est aussi absent le MERCREDI 09/12 ; l Equipe 1 garde
     # la meme composition et le meme chantier les deux jours.
-    **{("E1", i): [
+    ("E1", 1): [
         J("679615", "Feed out EUPEN FH01 — RAEREN FH07", caw="GO FIBER"),
         A("ABSENT", q="M. Dominguez"),
-    ] for i in (1, 2)},
+    ],
+    # 08/12 : Miguel est PRESENT le mercredi — plus d absence a signaler.
+    # L Equipe 1 garde la meme composition et le meme chantier.
+    ("E1", 2): [J("679615", "Feed out EUPEN FH01 — RAEREN FH07",
+                  caw="GO FIBER")],
     ("GA", 0): ABS("ABSENT"),
 
     # 07/12 : Geoffrey Avenia, Fabrice Gaspard et Giuseppe Caruso sur les
@@ -199,19 +211,17 @@ PLANNING = {
         J("644532", "Burg-Reuland FH01 cluster 2",
           "+ G. Caruso · F. Gaspard", "commun", caw="BTO"),
     ],
-    # 08/12 : Geoffrey et Fabrice poursuivent les deux Burg-Reuland le
-    # mercredi 09/12, SANS Giuseppe Caruso.
-    ("GA", 2): [
-        J("653023", "Burg-Reuland FH01 cluster 19",
-          "+ F. Gaspard", "commun", caw="BTO"),
-        J("644532", "Burg-Reuland FH01 cluster 2",
-          "+ F. Gaspard", "commun", caw="BTO"),
-    ],
+    # 08/12 : les deux Burg-Reuland du mercredi sont ANNULES — Geoffrey et
+    # Fabrice rejoignent Miguel sur le 667920, en Equipe 2.
+    ("GA", 2): ABS("→ ÉQUIPE 2"),
 
     # 07/12 : Pierre sur le 679615 (Feed out Eupen FH01 - Raeren FH07) le
     # mercredi 09 et le jeudi 10/12, en jointage. C@W GO FIBER.
-    **{("PM", i): [J("679615", "Feed out EUPEN FH01 — RAEREN FH07",
-                     caw="GO FIBER")] for i in (2, 3)},
+    # 08/12 : le mercredi de Pierre passe au 631501 (INTERCO BURGRE-01
+    # BUR50) ; il ne garde le 679615 que le jeudi.
+    ("PM", 2): [J("631501", "INTERCO BURGRE-01 BUR50", caw="PANDA+")],
+    ("PM", 3): [J("679615", "Feed out EUPEN FH01 — RAEREN FH07",
+                  caw="GO FIBER")],
     # 07/12 : Pierre devait faire le FH 40 Loop 4 le mardi ; il est
     # REMPLACE par le 679363 (Neolegia Liege). Le FH 40 reste a l Equipe 2.
     ("PM", 1): [J("679363", "RZ 15SDU — Voie de l'Univers A1.2, Neolegia Liège",

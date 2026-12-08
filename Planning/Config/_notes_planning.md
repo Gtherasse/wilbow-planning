@@ -1725,6 +1725,29 @@ Script `Planning/Config/_modele_planning_s50.py`, copié de la S49. PDF
 Les polices repartent de la taille de référence : les réductions successives de la S49
 (−5 %) ne sont **pas** reportées, chaque semaine recommençant avec de la marge.
 
+**08/12/2026 (quater) — mercredi 09/12 remanié : Miguel revient, Pierre passe au `631501`.**
+
+- **Miguel Dominguez est PRÉSENT le mercredi.** La ligne nominative « M. Dominguez —
+  ABSENT » disparaît de l'Équipe 1, qui garde **Bolmain + Petit + Feller** sur le
+  `679615` (composition inchangée, confirmé).
+- **Mercredi 09/12 — l'Équipe 2, c'est Miguel, sur le `667920`** (FOX FEED OUT BUL 1 -
+  BUL 2), **avec Fabrice Gaspard et Geoffrey Avenia** en renfort : pastille
+  « + F. Gaspard · G. Avenia ». La ligne d'Avenia Geoffrey affiche **« → ÉQUIPE 2 »**.
+  **C@W BTO** : rien n'est encodé sur Monday. ⚠️ **Huitième apparition** du `667920`.
+- ⚠️ **Les deux Burg-Reuland du mercredi sont ANNULÉS** (`653023` et `644532`), posés
+  il y a à peine une heure : Geoffrey et Fabrice rejoignent Miguel. **Aucun des deux
+  n'est replacé.** Giuseppe Caruso n'apparaît nulle part ce mercredi.
+- **Mercredi 09/12 — Pierre passe sur le `631501`** (INTERCO BURGRE-01 BUR50),
+  C@W **PANDA+**, **à la place du `679615`** qu'il ne garde que le jeudi.
+  ✅ Le mercredi n'a donc plus que l'Équipe 1 sur le Raeren, au lieu de quatre personnes.
+- **Monday.com — une écriture.**
+  - `631501` (item `3309938588`) : Jointage **vide → Mattiuz Pierre au 09/12**. La
+    colonne était libre, statut déjà *Planifié*.
+    ⚠️ Son **Soufflage** porte toujours **Gaspard + Avenia au 20/11** — et la
+    modification externe du 25/11 (Dominguez et Feller retirés par quelqu'un d'autre)
+    **n'est toujours pas arbitrée**.
+  - `667920` et les deux Burg-Reuland : **rien**, chantiers BTO.
+
 **08/12/2026 (ter) — Geoffrey et Fabrice poursuivent les Burg-Reuland le mercredi.**
 
 - **Mercredi 09/12 — Avenia Geoffrey et Fabrice Gaspard** sur le **`653023`** (cluster
