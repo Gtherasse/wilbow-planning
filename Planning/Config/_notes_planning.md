@@ -1725,6 +1725,35 @@ Script `Planning/Config/_modele_planning_s50.py`, copié de la S49. PDF
 Les polices repartent de la taille de référence : les réductions successives de la S49
 (−5 %) ne sont **pas** reportées, chaque semaine recommençant avec de la marge.
 
+**09/12/2026 (bis) — jeudi 10/12 complété : nouveau dossier Pont de Lixhe.**
+
+- **Équipe 1 du jeudi = Bolmain Mickael + Dominguez Miguel**, sur le **`662517`**
+  (Pont de Lixhe — situation définitive) **en premier**, puis le **`667920`**
+  (FOX FEED OUT BUL 1 - BUL 2).
+  C@W : **PANDA+** pour le pont, **BTO** pour le 667920.
+  ✅ **Le `662517` est un item que Geoffrey vient de créer** sur Monday (groupe
+  « Nouveau Dispatch »). C'est la première fois qu'un dossier est créé côté Monday puis
+  repris immédiatement au planning.
+  ⚠️ **Dixième apparition du `667920`**, lui qui n'a encore été fait qu'une seule fois.
+- **Équipe 2 du jeudi = Petit Gauthier + Feller Sam**, sur le **`FH 40 Loop 2`**,
+  C@W **FIFTHNET**. ⚠️ Comme « Loop 4 » la semaine passée, **« Loop 2 » n'existe pas
+  comme item** : c'est le `FH 40 Feed-In`. **Deux boucles différentes sur le même item
+  Monday** — un item par boucle rendrait les relevés d'heures exploitables.
+- **Pierre, jeudi : le `631501`** (INTERCO BURGRE-01 BUR50) **puis le `679615`**
+  (Raeren FH07). Le 631501 passe donc sur **deux jours**, mercredi et jeudi.
+- **Geoffrey et Fabrice** poursuivent les deux Burg-Reuland le jeudi : **septième jour**
+  sur ces dossiers.
+- **Monday.com — deux écritures.**
+  - `662517` (item `3425329207`) : Soufflage **vide → Bolmain + Dominguez au 10/12**,
+    statut **« À analyser » → « Planifié »**. Toutes les colonnes étaient libres.
+  - `FH 40 Feed-In` (item `3288631715`) : Soufflage **daté du 08 au 10/12**, Petit +
+    Feller conservés. **Le 08/12 n'a pas eu lieu** (Loop 4 annulé par l'absence de
+    Miguel) : rien n'est effacé. ✅ Cela règle du même coup la question posée hier sur
+    la restauration de cette colonne.
+  - `631501` : **rien**, son Jointage porte déjà Pierre au 09/12, première date de la
+    série.
+  - `667920` et les Burg-Reuland : **rien**, chantiers BTO.
+
 **09/12/2026 — Miguel finalement absent : Fabrice et Geoffrey retournent aux
 Burg-Reuland.**
 

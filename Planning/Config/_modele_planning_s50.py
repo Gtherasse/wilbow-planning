@@ -65,6 +65,7 @@ LIENS = {
     "535674": "https://wilbow.monday.com/boards/5089236279/pulses/3416435511",
     "679363": "https://wilbow.monday.com/boards/5089236279/pulses/3157275187",
     "631501": "https://wilbow.monday.com/boards/5089236279/pulses/3309938588",
+    "662517": "https://wilbow.monday.com/boards/5089236279/pulses/3425329207",
 }
 # Liens des chantiers sans numero JMS
 CAT   = "https://wilbow.monday.com/boards/5089236279/pulses/3012698475"  # Fibre connexion Caterpillar Gensets
@@ -144,6 +145,10 @@ NOMS_OVERRIDE = {
     # 08/12 : mercredi 09/12 Miguel est PRESENT : l Equipe 2 c est lui,
     # avec Fabrice Gaspard et Geoffrey Avenia en renfort (pastille).
     ("E2", 2): ["Dominguez Miguel"],
+    # 09/12 : jeudi 10/12, les equipes sont recomposees — Bolmain et Miguel
+    # en Equipe 1, Gauthier et Sam en Equipe 2.
+    ("E1", 3): ["Bolmain Mickael", "Dominguez Miguel"],
+    ("E2", 3): ["Petit Gauthier", "Feller Sam"],
 }
 
 
@@ -178,6 +183,17 @@ PLANNING = {
     # ANNULE et la case de l Equipe 2 est barree ; Fabrice et Geoffrey
     # retournent sur les deux Burg-Reuland, leurs dossiers de la veille.
     ("E2", 2): ABS("ABSENT"),
+
+    # 09/12 : jeudi 10/12, Bolmain et Miguel sur le 662517 (Pont de Lixhe,
+    # situation definitive) PUIS le 667920. C@W PANDA+ pour le pont, BTO
+    # pour le 667920 — ce dernier n est jamais encode sur Monday.
+    ("E1", 3): [
+        J("662517", "Pont de Lixhe — situation définitive", caw="PANDA+"),
+        J("667920", "FOX FEED OUT BUL 1 - BUL 2", caw="BTO"),
+    ],
+    # 09/12 : jeudi 10/12, Gauthier et Sam sur le FH 40 Loop 2 — le meme
+    # item Monday que le FH 40 Feed-In. C@W FIFTHNET.
+    ("E2", 3): [X("FH 40 Loop 2", url=FH40, caw="FIFTHNET")],
 
     # Absence notee le 30/11 : Gauthier Petit et Avenia Geoffrey sont
     # ABSENTS le lundi 07/12. Mickael Bolmain travaille SEUL ce jour-la
@@ -217,20 +233,25 @@ PLANNING = {
     ],
     # 09/12 : Geoffrey et Fabrice reviennent sur les deux Burg-Reuland,
     # leurs dossiers du mardi, SANS Giuseppe Caruso.
-    ("GA", 2): [
+    # 09/12 : Geoffrey et Fabrice poursuivent les deux Burg-Reuland le
+    # jeudi 10/12 aussi.
+    **{("GA", i): [
         J("653023", "Burg-Reuland FH01 cluster 19",
           "+ F. Gaspard", "commun", caw="BTO"),
         J("644532", "Burg-Reuland FH01 cluster 2",
           "+ F. Gaspard", "commun", caw="BTO"),
-    ],
+    ] for i in (2, 3)},
 
     # 07/12 : Pierre sur le 679615 (Feed out Eupen FH01 - Raeren FH07) le
     # mercredi 09 et le jeudi 10/12, en jointage. C@W GO FIBER.
     # 08/12 : le mercredi de Pierre passe au 631501 (INTERCO BURGRE-01
     # BUR50) ; il ne garde le 679615 que le jeudi.
     ("PM", 2): [J("631501", "INTERCO BURGRE-01 BUR50", caw="PANDA+")],
-    ("PM", 3): [J("679615", "Feed out EUPEN FH01 — RAEREN FH07",
-                  caw="GO FIBER")],
+    # 09/12 : le 631501 s ajoute au jeudi de Pierre, avant le 679615.
+    ("PM", 3): [
+        J("631501", "INTERCO BURGRE-01 BUR50", caw="PANDA+"),
+        J("679615", "Feed out EUPEN FH01 — RAEREN FH07", caw="GO FIBER"),
+    ],
     # 07/12 : Pierre devait faire le FH 40 Loop 4 le mardi ; il est
     # REMPLACE par le 679363 (Neolegia Liege). Le FH 40 reste a l Equipe 2.
     ("PM", 1): [J("679363", "RZ 15SDU — Voie de l'Univers A1.2, Neolegia Liège",
