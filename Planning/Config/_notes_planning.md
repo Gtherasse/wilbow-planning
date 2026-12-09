@@ -1725,6 +1725,24 @@ Script `Planning/Config/_modele_planning_s50.py`, copié de la S49. PDF
 Les polices repartent de la taille de référence : les réductions successives de la S49
 (−5 %) ne sont **pas** reportées, chaque semaine recommençant avec de la marge.
 
+**09/12/2026 — Miguel finalement absent : Fabrice et Geoffrey retournent aux
+Burg-Reuland.**
+
+- **Mercredi 09/12 — Dominguez Miguel ABSENT**, contrairement à ce qui avait été annoncé
+  hier soir. L'absence est rappelée en **ligne nominative** dans la case de l'Équipe 1,
+  et la case de l'Équipe 2 est **barrée**.
+- ⚠️ **Le `667920` du mercredi est ANNULÉ** : l'Équipe 2 n'avait que Miguel.
+  **Neuvième apparition** de ce dossier, posé et retiré **trois fois en trois jours**.
+  Il n'est pas replacé.
+- **Fabrice Gaspard et Geoffrey Avenia reviennent sur les deux Burg-Reuland**
+  (`653023` cluster 19 et `644532` cluster 2), **leurs dossiers de la veille**, pastille
+  « + F. Gaspard ». **Sans Giuseppe Caruso**, qui n'apparaît nulle part aujourd'hui.
+  C@W **BTO**.
+- **L'Équipe 1 ne bouge pas** : Bolmain + Petit + Feller sur le `679615`.
+- **Pierre garde le `631501`** du mercredi, encodé hier soir.
+- **Monday.com — rien à faire.** Les Burg-Reuland et le `667920` sont des chantiers
+  **BTO** : exception absolue.
+
 **08/12/2026 (quater) — mercredi 09/12 remanié : Miguel revient, Pierre passe au `631501`.**
 
 - **Miguel Dominguez est PRÉSENT le mercredi.** La ligne nominative « M. Dominguez —

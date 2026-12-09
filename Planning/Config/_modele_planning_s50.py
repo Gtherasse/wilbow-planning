@@ -174,8 +174,10 @@ PLANNING = {
     ("E2", 1): ABS("ABSENT"),
     # 08/12 : mercredi 09/12, Miguel sur le 667920 avec Fabrice Gaspard et
     # Geoffrey Avenia. Chantier BTO : rien n est encode sur Monday.
-    ("E2", 2): [J("667920", "FOX FEED OUT BUL 1 - BUL 2",
-                  "+ F. Gaspard · G. Avenia", "commun", caw="BTO")],
+    # 09/12 : Miguel est finalement ABSENT ce mercredi. Le 667920 est donc
+    # ANNULE et la case de l Equipe 2 est barree ; Fabrice et Geoffrey
+    # retournent sur les deux Burg-Reuland, leurs dossiers de la veille.
+    ("E2", 2): ABS("ABSENT"),
 
     # Absence notee le 30/11 : Gauthier Petit et Avenia Geoffrey sont
     # ABSENTS le lundi 07/12. Mickael Bolmain travaille SEUL ce jour-la
@@ -198,8 +200,10 @@ PLANNING = {
     ],
     # 08/12 : Miguel est PRESENT le mercredi — plus d absence a signaler.
     # L Equipe 1 garde la meme composition et le meme chantier.
-    ("E1", 2): [J("679615", "Feed out EUPEN FH01 — RAEREN FH07",
-                  caw="GO FIBER")],
+    ("E1", 2): [
+        J("679615", "Feed out EUPEN FH01 — RAEREN FH07", caw="GO FIBER"),
+        A("ABSENT", q="M. Dominguez"),
+    ],
     ("GA", 0): ABS("ABSENT"),
 
     # 07/12 : Geoffrey Avenia, Fabrice Gaspard et Giuseppe Caruso sur les
@@ -211,9 +215,14 @@ PLANNING = {
         J("644532", "Burg-Reuland FH01 cluster 2",
           "+ G. Caruso · F. Gaspard", "commun", caw="BTO"),
     ],
-    # 08/12 : les deux Burg-Reuland du mercredi sont ANNULES — Geoffrey et
-    # Fabrice rejoignent Miguel sur le 667920, en Equipe 2.
-    ("GA", 2): ABS("→ ÉQUIPE 2"),
+    # 09/12 : Geoffrey et Fabrice reviennent sur les deux Burg-Reuland,
+    # leurs dossiers du mardi, SANS Giuseppe Caruso.
+    ("GA", 2): [
+        J("653023", "Burg-Reuland FH01 cluster 19",
+          "+ F. Gaspard", "commun", caw="BTO"),
+        J("644532", "Burg-Reuland FH01 cluster 2",
+          "+ F. Gaspard", "commun", caw="BTO"),
+    ],
 
     # 07/12 : Pierre sur le 679615 (Feed out Eupen FH01 - Raeren FH07) le
     # mercredi 09 et le jeudi 10/12, en jointage. C@W GO FIBER.
