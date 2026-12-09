@@ -1725,6 +1725,19 @@ Script `Planning/Config/_modele_planning_s50.py`, copié de la S49. PDF
 Les polices repartent de la taille de référence : les réductions successives de la S49
 (−5 %) ne sont **pas** reportées, chaque semaine recommençant avec de la marge.
 
+**09/12/2026 (ter) — le `679615` du jeudi passe de Pierre à Johan.**
+
+- **Jeudi 10/12 — Meurisse Johan sur le `679615`** (Feed out Eupen FH01 — Raeren FH07),
+  C@W **GO FIBER**. Sa case du jeudi était grise.
+- **Pierre ne garde que le `631501`** ce jeudi — le dossier tient donc toujours sur deux
+  jours, mercredi et jeudi.
+- **Monday.com — rien modifié.** Le Jointage du `679615` (item `3361311624`) porte déjà
+  **Meurisse Johan**, mais **daté du 02/12**, un passage réel au relevé d'heures vide :
+  la date ne peut pas être avancée au 10/12 sans effacer cette trace. Le bon jointeur y
+  figure au moins.
+  ⚠️ Son **Soufflage** reste bloqué au **23/11** : trois semaines et au moins sept
+  passages non encodés.
+
 **09/12/2026 (bis) — jeudi 10/12 complété : nouveau dossier Pont de Lixhe.**
 
 - **Équipe 1 du jeudi = Bolmain Mickael + Dominguez Miguel**, sur le **`662517`**

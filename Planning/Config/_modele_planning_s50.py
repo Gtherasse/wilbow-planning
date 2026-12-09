@@ -248,10 +248,11 @@ PLANNING = {
     # BUR50) ; il ne garde le 679615 que le jeudi.
     ("PM", 2): [J("631501", "INTERCO BURGRE-01 BUR50", caw="PANDA+")],
     # 09/12 : le 631501 s ajoute au jeudi de Pierre, avant le 679615.
-    ("PM", 3): [
-        J("631501", "INTERCO BURGRE-01 BUR50", caw="PANDA+"),
-        J("679615", "Feed out EUPEN FH01 — RAEREN FH07", caw="GO FIBER"),
-    ],
+    # 09/12 : le 679615 du jeudi passe de PIERRE a JOHAN. Pierre ne garde
+    # que le 631501.
+    ("PM", 3): [J("631501", "INTERCO BURGRE-01 BUR50", caw="PANDA+")],
+    ("JM", 3): [J("679615", "Feed out EUPEN FH01 — RAEREN FH07",
+                  caw="GO FIBER")],
     # 07/12 : Pierre devait faire le FH 40 Loop 4 le mardi ; il est
     # REMPLACE par le 679363 (Neolegia Liege). Le FH 40 reste a l Equipe 2.
     ("PM", 1): [J("679363", "RZ 15SDU — Voie de l'Univers A1.2, Neolegia Liège",
