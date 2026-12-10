@@ -66,6 +66,7 @@ LIENS = {
     "679363": "https://wilbow.monday.com/boards/5089236279/pulses/3157275187",
     "631501": "https://wilbow.monday.com/boards/5089236279/pulses/3309938588",
     "662517": "https://wilbow.monday.com/boards/5089236279/pulses/3425329207",
+    "667936": "https://wilbow.monday.com/boards/5089236279/pulses/3257569955",
 }
 # Liens des chantiers sans numero JMS
 CAT   = "https://wilbow.monday.com/boards/5089236279/pulses/3012698475"  # Fibre connexion Caterpillar Gensets
@@ -194,6 +195,18 @@ PLANNING = {
     # 09/12 : jeudi 10/12, Gauthier et Sam sur le FH 40 Loop 2 — le meme
     # item Monday que le FH 40 Feed-In. C@W FIFTHNET.
     ("E2", 3): [X("FH 40 Loop 2", url=FH40, caw="FIFTHNET")],
+
+    # 10/12 : vendredi 11/12, l Equipe 1 sur le 667936 (BB NEURON, nouveau
+    # BBN cable entre 61TLB et 63LAV, part 1), C@W PANDA+ ; l Equipe 2 sur
+    # le 667920 (BUL 1 - BUL 2), C@W BTO.
+    ("E1", 4): [J("667936", "BB NEURON — nouveau BBN câble 61TLB ↔ 63LAV (part 1)",
+                  caw="PANDA+")],
+    ("E2", 4): [J("667920", "FOX FEED OUT BUL 1 - BUL 2", caw="BTO")],
+
+    # 10/12 : Johan et Pierre gardent vendredi leurs chantiers du jeudi.
+    ("JM", 4): [J("679615", "Feed out EUPEN FH01 — RAEREN FH07",
+                  caw="GO FIBER")],
+    ("PM", 4): [J("631501", "INTERCO BURGRE-01 BUR50", caw="PANDA+")],
 
     # Absence notee le 30/11 : Gauthier Petit et Avenia Geoffrey sont
     # ABSENTS le lundi 07/12. Mickael Bolmain travaille SEUL ce jour-la

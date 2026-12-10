@@ -1725,6 +1725,29 @@ Script `Planning/Config/_modele_planning_s50.py`, copié de la S49. PDF
 Les polices repartent de la taille de référence : les réductions successives de la S49
 (−5 %) ne sont **pas** reportées, chaque semaine recommençant avec de la marge.
 
+**10/12/2026 (bis) — le vendredi 11/12 est complété : la semaine 50 est pleine.**
+
+- **Vendredi 11/12 — Équipe 1 (Bolmain + Petit) sur le `667936`** (BB NEURON — nouveau
+  BBN câble entre 61TLB et 63LAV, part 1), C@W **PANDA+**, demandé et confirmé.
+  **Nouveau dossier au planning.**
+- **Vendredi 11/12 — Équipe 2 (Dominguez + Feller) sur le `667920`** (FOX FEED OUT
+  BUL 1 - BUL 2), C@W **BTO**.
+  ⚠️ **Onzième apparition** de ce dossier, pour **une seule réalisation** (le 30/11).
+- **Johan et Pierre gardent leurs chantiers du jeudi** : le `679615` (Raeren FH07) pour
+  Johan, le `631501` (INTERCO BURGRE-01 BUR50) pour Pierre — **troisième jour**
+  consécutif pour ce dernier.
+- ✅ **La semaine 50 n'a plus aucune case grise.**
+- **Monday.com — une écriture.**
+  - `667936` (item `3257569955`) : Soufflage **vide → Bolmain + Petit au 11/12**, et
+    statut **« À analyser » → « Planifié »**. Toutes les colonnes étaient libres.
+    ⚠️ Le dossier était **« À analyser » dans « Nouveau Dispatch »** — même cas que le
+    `HT 1673 A`, le `LG 2202 A` et le `BW 4583 A`. Si l'analyse n'est pas faite,
+    dis-le-moi et je remets les statuts.
+  - `631501` : **rien**, son Jointage porte déjà Pierre au 09/12, première date de la
+    série.
+  - `679615` : **rien**, Soufflage bloqué au 23/11 et Jointage au 02/12.
+  - `667920` : **rien**, chantier BTO.
+
 **10/12/2026 — Fabrice et Geoffrey pas sur chantier : leurs dossiers passent au vendredi.**
 
 - **Jeudi 10/12 — Avenia Geoffrey et Fabrice Gaspard ne sont PAS sur chantier.** La case
