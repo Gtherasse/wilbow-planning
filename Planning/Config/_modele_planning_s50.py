@@ -235,12 +235,15 @@ PLANNING = {
     # leurs dossiers du mardi, SANS Giuseppe Caruso.
     # 09/12 : Geoffrey et Fabrice poursuivent les deux Burg-Reuland le
     # jeudi 10/12 aussi.
+    # 10/12 : Geoffrey et Fabrice ne sont PAS sur chantier ce jeudi. Leurs
+    # deux Burg-Reuland sont REPORTES au vendredi 11/12 ; le jeudi reprend
+    # l affichage par defaut (Depot).
     **{("GA", i): [
         J("653023", "Burg-Reuland FH01 cluster 19",
           "+ F. Gaspard", "commun", caw="BTO"),
         J("644532", "Burg-Reuland FH01 cluster 2",
           "+ F. Gaspard", "commun", caw="BTO"),
-    ] for i in (2, 3)},
+    ] for i in (2, 4)},
 
     # 07/12 : Pierre sur le 679615 (Feed out Eupen FH01 - Raeren FH07) le
     # mercredi 09 et le jeudi 10/12, en jointage. C@W GO FIBER.

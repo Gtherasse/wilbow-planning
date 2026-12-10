@@ -1725,6 +1725,16 @@ Script `Planning/Config/_modele_planning_s50.py`, copié de la S49. PDF
 Les polices repartent de la taille de référence : les réductions successives de la S49
 (−5 %) ne sont **pas** reportées, chaque semaine recommençant avec de la marge.
 
+**10/12/2026 — Fabrice et Geoffrey pas sur chantier : leurs dossiers passent au vendredi.**
+
+- **Jeudi 10/12 — Avenia Geoffrey et Fabrice Gaspard ne sont PAS sur chantier.** La case
+  de Geoffrey reprend son affichage par défaut, **« Dépôt »**.
+- **Les deux Burg-Reuland (`653023` cluster 19 et `644532` cluster 2) sont REPORTÉS au
+  vendredi 11/12**, pastille « + F. Gaspard ». C@W **BTO**.
+- Ils auront donc fait ces dossiers le mardi 08, le mercredi 09 et le vendredi 11, après
+  les quatre jours de la S49 : **sept jours au total**.
+- **Monday.com — rien à faire**, chantiers **BTO** : exception absolue.
+
 **09/12/2026 (ter) — le `679615` du jeudi passe de Pierre à Johan.**
 
 - **Jeudi 10/12 — Meurisse Johan sur le `679615`** (Feed out Eupen FH01 — Raeren FH07),
