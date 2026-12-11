@@ -4341,6 +4341,19 @@ sur le board. À me dire s'il faut l'ajouter aux colonnes Soufflage.
 
 ## Rendez-vous à venir (à reprendre dans les semaines concernées)
 
+- **Mercredi 06/01/2027 — Meurisse Johan sur le `693498`** (OL — LUMINUS, Rue du Pont
+  du Val, Seraing ; item Monday `3431439415`). **Semaine 1 de 2027, script à créer.**
+  Noté le 11/12. **C@W PANDA+**, confirmé par Geoffrey.
+  **Monday.com** : Jointage **vide → Meurisse Johan au 06/01/2027**, statut
+  **« À analyser » → « Planifié »**. Les colonnes étaient libres.
+  ⚠️ **Premier rendez-vous enregistré sur 2027.** À la création de la semaine, vérifier
+  les **jours fériés de fin d'année** (25/12, 01/01) et la disponibilité des équipes :
+  la S1 commence le lundi 04/01/2027.
+  ⚠️ Le dossier était **« À analyser » dans « Nouveau Dispatch »**, comme le
+  `HT 1673 A`, le `LG 2202 A`, le `BW 4583 A` et le `667936` — **cinquième fois** que
+  je passe un dossier de ce groupe en *Planifié*. Si l'analyse n'est pas faite pour
+  ceux-là, dis-le-moi et je remets les statuts.
+
 - **Mardi 15/12/2026 — Meurisse Johan sur le `HT 1673 A`** (semaine 51, **script à
   créer**). Noté le 30/11. Chantier **sans numéro JMS** : son intitulé sera cliquable,
   item Monday `3399593718`
