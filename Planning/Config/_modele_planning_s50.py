@@ -299,10 +299,10 @@ PLANNING = {
         X("LG 2202 A", url=LG2202, caw="PANDA+"),
         J("535674", "FTTH BF Liège — Feed-out FOx FH46", q=AM, caw="PANDA+"),
     ],
-    ("JM", 2): [
-        X("BW 4583 A", url=BW4583, caw="PANDA+"),
-        J("535674", "FTTH BF Liège — Feed-out FOx FH46", q=AM, caw="PANDA+"),
-    ],
+    # 11/12 (retroactif) : le 535674 du MERCREDI n a pas ete fait ; il est
+    # retire de la case de Johan, qui ne garde que le BW 4583 A. Le mardi
+    # 08/12 reste inchange.
+    ("JM", 2): [X("BW 4583 A", url=BW4583, caw="PANDA+")],
 
     # Dan, Florian et Andrei : BTO les cinq jours, reconduction habituelle.
     # 04/12 : Panait Dan est ABSENT toute la semaine 50 — il l etait deja

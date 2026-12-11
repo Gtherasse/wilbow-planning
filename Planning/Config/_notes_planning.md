@@ -1725,6 +1725,16 @@ Script `Planning/Config/_modele_planning_s50.py`, copié de la S49. PDF
 Les polices repartent de la taille de référence : les réductions successives de la S49
 (−5 %) ne sont **pas** reportées, chaque semaine recommençant avec de la marge.
 
+**11/12/2026 (ter) — le `535674` du mercredi n'a pas été fait.**
+
+- **Mercredi 09/12 — le `535674`** (FTTH BF Liège — Feed-out FOx FH46) **est retiré de
+  la case de Johan**, qui ne garde que le `BW 4583 A`. **Le mardi 08/12 reste
+  inchangé** : il n'a donc été fait qu'une demi-journée, le mardi après-midi.
+  (Geoffrey a écrit « 553674 » ; il s'agit bien du **535674**, le seul dossier de Johan
+  ce jour-là.)
+- **Monday.com — rien modifié.** Son Jointage porte **Meurisse Johan au 08/12**,
+  première date de la série et **journée réellement effectuée** : elle reste juste.
+
 **11/12/2026 (bis) — corrections rétroactives du jeudi 10/12.**
 
 - **Le `FH 40 Loop 2` de l'Équipe 2 est ANNULÉ** : la ligne reste affichée avec la
