@@ -67,6 +67,7 @@ LIENS = {
     "631501": "https://wilbow.monday.com/boards/5089236279/pulses/3309938588",
     "662517": "https://wilbow.monday.com/boards/5089236279/pulses/3425329207",
     "667936": "https://wilbow.monday.com/boards/5089236279/pulses/3257569955",
+    "646297": "https://wilbow.monday.com/boards/5089236279/pulses/2831159605",
 }
 # Liens des chantiers sans numero JMS
 CAT   = "https://wilbow.monday.com/boards/5089236279/pulses/3012698475"  # Fibre connexion Caterpillar Gensets
@@ -191,13 +192,20 @@ PLANNING = {
     # 09/12 : jeudi 10/12, Bolmain et Miguel sur le 662517 (Pont de Lixhe,
     # situation definitive) PUIS le 667920. C@W PANDA+ pour le pont, BTO
     # pour le 667920 — ce dernier n est jamais encode sur Monday.
-    ("E1", 3): [
-        J("662517", "Pont de Lixhe — situation définitive", caw="PANDA+"),
-        J("667920", "FOX FEED OUT BUL 1 - BUL 2", caw="BTO"),
-    ],
+    # 11/12 (retroactif) : le 667920 n a PAS ete fait le jeudi 10/12 ; il
+    # est retire de la case de l Equipe 1.
+    ("E1", 3): [J("662517", "Pont de Lixhe — situation définitive",
+                  caw="PANDA+")],
     # 09/12 : jeudi 10/12, Gauthier et Sam sur le FH 40 Loop 2 — le meme
     # item Monday que le FH 40 Feed-In. C@W FIFTHNET.
-    ("E2", 3): [X("FH 40 Loop 2", url=FH40, caw="FIFTHNET")],
+    # 11/12 (retroactif) : le FH 40 Loop 2 du jeudi est ANNULE — la ligne
+    # reste visible pour garder la trace — et l Equipe 2 a enchaine sur le
+    # 646297 (rue Denis Lecoq, Angleur) pour de la documentation.
+    ("E2", 3): [
+        X("FH 40 Loop 2", "ANNULÉ", url=FH40, caw="FIFTHNET"),
+        J("646297", "RW Move Infrabel Angleur — Rue Denis Lecoq 41CHE0",
+          "documentation", caw="PANDA+"),
+    ],
 
     # 10/12 : vendredi 11/12, l Equipe 1 sur le 667936 (BB NEURON, nouveau
     # BBN cable entre 61TLB et 63LAV, part 1), C@W PANDA+ ; l Equipe 2 sur

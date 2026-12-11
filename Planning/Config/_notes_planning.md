@@ -1725,6 +1725,31 @@ Script `Planning/Config/_modele_planning_s50.py`, copié de la S49. PDF
 Les polices repartent de la taille de référence : les réductions successives de la S49
 (−5 %) ne sont **pas** reportées, chaque semaine recommençant avec de la marge.
 
+**11/12/2026 (bis) — corrections rétroactives du jeudi 10/12.**
+
+- **Le `FH 40 Loop 2` de l'Équipe 2 est ANNULÉ** : la ligne reste affichée avec la
+  mention **ANNULÉ**, comme la nuit du 05/11, pour garder la trace.
+- **L'Équipe 2 a enchaîné sur le `646297`** (RW Move Infrabel Angleur — Rue Denis Lecoq
+  41CHE0), mention **« documentation »**. C@W **PANDA+**, confirmé.
+- **Le `667920` n'a PAS été fait** par l'Équipe 1 le jeudi : il est **retiré
+  complètement** de sa case (confirmé), qui ne garde que le `662517` (Pont de Lixhe).
+  ⚠️ **Treizième apparition et cinquième annulation** de ce dossier. Toujours **une
+  seule réalisation**, le 30/11.
+- **Monday.com — rien écrit, deux points à arbitrer.**
+  - ⚠️ `FH 40 Feed-In` (item `3288631715`) : son Soufflage porte **Petit + Feller au
+    10/12**, inscrit avant-hier. **Ce passage n'a pas eu lieu.** Même question qu'au
+    08/12 : veux-tu que je restaure la valeur d'origine (Bolmain + Petit + Dominguez +
+    Feller au 04/11, les passages tracés au relevé) ? Je ne le fais pas seul.
+  - ⚠️ `646297` (item `2831159605`) : **rien modifié.** Son Soufflage porte **Bolmain +
+    Petit au 15/04**, une date **absente du relevé d'heures** (qui commence au 13/05) :
+    la re-dater effacerait une information que rien d'autre ne conserve. Et il s'agit
+    ici de **documentation**, pas d'un vrai passage de soufflage — dis-moi si tu veux
+    quand même l'encoder, et dans quelle colonne.
+    💡 Ce dossier a le **relevé d'heures le plus complet du board** (15 lignes, de mai à
+    juin). Son Jointage porte Meurisse, Panait, Wilvers et **Therasse Geoffrey** — le
+    seul endroit où tu apparais sur le board.
+  - `667920` : **rien**, chantier BTO.
+
 **11/12/2026 — Miguel absent, Sam renforce l'Équipe 1.**
 
 - **Vendredi 11/12 — Dominguez Miguel ABSENT.** ⚠️ **Troisième absence de la semaine**
