@@ -80,6 +80,14 @@ les personnes — jamais une étape séparée à réclamer.
 `En Cours Jointage`, `A Encoder`, `À Facturer` ou `Dossier Terminé` **n'est
 pas touché** : il a dépassé le stade de la planification.
 
+**Confirmé le 11/12/2026 — ne plus poser la question.** Geoffrey a validé
+explicitement le passage en `Planifié` des dossiers venant du groupe
+« Nouveau Dispatch » au statut `À analyser`, ainsi que de ceux en `A Visiter`
+et `A préparer` : « oui continue à les passer en Planifié ». Ce point **ne se
+redemande plus** à chaque dossier — il s'applique d'office, dans les limites
+du paragraphe précédent (jamais de rétrogradation) et de l'exception BTO
+ci-dessous.
+
 **Les chantiers BTO ne bougent jamais.** Règle rappelée par Geoffrey le 14/11/2026 :
 un chantier BTO **reste dans le groupe BTO** et **n'est JAMAIS passé en `Planifié`**,
 même lorsqu'il reçoit une date dans le planning. La règle du passage en `Planifié`

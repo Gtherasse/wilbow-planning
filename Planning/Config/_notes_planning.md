@@ -1740,6 +1740,22 @@ remis à vide, la semaine recommençant sans substitution d'équipe.
 - **Rendez-vous suivant déjà noté** : le `693498` (LUMINUS, Seraing) pour Johan le
   **mercredi 06/01/2027** — semaine 1, script à créer.
 ---
+**11/12/2026 (septies) — RÈGLE CONFIRMÉE : passage en `Planifié` systématique.**
+
+Geoffrey a tranché : « **oui continue à les passer en Planifié** ».
+
+- Les dossiers venant du groupe **« Nouveau Dispatch » au statut `À analyser`**, ainsi
+  que ceux en **`A Visiter`** et **`A préparer`**, **sont passés en `Planifié`** dès
+  qu'ils reçoivent une date dans le planning, **sans que je le redemande**.
+- Les six dossiers déjà traités de cette façon sont donc **validés rétroactivement** :
+  `HT 1673 A`, `LG 2202 A`, `BW 4583 A`, `667936`, `693498` et `693449` — plus le
+  `672151` (`A Visiter`) et le `680254` (`A préparer`).
+- Les deux garde-fous restent entiers : **aucune rétrogradation** d'un dossier déjà en
+  `En cours Soufflage`, `En Cours Jointage`, `A Encoder`, `À Facturer` ou
+  `Dossier Terminé` ; et **rien n'est jamais modifié sur un chantier BTO**.
+- Règle inscrite dans `Planning/Config/CLAUDE.md`, section « Statut chantier — passage
+  en Planifié ».
+
 **11/12/2026 (sexies) — Johan sur les deux Zones de Police le jeudi 17/12.**
 
 - **Jeudi 17/12 MATIN — Johan sur le `693448`** (OL — Zone de Police 5281 Basse-Meuse,
