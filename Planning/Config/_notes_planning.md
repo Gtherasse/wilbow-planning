@@ -1718,6 +1718,29 @@ confirmation.
 
 ---
 
+## Semaine 51 (14/12 au 18/12/2026) — créée le 11/12/2026
+
+Script `Planning/Config/_modele_planning_s51.py`, copié de la S50. PDF
+`Planning/Planning WILBOW - S51 - 14-18 dec 2026.pdf`, 2 pages.
+Les polices repartent de la taille de référence ; `NOMS_OVERRIDE` et `LIENS` sont
+remis à vide, la semaine recommençant sans substitution d'équipe.
+
+- **Mardi 15/12 — Meurisse Johan sur le `HT 1673 A`**, rendez-vous enregistré le 30/11
+  et repris automatiquement. Chantier **sans numéro JMS** : l'intitulé est cliquable
+  (item `3399593718`). C@W **PANDA+**.
+  **Monday.com** : déjà fait le 30/11 — Jointage Meurisse Johan au 15/12, statut
+  *Planifié*. Rien à réécrire.
+- **Dan, Florian et Andreï : BTO les cinq jours**, reconduction habituelle.
+  ⚠️ **Dan sort de trois semaines d'absence** (24/11 → 11/12, soit 14 jours ouvrables).
+  Son retour le lundi 14/12 est une **hypothèse de reconduction, pas une confirmation**.
+  Dis-moi s'il est encore absent.
+- **Tout le reste de la semaine est gris** : les deux équipes les cinq jours, Pierre les
+  cinq jours, Johan hors ce mardi.
+- **Aucune absence enregistrée** pour cette semaine dans le mémo.
+- **Rendez-vous suivant déjà noté** : le `693498` (LUMINUS, Seraing) pour Johan le
+  **mercredi 06/01/2027** — semaine 1, script à créer.
+---
+
 ## Semaine 50 (07/12 au 11/12/2026) — créée le 03/12/2026
 
 Script `Planning/Config/_modele_planning_s50.py`, copié de la S49. PDF
@@ -4354,8 +4377,8 @@ sur le board. À me dire s'il faut l'ajouter aux colonnes Soufflage.
   je passe un dossier de ce groupe en *Planifié*. Si l'analyse n'est pas faite pour
   ceux-là, dis-le-moi et je remets les statuts.
 
-- **Mardi 15/12/2026 — Meurisse Johan sur le `HT 1673 A`** (semaine 51, **script à
-  créer**). Noté le 30/11. Chantier **sans numéro JMS** : son intitulé sera cliquable,
+- **Mardi 15/12/2026 — Meurisse Johan sur le `HT 1673 A`** (semaine 51) —
+  ✅ **INTÉGRÉ au script S51 le 11/12.** Noté le 30/11. Chantier **sans numéro JMS** : son intitulé sera cliquable,
   item Monday `3399593718`
   (https://wilbow.monday.com/boards/5089236279/pulses/3399593718).
   **C@W PANDA+**, confirmé par Geoffrey — le même que le `HT 1517C`.
