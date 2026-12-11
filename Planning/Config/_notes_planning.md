@@ -1725,6 +1725,24 @@ Script `Planning/Config/_modele_planning_s50.py`, copié de la S49. PDF
 Les polices repartent de la taille de référence : les réductions successives de la S49
 (−5 %) ne sont **pas** reportées, chaque semaine recommençant avec de la marge.
 
+**11/12/2026 (quater) — correction rétroactive du lundi 07/12 : le `680254`.**
+
+- **Pierre n'est PAS allé sur le `680254`** (RZ FTTH E2E — Rue de la Bellefleur 7/9,
+  Blégny) le lundi 07/12. Sa case ne garde que le `694012` (Electrabel, Flémalle).
+- **Florian et Sam y étaient bien, avec Geoffrey Therasse.** La pastille de Florian
+  devient « **+ S. Feller · G. Therasse** ».
+- **Monday.com — une écriture.**
+  - `680254` (item `3303320449`) : Jointage **Hanikenne + Feller + Mattiuz → Hanikenne +
+    Feller + Therasse Geoffrey**, date du 07/12 conservée. La correction porte sur les
+    personnes, pas sur la date : rien n'est perdu.
+  - ✅ **Geoffrey Therasse a bien un compte Monday** (ID `62516758`) et apparaissait
+    déjà dans le Jointage du `646297`. Il peut donc être encodé normalement — la
+    question ouverte le 30/11 sur son absence de ligne RESSOURCES **ne concerne que la
+    grille**, pas Monday.
+  - ⚠️ **Sam Feller reste encodé en Jointage** sur ce dossier, le seul cas du board.
+    Question posée le 04/12, **toujours sans réponse** : dois-je l'en retirer pour ne
+    pas fausser la Rentabilité_Chantiers ?
+
 **11/12/2026 (ter) — le `535674` du mercredi n'a pas été fait.**
 
 - **Mercredi 09/12 — le `535674`** (FTTH BF Liège — Feed-out FOx FH46) **est retiré de

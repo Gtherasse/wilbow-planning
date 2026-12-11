@@ -162,12 +162,11 @@ PLANNING = {
     # 03/12 : Johan sur le 694012 (OL - Electrabel, Quai du Halage 31,
     # Flemalle) le lundi 07/12. C@W PANDA+ confirme par Geoffrey.
     # 04/12 : le 694012 passe de JOHAN a PIERRE le lundi 07/12.
-    ("PM", 0): [
-        J("694012", "OL — Electrabel, Quai du Halage 31, Flémalle",
-          caw="PANDA+"),
-        J("680254", "RZ FTTH E2E — Rue de la Bellefleur 7/9, Blégny",
-          "+ F. Hanikenne · S. Feller", "commun", q=AM, caw="PANDA+"),
-    ],
+    # 11/12 (retroactif) : Pierre n est PAS alle sur le 680254 le lundi
+    # 07/12 ; il ne garde que le 694012. Florian et Sam y etaient, avec
+    # Geoffrey Therasse.
+    ("PM", 0): [J("694012", "OL — Electrabel, Quai du Halage 31, Flémalle",
+                  caw="PANDA+")],
 
     # 04/12 : Johan prend le 688836 (FQ ROP endommage 85AMAC/311, Amay),
     # le ROP reste sans date depuis le 30/11, avec Mike Wilvers et
@@ -314,8 +313,7 @@ PLANNING = {
     # Pierre les rejoint l APRES-MIDI, apres son 694012. Le BTO du lundi
     # disparait.
     ("FH", 0): [J("680254", "RZ FTTH E2E — Rue de la Bellefleur 7/9, Blégny",
-                  "+ S. Feller · P. Mattiuz (après-midi)", "commun",
-                  caw="PANDA+")],
+                  "+ S. Feller · G. Therasse", "commun", caw="PANDA+")],
     **{("AN", i): [X("BTO", caw="BTO")] for i in range(5)},
 
     # Tout le reste de la semaine est a confirmer : cases grisees.
