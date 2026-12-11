@@ -59,10 +59,16 @@ LIENS = {
     "693448": "https://wilbow.monday.com/boards/5089236279/pulses/3431558635",
     "693449": "https://wilbow.monday.com/boards/5089236279/pulses/3431588266",
     "672151": "https://wilbow.monday.com/boards/5089236279/pulses/3376417998",
+    "667936": "https://wilbow.monday.com/boards/5089236279/pulses/3257569955",
+    "667920": "https://wilbow.monday.com/boards/5089236279/pulses/3051265437",
+    "535674": "https://wilbow.monday.com/boards/5089236279/pulses/3416435511",
 }
 # Liens des chantiers sans numero JMS
 HT1673 = "https://wilbow.monday.com/boards/5089236279/pulses/3399593718"  # HT 1673 A
 UNIFIBER = "https://wilbow.monday.com/boards/5089236279/pulses/3362886387"  # Rectification Unifiber FZ1984
+
+ABS = lambda motif: dict(absence=motif)
+BARRE = dict(barre=True)  # case barrée en diagonale : personne partie / plus dispo
 
 # ---- Codes Check in @ Work (source : "Code Check-in @ Work.pdf") -------------
 CODES = {
@@ -101,11 +107,40 @@ CODES = {
 
 # Aucune substitution d equipe cette semaine : les entetes restent ceux de
 # RESSOURCES.
-NOMS_OVERRIDE = {}
+NOMS_OVERRIDE = {
+    # 11/12 : lundi 14/12, Miguel est absent et Sam renforce l Equipe 1 ;
+    # l Equipe 2 n a plus que Miguel dans son entete.
+    ("E1", 0): ["Bolmain Mickael", "Petit Gauthier", "Feller Sam"],
+    ("E2", 0): ["Dominguez Miguel"],
+}
 
 
 
 PLANNING = {
+    # 11/12 : lundi 14/12, Miguel ABSENT. L Equipe 1 (Bolmain + Petit +
+    # Feller) reprend le 667936, son dossier du vendredi 11/12 ; l Equipe 2
+    # est barree. Le mardi 15/12, l Equipe 1 (Bolmain + Petit) y reste et
+    # Miguel + Sam partent sur le 667920.
+    ("E1", 0): [
+        J("667936", "BB NEURON — nouveau BBN câble 61TLB ↔ 63LAV (part 1)",
+          caw="PANDA+"),
+        A("ABSENT", q="M. Dominguez"),
+    ],
+    ("E2", 0): ABS("ABSENT"),
+    ("E1", 1): [J("667936", "BB NEURON — nouveau BBN câble 61TLB ↔ 63LAV (part 1)",
+                  caw="PANDA+")],
+    ("E2", 1): [J("667920", "FOX FEED OUT BUL 1 - BUL 2", caw="BTO")],
+
+    # 11/12 : jeudi 17/12, Pierre sur le 535674 (FTTH BF Liege - Feed-out
+    # FOx FH46). C@W PANDA+.
+    ("PM", 3): [J("535674", "FTTH BF Liège — Feed-out FOx FH46", caw="PANDA+")],
+
+    # 11/12 : VENDREDI 18/12, TOUT LE MONDE au nettoyage des camionnettes
+    # et a l entretien du materiel. Prestation sans code Check in @ Work.
+    **{(r, 4): [X("Nettoyage camionnette + entretien matériel",
+                  caw="PAS DE CODE C@W")]
+       for r in ("E1", "E2", "JM", "PM", "DP", "FH", "AN", "GA")},
+
     # Rendez-vous note le 30/11 : Johan sur le HT 1673 A le mardi 15/12.
     # Chantier SANS numero JMS : l intitule est cliquable. C@W PANDA+.
     # 11/12 : le 672151 (IZ FTTH 3 BU, rue du Progres, Landenne) s ajoute
@@ -145,11 +180,11 @@ PLANNING = {
     # Dan, Florian et Andrei : BTO les cinq jours, reconduction habituelle.
     # 11/12 : mardi 15/12, Dan et Florian sur la Rectification Unifiber
     # FZ1984. C@W PANDA+ (confirme le 17/11). Leur BTO du mardi disparait.
-    **{("DP", i): [X("BTO", caw="BTO")] for i in (0, 2, 3, 4)},
-    **{("FH", i): [X("BTO", caw="BTO")] for i in (0, 2, 3, 4)},
+    **{("DP", i): [X("BTO", caw="BTO")] for i in (0, 2, 3)},
+    **{("FH", i): [X("BTO", caw="BTO")] for i in (0, 2, 3)},
     **{(r, 1): [X("Rectification Unifiber FZ1984", url=UNIFIBER,
                   caw="PANDA+")] for r in ("DP", "FH")},
-    **{("AN", i): [X("BTO", caw="BTO")] for i in range(5)},
+    **{("AN", i): [X("BTO", caw="BTO")] for i in range(4)},
 
     # Tout le reste de la semaine est a confirmer : cases grisees.
 }

@@ -1740,6 +1740,32 @@ remis à vide, la semaine recommençant sans substitution d'équipe.
 - **Rendez-vous suivant déjà noté** : le `693498` (LUMINUS, Seraing) pour Johan le
   **mercredi 06/01/2027** — semaine 1, script à créer.
 ---
+**11/12/2026 (decies) — la semaine 51 se remplit : lundi, mardi, jeudi et vendredi.**
+
+- **Lundi 14/12 — Dominguez Miguel ABSENT.** L'Équipe 1 devient **Bolmain + Petit +
+  Feller** sur le **`667936`** (BB NEURON, câble 61TLB ↔ 63LAV part 1), **son dossier du
+  vendredi 11/12**. C@W **PANDA+**. L'Équipe 2 est barrée, l'absence de Miguel rappelée
+  en ligne nominative. ⚠️ **Durée inconnue** : il est de retour dès le mardi.
+- **Mardi 15/12 — l'Équipe 1 (Bolmain + Petit) reste sur le `667936`** ; **Miguel et Sam
+  partent sur le `667920`** (FOX FEED OUT BUL 1 - BUL 2), C@W **BTO**.
+  ⚠️ **Quatorzième apparition** de ce dossier.
+- **Jeudi 17/12 — Pierre sur le `535674`** (FTTH BF Liège — Feed-out FOx FH46),
+  C@W **PANDA+**.
+- **VENDREDI 18/12 — TOUT LE MONDE au « Nettoyage camionnette + entretien matériel ».**
+  Les huit lignes de la grille portent la même prestation, **Avenia Geoffrey compris**.
+  **C@W : `PAS DE CODE C@W`** (confirmé) — la page Check in @ Work affiche la mention
+  explicite, sans code à encoder.
+  💡 **Première journée d'atelier généralisée** depuis le début du suivi. Si elle se
+  reproduit (fin d'année, veille de congé), dis-le-moi et j'en ferai un motif
+  réutilisable.
+- **Monday.com — rien écrit.**
+  - `667936` (item `3257569955`) : son Soufflage porte déjà **Bolmain + Petit + Feller
+    au 11/12**, première date de la série — la convention multi-jours est respectée.
+  - ⚠️ `535674` (item `3416435511`) : son Jointage porte **Meurisse Johan au 08/12**,
+    la demi-journée réellement faite, **absente du relevé d'heures**. La journée de
+    Pierre du 17/12 ne peut donc pas y être encodée, ni le changement de jointeur.
+  - `667920` et le nettoyage : **rien**, BTO et prestation interne.
+
 **11/12/2026 (nonies) — Johan et Pierre de nouveau ensemble sur le `679615` le mercredi.**
 
 - **Mercredi 16/12 — Johan ET Pierre sur le `679615`** (Feed out Eupen FH01 — Raeren
