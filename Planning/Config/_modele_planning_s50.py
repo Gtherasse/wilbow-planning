@@ -150,6 +150,9 @@ NOMS_OVERRIDE = {
     # en Equipe 1, Gauthier et Sam en Equipe 2.
     ("E1", 3): ["Bolmain Mickael", "Dominguez Miguel"],
     ("E2", 3): ["Petit Gauthier", "Feller Sam"],
+    # 11/12 : Miguel absent le vendredi, Sam passe en Equipe 1.
+    ("E1", 4): ["Bolmain Mickael", "Petit Gauthier", "Feller Sam"],
+    ("E2", 4): ["Dominguez Miguel"],
 }
 
 
@@ -199,9 +202,14 @@ PLANNING = {
     # 10/12 : vendredi 11/12, l Equipe 1 sur le 667936 (BB NEURON, nouveau
     # BBN cable entre 61TLB et 63LAV, part 1), C@W PANDA+ ; l Equipe 2 sur
     # le 667920 (BUL 1 - BUL 2), C@W BTO.
-    ("E1", 4): [J("667936", "BB NEURON — nouveau BBN câble 61TLB ↔ 63LAV (part 1)",
-                  caw="PANDA+")],
-    ("E2", 4): [J("667920", "FOX FEED OUT BUL 1 - BUL 2", caw="BTO")],
+    # 11/12 : Miguel est ABSENT et Sam rejoint l Equipe 1. L Equipe 2 n a
+    # donc plus personne : sa case est barree et le 667920 est ANNULE.
+    ("E1", 4): [
+        J("667936", "BB NEURON — nouveau BBN câble 61TLB ↔ 63LAV (part 1)",
+          caw="PANDA+"),
+        A("ABSENT", q="M. Dominguez"),
+    ],
+    ("E2", 4): ABS("ABSENT"),
 
     # 10/12 : Johan et Pierre gardent vendredi leurs chantiers du jeudi.
     ("JM", 4): [J("679615", "Feed out EUPEN FH01 — RAEREN FH07",

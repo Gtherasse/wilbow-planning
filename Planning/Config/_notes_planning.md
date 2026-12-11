@@ -1725,6 +1725,26 @@ Script `Planning/Config/_modele_planning_s50.py`, copié de la S49. PDF
 Les polices repartent de la taille de référence : les réductions successives de la S49
 (−5 %) ne sont **pas** reportées, chaque semaine recommençant avec de la marge.
 
+**11/12/2026 — Miguel absent, Sam renforce l'Équipe 1.**
+
+- **Vendredi 11/12 — Dominguez Miguel ABSENT.** ⚠️ **Troisième absence de la semaine**
+  (mardi 08, mercredi 09 et vendredi 11), motif toujours non précisé.
+- **L'Équipe 1 devient Bolmain + Petit + Feller** sur le `667936` (BB NEURON, câble
+  61TLB ↔ 63LAV part 1), C@W **PANDA+**. L'absence de Miguel est rappelée en ligne
+  nominative.
+- **L'Équipe 2 n'a plus personne** : sa case est barrée, son entête ne garde que Miguel,
+  et **le `667920` est ANNULÉ**.
+  ⚠️ **Douzième apparition et quatrième annulation** de ce dossier, pour **une seule
+  réalisation** (le 30/11). J'ai appliqué le même traitement que les 24/11, 08/12 et
+  09/12, où la question avait été tranchée dans des situations identiques — dis-moi si
+  ce n'était pas la bonne lecture cette fois.
+  💡 Ce dossier mobilise une case presque chaque jour sans jamais se faire : il gagnerait
+  à être soit planifié fermement, soit retiré du planning jusqu'à ce qu'il le soit.
+- **Monday.com — une écriture.**
+  - `667936` (item `3257569955`) : Soufflage — **Feller Sam est AJOUTÉ** à Bolmain +
+    Petit, la date du 11/12 étant conservée. Rien n'est remplacé.
+  - `667920` : **rien**, chantier BTO.
+
 **10/12/2026 (bis) — le vendredi 11/12 est complété : la semaine 50 est pleine.**
 
 - **Vendredi 11/12 — Équipe 1 (Bolmain + Petit) sur le `667936`** (BB NEURON — nouveau
