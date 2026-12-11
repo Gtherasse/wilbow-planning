@@ -58,6 +58,7 @@ LIENS = {
     "679615": "https://wilbow.monday.com/boards/5089236279/pulses/3361311624",
     "693448": "https://wilbow.monday.com/boards/5089236279/pulses/3431558635",
     "693449": "https://wilbow.monday.com/boards/5089236279/pulses/3431588266",
+    "672151": "https://wilbow.monday.com/boards/5089236279/pulses/3376417998",
 }
 # Liens des chantiers sans numero JMS
 HT1673 = "https://wilbow.monday.com/boards/5089236279/pulses/3399593718"  # HT 1673 A
@@ -107,7 +108,14 @@ NOMS_OVERRIDE = {}
 PLANNING = {
     # Rendez-vous note le 30/11 : Johan sur le HT 1673 A le mardi 15/12.
     # Chantier SANS numero JMS : l intitule est cliquable. C@W PANDA+.
-    ("JM", 1): [X("HT 1673 A", url=HT1673, caw="PANDA+")],
+    # 11/12 : le 672151 (IZ FTTH 3 BU, rue du Progres, Landenne) s ajoute
+    # a l APRES-MIDI du mardi, apres le HT 1673 A. Son C@W est le code
+    # propre au site, releve sur l affiche le 02/12.
+    ("JM", 1): [
+        X("HT 1673 A", url=HT1673, caw="PANDA+"),
+        J("672151", "IZ FTTH 3 BU — Rue du Progrès 12A-12C, Landenne (Zoning MECALYS)",
+          q=AM, caw="RUE DU PROGRÈS"),
+    ],
 
     # 11/12 : Johan et Pierre sur le 679615 (Feed out Eupen FH01 - Raeren
     # FH07) le lundi 14/12 ; Pierre y reste le mardi 15/12. C@W GO FIBER.

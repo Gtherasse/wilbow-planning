@@ -1740,6 +1740,19 @@ remis à vide, la semaine recommençant sans substitution d'équipe.
 - **Rendez-vous suivant déjà noté** : le `693498` (LUMINUS, Seraing) pour Johan le
   **mercredi 06/01/2027** — semaine 1, script à créer.
 ---
+**11/12/2026 (octies) — le `672151` l'après-midi du mardi 15/12 pour Johan.**
+
+- **Mardi 15/12 APRÈS-MIDI — Johan sur le `672151`** (IZ FTTH 3 BU — Rue du Progrès
+  12A-12C, Landenne, Zoning MECALYS), en jointage. Sa matinée garde le `HT 1673 A`.
+- **C@W : `RUE DU PROGRÈS`** (`1Y102X7EX8E4Z`), le code **propre au site** relevé sur
+  l'affiche le 02/12 — **pas PANDA+**. C'est le chantier chez Global Process Automation
+  qui a sa propre déclaration de travaux.
+- **Monday.com — une écriture, sans risque.**
+  - `672151` (item `3376417998`) : Jointage **vide → Meurisse Johan au 15/12**. La
+    colonne était libre, statut déjà *Planifié*.
+  - Son Soufflage porte **Bolmain + Petit au 02/12**, le passage réel de l'Équipe 1 :
+    inchangé.
+
 **11/12/2026 (septies) — RÈGLE CONFIRMÉE : passage en `Planifié` systématique.**
 
 Geoffrey a tranché : « **oui continue à les passer en Planifié** ».
