@@ -55,9 +55,11 @@ AM    = "Après-midi"
 
 # Liens monday.com : n JMS -> URL de l item (https://wilbow.monday.com/boards/<board>/pulses/<item>)
 LIENS = {
+    "679615": "https://wilbow.monday.com/boards/5089236279/pulses/3361311624",
 }
 # Liens des chantiers sans numero JMS
 HT1673 = "https://wilbow.monday.com/boards/5089236279/pulses/3399593718"  # HT 1673 A
+UNIFIBER = "https://wilbow.monday.com/boards/5089236279/pulses/3362886387"  # Rectification Unifiber FZ1984
 
 # ---- Codes Check in @ Work (source : "Code Check-in @ Work.pdf") -------------
 CODES = {
@@ -105,9 +107,22 @@ PLANNING = {
     # Chantier SANS numero JMS : l intitule est cliquable. C@W PANDA+.
     ("JM", 1): [X("HT 1673 A", url=HT1673, caw="PANDA+")],
 
+    # 11/12 : Johan et Pierre sur le 679615 (Feed out Eupen FH01 - Raeren
+    # FH07) le lundi 14/12 ; Pierre y reste le mardi 15/12. C@W GO FIBER.
+    ("JM", 0): [J("679615", "Feed out EUPEN FH01 — RAEREN FH07",
+                  "+ P. Mattiuz", "commun", caw="GO FIBER")],
+    ("PM", 0): [J("679615", "Feed out EUPEN FH01 — RAEREN FH07",
+                  "+ J. Meurisse", "commun", caw="GO FIBER")],
+    ("PM", 1): [J("679615", "Feed out EUPEN FH01 — RAEREN FH07",
+                  caw="GO FIBER")],
+
     # Dan, Florian et Andrei : BTO les cinq jours, reconduction habituelle.
-    **{("DP", i): [X("BTO", caw="BTO")] for i in range(5)},
-    **{("FH", i): [X("BTO", caw="BTO")] for i in range(5)},
+    # 11/12 : mardi 15/12, Dan et Florian sur la Rectification Unifiber
+    # FZ1984. C@W PANDA+ (confirme le 17/11). Leur BTO du mardi disparait.
+    **{("DP", i): [X("BTO", caw="BTO")] for i in (0, 2, 3, 4)},
+    **{("FH", i): [X("BTO", caw="BTO")] for i in (0, 2, 3, 4)},
+    **{(r, 1): [X("Rectification Unifiber FZ1984", url=UNIFIBER,
+                  caw="PANDA+")] for r in ("DP", "FH")},
     **{("AN", i): [X("BTO", caw="BTO")] for i in range(5)},
 
     # Tout le reste de la semaine est a confirmer : cases grisees.

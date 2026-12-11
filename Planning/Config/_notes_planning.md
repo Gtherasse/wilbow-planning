@@ -1740,6 +1740,26 @@ remis à vide, la semaine recommençant sans substitution d'équipe.
 - **Rendez-vous suivant déjà noté** : le `693498` (LUMINUS, Seraing) pour Johan le
   **mercredi 06/01/2027** — semaine 1, script à créer.
 ---
+**11/12/2026 (quinquies) — premiers ajouts sur la semaine 51.**
+
+- **Mardi 15/12 — Dan et Florian sur la `Rectification Unifiber FZ1984`**, C@W
+  **PANDA+** (code confirmé le 17/11). **Leur BTO du mardi disparaît** ; ils le gardent
+  les quatre autres jours.
+- **Lundi 14/12 — Johan ET Pierre sur le `679615`** (Feed out Eupen FH01 — Raeren FH07),
+  C@W **GO FIBER**. Chaque case porte la pastille de l'autre.
+  **Pierre y reste le mardi 15/12**, seul. Johan passe au `HT 1673 A` ce jour-là.
+- **Monday.com — rien écrit, deux colonnes bloquées.**
+  - ⚠️ `Rectification Unifiber FZ1984` (item `3362886387`) : son Jointage porte
+    **Hanikenne + Panait au 18/11**, un passage réellement effectué (S47) dont le
+    **relevé d'heures est vide**. Les bonnes personnes y figurent déjà, mais la date du
+    15/12 ne peut pas être inscrite sans effacer le 18/11.
+  - ⚠️ `679615` (item `3361311624`) : **toujours bloqué des deux côtés** — Soufflage au
+    **23/11**, Jointage au **02/12**, relevé d'heures vide. Le dossier en est à sa
+    **huitième semaine de passages non encodés**.
+  💡 Ces deux cas se régleraient d'un coup avec la proposition du 12/11 : inscrire le
+  passage précédent dans « Relevé des heures chantier » avant de re-dater. Elle a déjà
+  fonctionné sur le `680552`, le `656346` et le `656374`.
+
 
 ## Semaine 50 (07/12 au 11/12/2026) — créée le 03/12/2026
 
