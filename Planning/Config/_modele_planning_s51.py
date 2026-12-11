@@ -125,6 +125,12 @@ PLANNING = {
                   "+ J. Meurisse", "commun", caw="GO FIBER")],
     ("PM", 1): [J("679615", "Feed out EUPEN FH01 — RAEREN FH07",
                   caw="GO FIBER")],
+    # 11/12 : Johan et Pierre de nouveau ensemble sur le 679615 le
+    # mercredi 16/12.
+    ("JM", 2): [J("679615", "Feed out EUPEN FH01 — RAEREN FH07",
+                  "+ P. Mattiuz", "commun", caw="GO FIBER")],
+    ("PM", 2): [J("679615", "Feed out EUPEN FH01 — RAEREN FH07",
+                  "+ J. Meurisse", "commun", caw="GO FIBER")],
 
     # 11/12 : jeudi 17/12, Johan sur les deux Zones de Police — le 693448
     # (Basse-Meuse, Oupeye) le MATIN et le 693449 (Herstal) l APRES-MIDI.

@@ -1740,6 +1740,17 @@ remis à vide, la semaine recommençant sans substitution d'équipe.
 - **Rendez-vous suivant déjà noté** : le `693498` (LUMINUS, Seraing) pour Johan le
   **mercredi 06/01/2027** — semaine 1, script à créer.
 ---
+**11/12/2026 (nonies) — Johan et Pierre de nouveau ensemble sur le `679615` le mercredi.**
+
+- **Mercredi 16/12 — Johan ET Pierre sur le `679615`** (Feed out Eupen FH01 — Raeren
+  FH07), C@W **GO FIBER**. Chaque case porte la pastille de l'autre.
+- Le dossier occupe donc **trois des cinq jours de la S51** : lundi (les deux), mardi
+  (Pierre seul), mercredi (les deux).
+- **Monday.com — rien modifié.** Le `679615` (item `3361311624`) reste **bloqué des deux
+  côtés** : Soufflage au **23/11**, Jointage au **02/12**, relevé d'heures vide.
+  ⚠️ Avec ces trois jours, le compteur des passages non encodés sur ce seul dossier
+  dépasse la dizaine.
+
 **11/12/2026 (octies) — le `672151` l'après-midi du mardi 15/12 pour Johan.**
 
 - **Mardi 15/12 APRÈS-MIDI — Johan sur le `672151`** (IZ FTTH 3 BU — Rue du Progrès
