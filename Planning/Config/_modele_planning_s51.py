@@ -56,6 +56,8 @@ AM    = "Après-midi"
 # Liens monday.com : n JMS -> URL de l item (https://wilbow.monday.com/boards/<board>/pulses/<item>)
 LIENS = {
     "679615": "https://wilbow.monday.com/boards/5089236279/pulses/3361311624",
+    "693448": "https://wilbow.monday.com/boards/5089236279/pulses/3431558635",
+    "693449": "https://wilbow.monday.com/boards/5089236279/pulses/3431588266",
 }
 # Liens des chantiers sans numero JMS
 HT1673 = "https://wilbow.monday.com/boards/5089236279/pulses/3399593718"  # HT 1673 A
@@ -115,6 +117,16 @@ PLANNING = {
                   "+ J. Meurisse", "commun", caw="GO FIBER")],
     ("PM", 1): [J("679615", "Feed out EUPEN FH01 — RAEREN FH07",
                   caw="GO FIBER")],
+
+    # 11/12 : jeudi 17/12, Johan sur les deux Zones de Police — le 693448
+    # (Basse-Meuse, Oupeye) le MATIN et le 693449 (Herstal) l APRES-MIDI.
+    # C@W PANDA+ pour les deux, confirme par Geoffrey.
+    ("JM", 3): [
+        J("693448", "OL — Zone de Police 5281 Basse-Meuse, Rue du Passage d'Eau 40, Oupeye",
+          q=MATIN, caw="PANDA+"),
+        J("693449", "OL — Zone de Police 5279 Herstal, Rue Pépin de Herstal 20",
+          q=AM, caw="PANDA+"),
+    ],
 
     # Dan, Florian et Andrei : BTO les cinq jours, reconduction habituelle.
     # 11/12 : mardi 15/12, Dan et Florian sur la Rectification Unifiber

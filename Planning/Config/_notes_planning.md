@@ -1740,6 +1740,24 @@ remis à vide, la semaine recommençant sans substitution d'équipe.
 - **Rendez-vous suivant déjà noté** : le `693498` (LUMINUS, Seraing) pour Johan le
   **mercredi 06/01/2027** — semaine 1, script à créer.
 ---
+**11/12/2026 (sexies) — Johan sur les deux Zones de Police le jeudi 17/12.**
+
+- **Jeudi 17/12 MATIN — Johan sur le `693448`** (OL — Zone de Police 5281 Basse-Meuse,
+  Rue du Passage d'Eau 40, Oupeye).
+- **Jeudi 17/12 APRÈS-MIDI — Johan sur le `693449`** (OL — Zone de Police 5279 Herstal,
+  Rue Pépin de Herstal 20).
+- **C@W PANDA+ pour les deux**, confirmé. Les deux dossiers relèvent du même donneur
+  d'ordre (003436757) mais sont **sur deux communes différentes**.
+- **Monday.com — deux écritures, sans aucun risque.**
+  - `693448` (item `3431558635`) : Jointage **vide → Meurisse Johan au 17/12**. Son
+    statut reste **« A Planifier Jointage »**, plus avancé que *Planifié*.
+  - `693449` (item `3431588266`) : Jointage **vide → Meurisse Johan au 17/12**, et
+    statut **« À analyser » → « Planifié »**.
+    ⚠️ **Sixième dossier** que je sors de « Nouveau Dispatch » sans confirmation que
+    l'analyse est faite (après le `HT 1673 A`, le `LG 2202 A`, le `BW 4583 A`, le
+    `667936` et le `693498`). Si ce n'est pas le bon réflexe, dis-le-moi une fois pour
+    toutes et je cesse de toucher à ce statut.
+
 **11/12/2026 (quinquies) — premiers ajouts sur la semaine 51.**
 
 - **Mardi 15/12 — Dan et Florian sur la `Rectification Unifiber FZ1984`**, C@W
