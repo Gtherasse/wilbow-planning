@@ -62,6 +62,7 @@ LIENS = {
     "667936": "https://wilbow.monday.com/boards/5089236279/pulses/3257569955",
     "667920": "https://wilbow.monday.com/boards/5089236279/pulses/3051265437",
     "535674": "https://wilbow.monday.com/boards/5089236279/pulses/3416435511",
+    "682678": "https://wilbow.monday.com/boards/5089236279/pulses/3175334233",
 }
 # Liens des chantiers sans numero JMS
 HT1673 = "https://wilbow.monday.com/boards/5089236279/pulses/3399593718"  # HT 1673 A
@@ -138,10 +139,18 @@ PLANNING = {
         A("ABSENT", q="M. Dominguez"),
     ],
     ("E2", 1): ABS("ABSENT"),
-    # 15/12 : l Equipe 2 reprend le 667920 le mercredi 16 et le jeudi 17,
-    # apres son annulation du mardi. Chantier BTO : rien sur Monday.
-    **{("E2", i): [J("667920", "FOX FEED OUT BUL 1 - BUL 2", caw="BTO")]
-       for i in (2, 3)},
+    # 15/12 : le 667920 du mercredi et du jeudi est REMPLACE par le 667936
+    # (BB NEURON part 1), que les DEUX equipes font ces deux jours. Le
+    # jeudi, l Equipe 2 enchaine sur le 682678 (part 2 du meme cable).
+    **{(r, i): [J("667936", "BB NEURON — nouveau BBN câble 61TLB ↔ 63LAV (part 1)",
+                  caw="PANDA+")]
+       for r in ("E1", "E2") for i in (2, 3)},
+    ("E2", 3): [
+        J("667936", "BB NEURON — nouveau BBN câble 61TLB ↔ 63LAV (part 1)",
+          caw="PANDA+"),
+        J("682678", "BB NEURON — nouveau BBN câble 61TLB ↔ 63LAV (part 2)",
+          caw="PANDA+"),
+    ],
 
     # 11/12 : jeudi 17/12, Pierre sur le 535674 (FTTH BF Liege - Feed-out
     # FOx FH46). C@W PANDA+.

@@ -1740,6 +1740,29 @@ remis à vide, la semaine recommençant sans substitution d'équipe.
 - **Rendez-vous suivant déjà noté** : le `693498` (LUMINUS, Seraing) pour Johan le
   **mercredi 06/01/2027** — semaine 1, script à créer.
 ---
+**15/12/2026 (ter) — les deux équipes sur le `667936` mercredi et jeudi.**
+
+- **Mercredi 16 et jeudi 17/12 — l'Équipe 1 ET l'Équipe 2 sur le `667936`**
+  (BB NEURON — nouveau BBN câble 61TLB ↔ 63LAV, **part 1**), C@W **PANDA+**.
+- **Jeudi 17/12 — l'Équipe 2 enchaîne sur le `682678`** (**part 2** du même câble),
+  C@W **PANDA+** confirmé. Les deux parts du même ouvrage sont donc traitées le même
+  jour.
+- ⚠️ **Le `667920` du mercredi et du jeudi est ANNULÉ** (confirmé), posé il y a moins
+  d'une heure. **Dix-septième apparition, septième annulation**, toujours pour **une
+  seule réalisation** (le 30/11).
+  💡 Je ne le reproposerai plus de moi-même : dis-moi quand il sera ferme.
+- ⚠️ Ces deux jours supposent toujours **Miguel de retour dès mercredi**, ce qui n'est
+  pas confirmé (absent depuis lundi, durée inconnue).
+- **Monday.com — deux écritures.**
+  - `667936` (item `3257569955`) : Soufflage — **Dominguez Miguel est AJOUTÉ** à
+    Bolmain + Petit + Feller, la date du 11/12 (première de la série) étant conservée.
+    Rien n'est remplacé.
+  - `682678` (item `3175334233`) : Soufflage **Avenia Geoffrey au 08/10 → Dominguez +
+    Feller au 17/12**, statut **« À analyser » → « Planifié »**.
+    ✅ **Sans risque** : les passages d'Avenia des 08 et 09/10 sont **inscrits au relevé
+    d'heures** (`GA : 8H` chacun). Statut passé en Planifié d'office, selon la règle
+    confirmée aujourd'hui.
+
 **15/12/2026 (bis) — l'Équipe 2 sur le `667920` le mercredi et le jeudi.**
 
 - **Mercredi 16 et jeudi 17/12 — l'Équipe 2 (Dominguez + Feller) sur le `667920`**
