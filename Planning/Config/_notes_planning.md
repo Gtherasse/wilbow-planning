@@ -1740,6 +1740,20 @@ remis à vide, la semaine recommençant sans substitution d'équipe.
 - **Rendez-vous suivant déjà noté** : le `693498` (LUMINUS, Seraing) pour Johan le
   **mercredi 06/01/2027** — semaine 1, script à créer.
 ---
+**15/12/2026 — Miguel absent le mardi aussi, Sam revient en Équipe 1.**
+
+- **Mardi 15/12 — Dominguez Miguel ABSENT**, deuxième jour d'affilée.
+  ⚠️ **Durée toujours inconnue** ; il était prévu de retour aujourd'hui.
+- **Sam Feller repasse en Équipe 1** : Bolmain + Petit + Feller sur le `667936`
+  (BB NEURON, câble 61TLB ↔ 63LAV part 1), C@W **PANDA+**. L'absence de Miguel est
+  rappelée en ligne nominative.
+- **L'Équipe 2 est barrée** et **le `667920` est ANNULÉ** : il n'y avait que Miguel et
+  Sam dessus.
+  ⚠️ **Quinzième apparition et sixième annulation** de ce dossier, toujours pour **une
+  seule réalisation** (le 30/11). Il n'est pas replacé.
+- **Monday.com — rien à faire.** Le Soufflage du `667936` porte déjà Bolmain + Petit +
+  Feller au 11/12, première date de la série ; le `667920` est un chantier BTO.
+
 **11/12/2026 (decies) — la semaine 51 se remplit : lundi, mardi, jeudi et vendredi.**
 
 - **Lundi 14/12 — Dominguez Miguel ABSENT.** L'Équipe 1 devient **Bolmain + Petit +

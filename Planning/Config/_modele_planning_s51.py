@@ -112,6 +112,9 @@ NOMS_OVERRIDE = {
     # l Equipe 2 n a plus que Miguel dans son entete.
     ("E1", 0): ["Bolmain Mickael", "Petit Gauthier", "Feller Sam"],
     ("E2", 0): ["Dominguez Miguel"],
+    # 15/12 : Miguel est absent le MARDI aussi ; Sam revient en Equipe 1.
+    ("E1", 1): ["Bolmain Mickael", "Petit Gauthier", "Feller Sam"],
+    ("E2", 1): ["Dominguez Miguel"],
 }
 
 
@@ -127,9 +130,14 @@ PLANNING = {
         A("ABSENT", q="M. Dominguez"),
     ],
     ("E2", 0): ABS("ABSENT"),
-    ("E1", 1): [J("667936", "BB NEURON — nouveau BBN câble 61TLB ↔ 63LAV (part 1)",
-                  caw="PANDA+")],
-    ("E2", 1): [J("667920", "FOX FEED OUT BUL 1 - BUL 2", caw="BTO")],
+    # 15/12 : Miguel est ABSENT ce mardi et Sam repasse en Equipe 1. Le
+    # 667920 est donc ANNULE et la case de l Equipe 2 est barree.
+    ("E1", 1): [
+        J("667936", "BB NEURON — nouveau BBN câble 61TLB ↔ 63LAV (part 1)",
+          caw="PANDA+"),
+        A("ABSENT", q="M. Dominguez"),
+    ],
+    ("E2", 1): ABS("ABSENT"),
 
     # 11/12 : jeudi 17/12, Pierre sur le 535674 (FTTH BF Liege - Feed-out
     # FOx FH46). C@W PANDA+.
