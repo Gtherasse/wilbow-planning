@@ -1740,6 +1740,20 @@ remis à vide, la semaine recommençant sans substitution d'équipe.
 - **Rendez-vous suivant déjà noté** : le `693498` (LUMINUS, Seraing) pour Johan le
   **mercredi 06/01/2027** — semaine 1, script à créer.
 ---
+**15/12/2026 (bis) — l'Équipe 2 sur le `667920` le mercredi et le jeudi.**
+
+- **Mercredi 16 et jeudi 17/12 — l'Équipe 2 (Dominguez + Feller) sur le `667920`**
+  (FOX FEED OUT BUL 1 - BUL 2), C@W **BTO**. Ses deux cases étaient grises.
+- Le dossier est donc **reposé dès le lendemain de son annulation** du mardi.
+  ⚠️ **Seizième apparition.** Il aura été posé puis retiré six fois depuis le 13/11,
+  pour **une seule réalisation** (le 30/11).
+  💡 Deux jours pleins y sont maintenant réservés : si l'équipe est garantie cette
+  fois, tant mieux ; sinon il vaudrait mieux le sortir du planning jusqu'à ce qu'il
+  soit ferme.
+- ⚠️ Ces deux jours supposent **Miguel de retour dès le mercredi**, ce qui n'est pas
+  confirmé : il est absent depuis lundi, durée inconnue.
+- **Monday.com — rien à faire**, chantier **BTO** : exception absolue.
+
 **15/12/2026 — Miguel absent le mardi aussi, Sam revient en Équipe 1.**
 
 - **Mardi 15/12 — Dominguez Miguel ABSENT**, deuxième jour d'affilée.
