@@ -1740,6 +1740,17 @@ remis à vide, la semaine recommençant sans substitution d'équipe.
 - **Rendez-vous suivant déjà noté** : le `693498` (LUMINUS, Seraing) pour Johan le
   **mercredi 06/01/2027** — semaine 1, script à créer.
 ---
+**16/12/2026 (bis) — Geoffrey et Fabrice sur le `662619` aujourd'hui.**
+
+- **Mercredi 16/12 — Avenia Geoffrey et Fabrice Gaspard sur le `662619`** (Bullingen
+  FH01 cluster 8), pastille « + F. Gaspard ». **C@W BTO** confirmé : rien n'est encodé
+  sur Monday — exception absolue. Sa case affichait « Dépôt ».
+- ⚠️ Geoffrey avait d'abord écrit « **Geoffrey et Dan** » ; corrigé : **c'est Fabrice**,
+  et **Dan reste en Équipe 2** sur le `667936` avec Sam.
+- 💡 **Premier Bullingen au planning.** Le board en compte une vingtaine (`662581`,
+  `662594`, `662587`, `666133`…), tous dans le groupe BTO et jamais planifiés jusqu'ici.
+- **Monday.com — rien à faire**, chantier BTO.
+
 **16/12/2026 — Miguel absent le mercredi : Dan le remplace en Équipe 2.**
 
 - **Mercredi 16/12 — Dominguez Miguel ABSENT**, troisième jour d'affilée (lundi, mardi,

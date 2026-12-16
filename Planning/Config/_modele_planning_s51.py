@@ -63,6 +63,7 @@ LIENS = {
     "667920": "https://wilbow.monday.com/boards/5089236279/pulses/3051265437",
     "535674": "https://wilbow.monday.com/boards/5089236279/pulses/3416435511",
     "682678": "https://wilbow.monday.com/boards/5089236279/pulses/3175334233",
+    "662619": "https://wilbow.monday.com/boards/5089236279/pulses/3233006724",
 }
 # Liens des chantiers sans numero JMS
 HT1673 = "https://wilbow.monday.com/boards/5089236279/pulses/3399593718"  # HT 1673 A
@@ -213,6 +214,11 @@ PLANNING = {
     # FZ1984. C@W PANDA+ (confirme le 17/11). Leur BTO du mardi disparait.
     **{("DP", i): [X("BTO", caw="BTO")] for i in (0, 3)},
     ("DP", 2): ABS("→ ÉQUIPE 2"),
+
+    # 16/12 : Geoffrey Avenia et Fabrice Gaspard sur le 662619 (Bullingen
+    # FH01 cluster 8) ce mercredi. Chantier BTO : rien sur Monday.
+    ("GA", 2): [J("662619", "Bullingen FH01 cluster 8",
+                  "+ F. Gaspard", "commun", caw="BTO")],
     **{("FH", i): [X("BTO", caw="BTO")] for i in (0, 2, 3)},
     **{(r, 1): [X("Rectification Unifiber FZ1984", url=UNIFIBER,
                   caw="PANDA+")] for r in ("DP", "FH")},
