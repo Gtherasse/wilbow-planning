@@ -1740,6 +1740,23 @@ remis à vide, la semaine recommençant sans substitution d'équipe.
 - **Rendez-vous suivant déjà noté** : le `693498` (LUMINUS, Seraing) pour Johan le
   **mercredi 06/01/2027** — semaine 1, script à créer.
 ---
+**16/12/2026 — Miguel absent le mercredi : Dan le remplace en Équipe 2.**
+
+- **Mercredi 16/12 — Dominguez Miguel ABSENT**, troisième jour d'affilée (lundi, mardi,
+  mercredi). ⚠️ **Durée toujours inconnue** ; il est censé revenir jeudi, où il est au
+  planning sur le `667936` et le `682678`.
+- **Panait Dan quitte son BTO et rejoint Sam en Équipe 2** sur le `667936` (BB NEURON
+  part 1). L'entête du mercredi affiche « **Panait Dan / Feller Sam** », la ligne de Dan
+  porte **« → ÉQUIPE 2 »** et l'absence de Miguel est rappelée en ligne nominative.
+  ⚠️ Geoffrey avait écrit « Miguel absent, remplace Dan par Miguel » — les deux
+  propositions se contredisaient. **Confirmé : c'est Dan qui remplace Miguel.**
+- **Monday.com — une écriture.**
+  - `667936` (item `3257569955`) : Soufflage — **Panait Dan est AJOUTÉ**, la date du
+    11/12 (première de la série) et les quatre autres personnes étant conservées.
+    ⚠️ **Dan est jointeur** : c'est la première fois qu'il figure dans une colonne
+    Soufflage. Il fait pourtant bien le travail aujourd'hui. Dis-moi si tu préfères
+    qu'il n'y apparaisse pas, pour ne pas fausser la Rentabilité_Chantiers.
+
 **15/12/2026 (ter) — les deux équipes sur le `667936` mercredi et jeudi.**
 
 - **Mercredi 16 et jeudi 17/12 — l'Équipe 1 ET l'Équipe 2 sur le `667936`**

@@ -116,6 +116,9 @@ NOMS_OVERRIDE = {
     # 15/12 : Miguel est absent le MARDI aussi ; Sam revient en Equipe 1.
     ("E1", 1): ["Bolmain Mickael", "Petit Gauthier", "Feller Sam"],
     ("E2", 1): ["Dominguez Miguel"],
+    # 16/12 : Miguel absent le MERCREDI aussi ; Dan Panait le remplace en
+    # Equipe 2, aux cotes de Sam.
+    ("E2", 2): ["Panait Dan", "Feller Sam"],
 }
 
 
@@ -145,6 +148,13 @@ PLANNING = {
     **{(r, i): [J("667936", "BB NEURON — nouveau BBN câble 61TLB ↔ 63LAV (part 1)",
                   caw="PANDA+")]
        for r in ("E1", "E2") for i in (2, 3)},
+    # 16/12 : Miguel est ABSENT ce mercredi, Dan Panait le remplace en
+    # Equipe 2. Son absence est rappelee en ligne nominative.
+    ("E2", 2): [
+        J("667936", "BB NEURON — nouveau BBN câble 61TLB ↔ 63LAV (part 1)",
+          caw="PANDA+"),
+        A("ABSENT", q="M. Dominguez"),
+    ],
     ("E2", 3): [
         J("667936", "BB NEURON — nouveau BBN câble 61TLB ↔ 63LAV (part 1)",
           caw="PANDA+"),
@@ -201,7 +211,8 @@ PLANNING = {
     # Dan, Florian et Andrei : BTO les cinq jours, reconduction habituelle.
     # 11/12 : mardi 15/12, Dan et Florian sur la Rectification Unifiber
     # FZ1984. C@W PANDA+ (confirme le 17/11). Leur BTO du mardi disparait.
-    **{("DP", i): [X("BTO", caw="BTO")] for i in (0, 2, 3)},
+    **{("DP", i): [X("BTO", caw="BTO")] for i in (0, 3)},
+    ("DP", 2): ABS("→ ÉQUIPE 2"),
     **{("FH", i): [X("BTO", caw="BTO")] for i in (0, 2, 3)},
     **{(r, 1): [X("Rectification Unifiber FZ1984", url=UNIFIBER,
                   caw="PANDA+")] for r in ("DP", "FH")},
