@@ -1740,6 +1740,23 @@ remis à vide, la semaine recommençant sans substitution d'équipe.
 - **Rendez-vous suivant déjà noté** : le `693498` (LUMINUS, Seraing) pour Johan le
   **mercredi 06/01/2027** — semaine 1, script à créer.
 ---
+**17/12/2026 (bis) — Geoffrey et Fabrice poursuivent le `662619`, et une règle est
+tranchée.**
+
+- **Jeudi 17/12 — Avenia Geoffrey et Fabrice Gaspard poursuivent le `662619`**
+  (Bullingen FH01 cluster 8), leur chantier de la veille. Pastille « + F. Gaspard ».
+  **C@W BTO** : rien sur Monday.
+- ✅ **DÉCISION — les colonnes d'un passage annulé restent telles quelles.**
+  Geoffrey a tranché : « **laisser tel quel** ». Lorsqu'un passage inscrit sur Monday
+  n'a finalement pas lieu, **je ne restaure pas la valeur précédente** : la colonne
+  garde la date et les personnes inscrites, jusqu'à ce qu'une nouvelle date soit
+  décidée. C'est la même logique que pour les chantiers annulés sans nouvelle date.
+  Les trois cas en suspens sont donc clos :
+  - `FH 40 Feed-In` (item `3288631715`) — Soufflage Petit + Feller, re-daté au 10/12 ;
+  - `682678` (item `3175334233`) — Soufflage Dominguez + Feller au 17/12 ;
+  - et tout cas analogue à venir.
+  **Je ne reposerai plus la question.**
+
 **17/12/2026 — le `682678` est retiré du jeudi : l'Équipe 2 ne fait que le `667936`.**
 
 - **Jeudi 17/12 — l'Équipe 2 (Dominguez + Feller) ne fait QUE le `667936`**

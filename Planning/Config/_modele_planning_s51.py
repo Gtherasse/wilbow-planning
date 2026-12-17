@@ -215,8 +215,9 @@ PLANNING = {
 
     # 16/12 : Geoffrey Avenia et Fabrice Gaspard sur le 662619 (Bullingen
     # FH01 cluster 8) ce mercredi. Chantier BTO : rien sur Monday.
-    ("GA", 2): [J("662619", "Bullingen FH01 cluster 8",
-                  "+ F. Gaspard", "commun", caw="BTO")],
+    # 17/12 : Geoffrey et Fabrice poursuivent le 662619 le jeudi aussi.
+    **{("GA", i): [J("662619", "Bullingen FH01 cluster 8",
+                     "+ F. Gaspard", "commun", caw="BTO")] for i in (2, 3)},
     **{("FH", i): [X("BTO", caw="BTO")] for i in (0, 2, 3)},
     **{(r, 1): [X("Rectification Unifiber FZ1984", url=UNIFIBER,
                   caw="PANDA+")] for r in ("DP", "FH")},
