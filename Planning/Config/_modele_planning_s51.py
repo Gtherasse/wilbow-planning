@@ -156,12 +156,10 @@ PLANNING = {
           caw="PANDA+"),
         A("ABSENT", q="M. Dominguez"),
     ],
-    ("E2", 3): [
-        J("667936", "BB NEURON — nouveau BBN câble 61TLB ↔ 63LAV (part 1)",
-          caw="PANDA+"),
-        J("682678", "BB NEURON — nouveau BBN câble 61TLB ↔ 63LAV (part 2)",
-          caw="PANDA+"),
-    ],
+    # 17/12 : le 682678 (part 2) est RETIRE du jeudi — l Equipe 2 ne fait
+    # QUE le 667936 (part 1) aujourd hui.
+    ("E2", 3): [J("667936", "BB NEURON — nouveau BBN câble 61TLB ↔ 63LAV (part 1)",
+                  caw="PANDA+")],
 
     # 11/12 : jeudi 17/12, Pierre sur le 535674 (FTTH BF Liege - Feed-out
     # FOx FH46). C@W PANDA+.

@@ -1740,6 +1740,21 @@ remis à vide, la semaine recommençant sans substitution d'équipe.
 - **Rendez-vous suivant déjà noté** : le `693498` (LUMINUS, Seraing) pour Johan le
   **mercredi 06/01/2027** — semaine 1, script à créer.
 ---
+**17/12/2026 — le `682678` est retiré du jeudi : l'Équipe 2 ne fait que le `667936`.**
+
+- **Jeudi 17/12 — l'Équipe 2 (Dominguez + Feller) ne fait QUE le `667936`**
+  (BB NEURON — câble 61TLB ↔ 63LAV, **part 1**), C@W **PANDA+**.
+  **Le `682678` (part 2) est retiré**, posé il y a deux jours à peine.
+- ✅ **Miguel est de retour** : après trois jours d'absence (lundi, mardi, mercredi), il
+  reprend sa place en Équipe 2 et Dan retourne au BTO.
+- ⚠️ **Le `682678` se retrouve sans date.** Son Soufflage sur Monday porte **Dominguez +
+  Feller au 17/12**, inscrit avant-hier pour un passage **qui n'aura pas lieu**.
+  **Troisième fois que ce cas se présente** (après le `FH 40 Feed-In` les 08 et 10/12) :
+  veux-tu que je restaure la valeur d'origine — ici **Avenia Geoffrey au 08/10**, qui
+  correspond aux passages tracés au relevé (`08/10 : GA : 8H`, `09/10 : GA : 8H`) ?
+  **Je ne le fais pas de ma propre initiative**, et la question reste ouverte pour les
+  trois dossiers.
+
 **16/12/2026 (bis) — Geoffrey et Fabrice sur le `662619` aujourd'hui.**
 
 - **Mercredi 16/12 — Avenia Geoffrey et Fabrice Gaspard sur le `662619`** (Bullingen
